@@ -14,8 +14,32 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "us",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 23 Nov 2026 14:57:34 +0000",
+    "updated": "Mon, 30 Nov 2026 15:46:34 +0000",
     "results": [
+      {
+        "artistName": "Anuel AA",
+        "id": "6839341139",
+        "name": "Real Hasta La Muerte II",
+        "releaseDate": "2026-11-26",
+        "kind": "albums",
+        "artistId": "996166916",
+        "artistUrl": "https://music.apple.com/us/artist/anuel-aa/996166916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "12",
+            "name": "Latin",
+            "url": "https://itunes.apple.com/us/genre/id12"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/real-hasta-la-muerte-ii/6839341139"
+      },
       {
         "artistName": "YFN Lucci",
         "id": "6834596383",
@@ -66,12 +90,12 @@
       },
       {
         "artistName": "Various Artists",
-        "id": "6812476961",
-        "name": "Grand Theft Auto VI: The Album",
-        "releaseDate": "2026-11-20",
+        "id": "6837496123",
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "releaseDate": "2026-11-23",
         "kind": "albums",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/ba/ce/21bacef9-f185-20d8-6be0-dc5becd7940d/075679545190.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "16",
@@ -84,31 +108,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album/6812476961"
-      },
-      {
-        "artistName": "Belly Gang Kushington",
-        "id": "6829222417",
-        "name": "GOOD DOPE SELL ITSELF",
-        "releaseDate": "2026-11-13",
-        "kind": "albums",
-        "artistId": "1662748050",
-        "artistUrl": "https://music.apple.com/us/artist/belly-gang-kushington/1662748050",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/d0/f1/acd0f101-210b-d83e-656b-6cbcfc7d5b2a/711641116417.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/good-dope-sell-itself/6829222417"
+        "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -183,6 +183,30 @@
         "url": "https://music.apple.com/us/album/iceman/6769568449"
       },
       {
+        "artistName": "Belly Gang Kushington",
+        "id": "6829222417",
+        "name": "GOOD DOPE SELL ITSELF",
+        "releaseDate": "2026-11-13",
+        "kind": "albums",
+        "artistId": "1662748050",
+        "artistUrl": "https://music.apple.com/us/artist/belly-gang-kushington/1662748050",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/d0/f1/acd0f101-210b-d83e-656b-6cbcfc7d5b2a/711641116417.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/good-dope-sell-itself/6829222417"
+      },
+      {
         "artistName": "Noah Kahan",
         "id": "1894997820",
         "name": "The Great Divide: The Last Of The Bugs",
@@ -231,107 +255,6 @@
         "url": "https://music.apple.com/us/album/dont-look-down/6781873059"
       },
       {
-        "artistName": "Gracie Abrams",
-        "id": "6827357170",
-        "name": "Daughter from Hell (Deluxe)",
-        "releaseDate": "2026-11-20",
-        "kind": "albums",
-        "artistId": "1450554836",
-        "artistUrl": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "10",
-            "name": "Singer/Songwriter",
-            "url": "https://itunes.apple.com/us/genre/id10"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/daughter-from-hell-deluxe/6827357170"
-      },
-      {
-        "artistName": "BigXthaPlug",
-        "id": "6827763091",
-        "name": "BETTER OVER TIME",
-        "releaseDate": "2026-11-02",
-        "kind": "albums",
-        "artistId": "1482508209",
-        "artistUrl": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/30/e2/f230e2c5-8527-184a-12f7-442f85567061/711209295424.png/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/better-over-time/6827763091"
-      },
-      {
-        "artistName": "Jhené Aiko",
-        "id": "6810715695",
-        "name": "Westside Whimsy",
-        "releaseDate": "2026-09-11",
-        "kind": "albums",
-        "artistId": "198431322",
-        "artistUrl": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/51/9f/5f519f49-44c1-6aeb-f289-5b14c677abb1/26UM1IM17017.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/us/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/westside-whimsy/6810715695"
-      },
-      {
-        "artistName": "Morgan Wallen",
-        "id": "1802103958",
-        "name": "I’m The Problem",
-        "releaseDate": "2025-05-16",
-        "kind": "albums",
-        "artistId": "829142092",
-        "artistUrl": "https://music.apple.com/us/artist/morgan-wallen/829142092",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "6",
-            "name": "Country",
-            "url": "https://itunes.apple.com/us/genre/id6"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/im-the-problem/1802103958"
-      },
-      {
         "artistName": "Silent Chills",
         "id": "1542331034",
         "name": "Rain Sounds For Sleep",
@@ -368,6 +291,104 @@
         "url": "https://music.apple.com/us/album/brown-noise-loops-for-relaxation-deep-sleep-meditation/1417709876"
       },
       {
+        "artistName": "Vince Guaraldi Trio",
+        "id": "1650319526",
+        "name": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
+        "releaseDate": "1965-12-09",
+        "kind": "albums",
+        "artistId": "2084011",
+        "artistUrl": "https://music.apple.com/us/artist/vince-guaraldi-trio/2084011",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
+          },
+          {
+            "genreId": "16",
+            "name": "Soundtrack",
+            "url": "https://itunes.apple.com/us/genre/id16"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526"
+      },
+      {
+        "artistName": "Morgan Wallen",
+        "id": "1802103958",
+        "name": "I’m The Problem",
+        "releaseDate": "2025-05-16",
+        "kind": "albums",
+        "artistId": "829142092",
+        "artistUrl": "https://music.apple.com/us/artist/morgan-wallen/829142092",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "6",
+            "name": "Country",
+            "url": "https://itunes.apple.com/us/genre/id6"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/im-the-problem/1802103958"
+      },
+      {
+        "artistName": "Michael Bublé",
+        "id": "1831874210",
+        "name": "Christmas (Deluxe 10th Anniversary Edition)",
+        "releaseDate": "2024-12-05",
+        "kind": "albums",
+        "artistId": "799597",
+        "artistUrl": "https://music.apple.com/us/artist/michael-bubl%C3%A9/799597",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210"
+      },
+      {
+        "artistName": "Baby Lullaby Academy",
+        "id": "1065946325",
+        "name": "Baby Lullaby: Relaxing Piano Lullabies and Natural Sleep Aid for Baby Sleep Music",
+        "releaseDate": "2015-11-24",
+        "kind": "albums",
+        "artistId": "940778269",
+        "artistUrl": "https://music.apple.com/us/artist/baby-lullaby-academy/940778269",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/cb/17/abcb1725-a2e0-c4bc-8666-136f5782635a/859714545211_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "4",
+            "name": "Children's Music",
+            "url": "https://itunes.apple.com/us/genre/id4"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/baby-lullaby-relaxing-piano-lullabies-and-natural/1065946325"
+      },
+      {
         "artistName": "Drake",
         "id": "1440642493",
         "name": "Take Care (Deluxe Version)",
@@ -392,43 +413,20 @@
         "url": "https://music.apple.com/us/album/take-care-deluxe-version/1440642493"
       },
       {
-        "artistName": "Ella Langley",
-        "id": "1895159736",
-        "name": "Dandelion",
-        "releaseDate": "2026-04-10",
+        "artistName": "Jhené Aiko",
+        "id": "6810715695",
+        "name": "Westside Whimsy",
+        "releaseDate": "2026-09-11",
         "kind": "albums",
-        "artistId": "1384373733",
-        "artistUrl": "https://music.apple.com/us/artist/ella-langley/1384373733",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "6",
-            "name": "Country",
-            "url": "https://itunes.apple.com/us/genre/id6"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/dandelion/1895159736"
-      },
-      {
-        "artistName": "Zach Bryan",
-        "id": "6822944288",
-        "name": "Young Manhood and Other Donatable Organs",
-        "releaseDate": "2026-10-16",
-        "kind": "albums",
-        "artistId": "1436413980",
-        "artistUrl": "https://music.apple.com/us/artist/zach-bryan/1436413980",
+        "artistId": "198431322",
+        "artistUrl": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/98/f2/ea98f2b8-5131-29ae-2064-997234ef13bc/093624812647.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/51/9f/5f519f49-44c1-6aeb-f289-5b14c677abb1/26UM1IM17017.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "6",
-            "name": "Country",
-            "url": "https://itunes.apple.com/us/genre/id6"
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
           },
           {
             "genreId": "34",
@@ -436,31 +434,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/young-manhood-and-other-donatable-organs/6822944288"
-      },
-      {
-        "artistName": "Babyface Ray",
-        "id": "6830426421",
-        "name": "Unfuckwitable 2",
-        "releaseDate": "2026-11-13",
-        "kind": "albums",
-        "artistId": "689177365",
-        "artistUrl": "https://music.apple.com/us/artist/babyface-ray/689177365",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/d6/87/54d687eb-97bc-9777-8928-db6000f590d6/199316789805_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/unfuckwitable-2/6830426421"
+        "url": "https://music.apple.com/us/album/westside-whimsy/6810715695"
       },
       {
         "artistName": "Olivia Dean",
@@ -486,20 +460,20 @@
         "url": "https://music.apple.com/us/album/the-art-of-loving/1817609404"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "6814997249",
-        "name": "The Life of a Showgirl: The Encore",
-        "releaseDate": "2026-09-24",
+        "artistName": "BigXthaPlug",
+        "id": "6827763091",
+        "name": "BETTER OVER TIME",
+        "releaseDate": "2026-11-02",
         "kind": "albums",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
+        "artistId": "1482508209",
+        "artistUrl": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/30/e2/f230e2c5-8527-184a-12f7-442f85567061/711209295424.png/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
           },
           {
             "genreId": "34",
@@ -507,7 +481,31 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/the-life-of-a-showgirl-the-encore/6814997249"
+        "url": "https://music.apple.com/us/album/better-over-time/6827763091"
+      },
+      {
+        "artistName": "Raq baby",
+        "id": "6836507853",
+        "name": "B4 Robert (archive tape)",
+        "releaseDate": "2026-11-27",
+        "kind": "albums",
+        "artistId": "1712935965",
+        "artistUrl": "https://music.apple.com/us/artist/raq-baby/1712935965",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/09/15/68091522-1f11-e82a-8641-1190793c97f1/808391417434.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/b4-robert-archive-tape/6836507853"
       },
       {
         "artistName": "Don Toliver",
@@ -532,6 +530,30 @@
           }
         ],
         "url": "https://music.apple.com/us/album/octane/1871258329"
+      },
+      {
+        "artistName": "Zach Bryan",
+        "id": "6822944288",
+        "name": "Young Manhood and Other Donatable Organs",
+        "releaseDate": "2026-10-16",
+        "kind": "albums",
+        "artistId": "1436413980",
+        "artistUrl": "https://music.apple.com/us/artist/zach-bryan/1436413980",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/98/f2/ea98f2b8-5131-29ae-2064-997234ef13bc/093624812647.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "6",
+            "name": "Country",
+            "url": "https://itunes.apple.com/us/genre/id6"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/young-manhood-and-other-donatable-organs/6822944288"
       },
       {
         "artistName": "KPop Demon Hunters Cast, HUNTR/X & Saja Boys",
@@ -567,29 +589,6 @@
         "url": "https://music.apple.com/us/album/kpop-demon-hunters-soundtrack-from-the-netflix-film/1820264137"
       },
       {
-        "artistName": "Baby Lullaby Academy",
-        "id": "1065946325",
-        "name": "Baby Lullaby: Relaxing Piano Lullabies and Natural Sleep Aid for Baby Sleep Music",
-        "releaseDate": "2015-11-24",
-        "kind": "albums",
-        "artistId": "940778269",
-        "artistUrl": "https://music.apple.com/us/artist/baby-lullaby-academy/940778269",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/cb/17/abcb1725-a2e0-c4bc-8666-136f5782635a/859714545211_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "4",
-            "name": "Children's Music",
-            "url": "https://itunes.apple.com/us/genre/id4"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/baby-lullaby-relaxing-piano-lullabies-and-natural/1065946325"
-      },
-      {
         "artistName": "KAROL G",
         "id": "6796864741",
         "name": "NO ME ARREPIENTO DE SENTIR TANTO",
@@ -612,30 +611,6 @@
           }
         ],
         "url": "https://music.apple.com/us/album/no-me-arrepiento-de-sentir-tanto/6796864741"
-      },
-      {
-        "artistName": "Offset",
-        "id": "6832783991",
-        "name": "GMFU",
-        "releaseDate": "2026-11-13",
-        "kind": "albums",
-        "artistId": "3973268",
-        "artistUrl": "https://music.apple.com/us/artist/offset/3973268",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/gmfu/6832783991"
       },
       {
         "artistName": "Steve Lacy",
@@ -667,17 +642,20 @@
         "url": "https://music.apple.com/us/album/oh-yeah/6773775032"
       },
       {
-        "artistName": "Various Artists",
-        "id": "6814870921",
-        "name": "The Hunger Games: Sunrise on the Reaping - The Album",
-        "releaseDate": "2026-11-13",
+        "artistName": "Taylor Swift",
+        "id": "6814997249",
+        "name": "The Life of a Showgirl: The Encore",
+        "releaseDate": "2026-09-24",
         "kind": "albums",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a0/db/dea0db01-b9a7-173e-ccb2-c07c31f634bb/26UM1IM10359.rgb.jpg/100x100bb.jpg",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "16",
-            "name": "Soundtrack",
-            "url": "https://itunes.apple.com/us/genre/id16"
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
           },
           {
             "genreId": "34",
@@ -685,40 +663,17 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/the-hunger-games-sunrise-on-the-reaping-the-album/6814870921"
+        "url": "https://music.apple.com/us/album/the-life-of-a-showgirl-the-encore/6814997249"
       },
       {
-        "artistName": "Ms. Rachel",
-        "id": "6792048044",
-        "name": "I'm So Happy",
-        "releaseDate": "2026-09-25",
+        "artistName": "Ella Langley",
+        "id": "1895159736",
+        "name": "Dandelion",
+        "releaseDate": "2026-04-10",
         "kind": "albums",
-        "artistId": "1733956832",
-        "artistUrl": "https://music.apple.com/us/artist/ms-rachel/1733956832",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/88/df/0b88df94-ec02-412b-a6bc-9ebef710142b/820233141529.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "4",
-            "name": "Children's Music",
-            "url": "https://itunes.apple.com/us/genre/id4"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/im-so-happy/6792048044"
-      },
-      {
-        "artistName": "Mack Geiger",
-        "id": "6825883834",
-        "name": "Dying In This House",
-        "releaseDate": "2026-11-06",
-        "kind": "albums",
-        "artistId": "1793284156",
-        "artistUrl": "https://music.apple.com/us/artist/mack-geiger/1793284156",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/100x100bb.jpg",
+        "artistId": "1384373733",
+        "artistUrl": "https://music.apple.com/us/artist/ella-langley/1384373733",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "6",
@@ -731,31 +686,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834"
-      },
-      {
-        "artistName": "Conway the Machine",
-        "id": "6826458152",
-        "name": "OTIS",
-        "releaseDate": "2026-11-20",
-        "kind": "albums",
-        "artistId": "924551002",
-        "artistUrl": "https://music.apple.com/us/artist/conway-the-machine/924551002",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/e7/f5/c8e7f5e2-600b-3568-7c6a-b7d74ae09f32/8721639421845.png/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/otis/6826458152"
+        "url": "https://music.apple.com/us/album/dandelion/1895159736"
       },
       {
         "artistName": "Ariana Grande",
@@ -780,6 +711,58 @@
           }
         ],
         "url": "https://music.apple.com/us/album/petal/1895420989"
+      },
+      {
+        "artistName": "Gracie Abrams",
+        "id": "6827357170",
+        "name": "Daughter from Hell (Deluxe)",
+        "releaseDate": "2026-11-20",
+        "kind": "albums",
+        "artistId": "1450554836",
+        "artistUrl": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "10",
+            "name": "Singer/Songwriter",
+            "url": "https://itunes.apple.com/us/genre/id10"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/daughter-from-hell-deluxe/6827357170"
+      },
+      {
+        "artistName": "Ms. Rachel",
+        "id": "6792048044",
+        "name": "I'm So Happy",
+        "releaseDate": "2026-09-25",
+        "kind": "albums",
+        "artistId": "1733956832",
+        "artistUrl": "https://music.apple.com/us/artist/ms-rachel/1733956832",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/88/df/0b88df94-ec02-412b-a6bc-9ebef710142b/820233141529.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "4",
+            "name": "Children's Music",
+            "url": "https://itunes.apple.com/us/genre/id4"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/im-so-happy/6792048044"
       },
       {
         "artistName": "Lin-Manuel Miranda, Leslie Odom, Jr., Phillipa Soo, Daveed Diggs & Christopher Jackson",
@@ -811,20 +794,17 @@
         "url": "https://music.apple.com/us/album/hamilton-an-american-musical-original-broadway-cast/1025210938"
       },
       {
-        "artistName": "Remi Wolf",
-        "id": "6800467151",
-        "name": "Mud",
-        "releaseDate": "2026-10-09",
+        "artistName": "Various Artists",
+        "id": "1647061641",
+        "name": "Classic Christmas",
+        "releaseDate": "2022-09-30",
         "kind": "albums",
-        "artistId": "1223869670",
-        "artistUrl": "https://music.apple.com/us/artist/remi-wolf/1223869670",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/c6/db/9ec6db05-040b-4e63-c099-42406602a4e7/26UMGIM96852.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/73/98/2f/73982f3a-7c79-ed56-8857-0adae57aea37/196589481887.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
           },
           {
             "genreId": "34",
@@ -832,46 +812,23 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/mud/6800467151"
+        "url": "https://music.apple.com/us/album/classic-christmas/1647061641"
       },
       {
-        "artistName": "Snoh Aalegra",
-        "id": "6819862096",
-        "name": "Legendary Love",
+        "artistName": "Babyface Ray",
+        "id": "6830426421",
+        "name": "Unfuckwitable 2",
         "releaseDate": "2026-11-13",
         "kind": "albums",
-        "artistId": "891968156",
-        "artistUrl": "https://music.apple.com/us/artist/snoh-aalegra/891968156",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/us/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/legendary-love/6819862096"
-      },
-      {
-        "artistName": "Bad Bunny",
-        "id": "1787022393",
-        "name": "DeBÍ TiRAR MáS FOToS",
-        "releaseDate": "2025-01-05",
-        "kind": "albums",
-        "artistId": "1126808565",
-        "artistUrl": "https://music.apple.com/us/artist/bad-bunny/1126808565",
+        "artistId": "689177365",
+        "artistUrl": "https://music.apple.com/us/artist/babyface-ray/689177365",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/5e/7e/905e7ed5-a8fa-a8f3-cd06-0028fdf3afaa/199066342442.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/d6/87/54d687eb-97bc-9777-8928-db6000f590d6/199316789805_cover.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "12",
-            "name": "Latin",
-            "url": "https://itunes.apple.com/us/genre/id12"
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
           },
           {
             "genreId": "34",
@@ -879,7 +836,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/deb%C3%AD-tirar-m%C3%A1s-fotos/1787022393"
+        "url": "https://music.apple.com/us/album/unfuckwitable-2/6830426421"
       },
       {
         "artistName": "PARTYNEXTDOOR & Drake",
@@ -906,19 +863,17 @@
         "url": "https://music.apple.com/us/album/%24ome-%24exy-%24ongs-4-u/6814095592"
       },
       {
-        "artistName": "Michael Bublé",
-        "id": "1831874210",
-        "name": "Christmas (Deluxe 10th Anniversary Edition)",
-        "releaseDate": "2024-12-05",
+        "artistName": "Various Artists",
+        "id": "6814870921",
+        "name": "The Hunger Games: Sunrise on the Reaping - The Album",
+        "releaseDate": "2026-11-13",
         "kind": "albums",
-        "artistId": "799597",
-        "artistUrl": "https://music.apple.com/us/artist/michael-bubl%C3%A9/799597",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a0/db/dea0db01-b9a7-173e-ccb2-c07c31f634bb/26UM1IM10359.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "8",
-            "name": "Holiday",
-            "url": "https://itunes.apple.com/us/genre/id8"
+            "genreId": "16",
+            "name": "Soundtrack",
+            "url": "https://itunes.apple.com/us/genre/id16"
           },
           {
             "genreId": "34",
@@ -926,7 +881,31 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210"
+        "url": "https://music.apple.com/us/album/the-hunger-games-sunrise-on-the-reaping-the-album/6814870921"
+      },
+      {
+        "artistName": "Bad Bunny",
+        "id": "1787022393",
+        "name": "DeBÍ TiRAR MáS FOToS",
+        "releaseDate": "2025-01-05",
+        "kind": "albums",
+        "artistId": "1126808565",
+        "artistUrl": "https://music.apple.com/us/artist/bad-bunny/1126808565",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/5e/7e/905e7ed5-a8fa-a8f3-cd06-0028fdf3afaa/199066342442.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "12",
+            "name": "Latin",
+            "url": "https://itunes.apple.com/us/genre/id12"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/deb%C3%AD-tirar-m%C3%A1s-fotos/1787022393"
       },
       {
         "artistName": "Pooh Shiesty",
@@ -953,20 +932,20 @@
         "url": "https://music.apple.com/us/album/all-eyes-on-shiest/6803703672"
       },
       {
-        "artistName": "Morgan Wallen",
-        "id": "1818423949",
-        "name": "One Thing At A Time",
-        "releaseDate": "2023-03-03",
+        "artistName": "Drake",
+        "id": "1440841363",
+        "name": "Views",
+        "releaseDate": "2016-04-29",
         "kind": "albums",
-        "artistId": "829142092",
-        "artistUrl": "https://music.apple.com/us/artist/morgan-wallen/829142092",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/us/artist/drake/271256",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/eb/b3/82ebb3c6-2bd4-31fd-0eb9-57667f3590e1/00602455239419_Cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/0d/8b/f20d8bff-a927-ae98-6784-20a1f51cb23e/16UMGIM27642.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "6",
-            "name": "Country",
-            "url": "https://itunes.apple.com/us/genre/id6"
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
           },
           {
             "genreId": "34",
@@ -974,7 +953,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/one-thing-at-a-time/1818423949"
+        "url": "https://music.apple.com/us/album/views/1440841363"
       },
       {
         "artistName": "SZA",
@@ -1001,15 +980,44 @@
         "url": "https://music.apple.com/us/album/ctrl-deluxe/1628387909"
       },
       {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582274783",
-        "name": "SOUR (Video Version)",
-        "releaseDate": "2021-05-21",
+        "artistName": "6LACK",
+        "id": "6836598663",
+        "name": "Vault 6 - EP",
+        "releaseDate": "2026-11-27",
         "kind": "albums",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
+        "artistId": "1016633280",
+        "artistUrl": "https://music.apple.com/us/artist/6lack/1016633280",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/63/06/ce6306bb-5830-af8f-8ebd-4eb7d3c14e1e/21UMGIM26092.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/f5/5d/50f55dcf-8741-5345-b52e-54aef9f20daf/26UM1IM46954.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/vault-6-ep/6836598663"
+      },
+      {
+        "artistName": "Remi Wolf",
+        "id": "6800467151",
+        "name": "Mud",
+        "releaseDate": "2026-10-09",
+        "kind": "albums",
+        "artistId": "1223869670",
+        "artistUrl": "https://music.apple.com/us/artist/remi-wolf/1223869670",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/c6/db/9ec6db05-040b-4e63-c099-42406602a4e7/26UMGIM96852.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "14",
@@ -1022,7 +1030,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/sour-video-version/1582274783"
+        "url": "https://music.apple.com/us/album/mud/6800467151"
       },
       {
         "artistName": "SZA",
@@ -1049,130 +1057,19 @@
         "url": "https://music.apple.com/us/album/sos-deluxe-lana/1794644675"
       },
       {
-        "artistName": "Drake",
-        "id": "1440841363",
-        "name": "Views",
-        "releaseDate": "2016-04-29",
+        "artistName": "SleepTherapy",
+        "id": "1884132534",
+        "name": "Thunderstorms For Sleep",
+        "releaseDate": "2026-03-03",
         "kind": "albums",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/us/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/0d/8b/f20d8bff-a927-ae98-6784-20a1f51cb23e/16UMGIM27642.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/views/1440841363"
-      },
-      {
-        "artistName": "Noah Kahan",
-        "id": "1728501020",
-        "name": "Stick Season (Forever)",
-        "releaseDate": "2024-02-09",
-        "kind": "albums",
-        "artistId": "328583953",
-        "artistUrl": "https://music.apple.com/us/artist/noah-kahan/328583953",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/d1/c9/45d1c98b-8753-4e02-ba23-80e0d9bd43cc/24UMGIM07395.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "20",
-            "name": "Alternative",
-            "url": "https://itunes.apple.com/us/genre/id20"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/stick-season-forever/1728501020"
-      },
-      {
-        "artistName": "Vince Guaraldi Trio",
-        "id": "1650319526",
-        "name": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
-        "releaseDate": "1965-12-09",
-        "kind": "albums",
-        "artistId": "2084011",
-        "artistUrl": "https://music.apple.com/us/artist/vince-guaraldi-trio/2084011",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/100x100bb.jpg",
+        "artistId": "993038489",
+        "artistUrl": "https://music.apple.com/us/artist/sleeptherapy/993038489",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "8",
-            "name": "Holiday",
-            "url": "https://itunes.apple.com/us/genre/id8"
-          },
-          {
-            "genreId": "16",
-            "name": "Soundtrack",
-            "url": "https://itunes.apple.com/us/genre/id16"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526"
-      },
-      {
-        "artistName": "Future",
-        "id": "1621803882",
-        "name": "I NEVER LIKED YOU",
-        "releaseDate": "2022-04-29",
-        "kind": "albums",
-        "artistId": "128050210",
-        "artistUrl": "https://music.apple.com/us/artist/future/128050210",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/i-never-liked-you/1621803882"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1440871397",
-        "name": "Starboy",
-        "releaseDate": "2016-11-25",
-        "kind": "albums",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/us/artist/the-weeknd/479756766",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/us/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "17",
-            "name": "Dance",
-            "url": "https://itunes.apple.com/us/genre/id17"
           },
           {
             "genreId": "7",
@@ -1180,23 +1077,22 @@
             "url": "https://itunes.apple.com/us/genre/id7"
           }
         ],
-        "url": "https://music.apple.com/us/album/starboy/1440871397"
+        "url": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534"
       },
       {
-        "artistName": "Rylo Rodriguez",
-        "id": "6786552367",
-        "name": "S.K.A.T.E.",
-        "releaseDate": "2026-07-03",
+        "artistName": "Mack Geiger",
+        "id": "6825883834",
+        "name": "Dying In This House",
+        "releaseDate": "2026-11-06",
         "kind": "albums",
-        "artistId": "1315498588",
-        "artistUrl": "https://music.apple.com/us/artist/rylo-rodriguez/1315498588",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/fd/64e0fdb9-9cf4-4e76-7493-cf9403d2dab3/26UMGIM85125.rgb.jpg/100x100bb.jpg",
+        "artistId": "1793284156",
+        "artistUrl": "https://music.apple.com/us/artist/mack-geiger/1793284156",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
+            "genreId": "6",
+            "name": "Country",
+            "url": "https://itunes.apple.com/us/genre/id6"
           },
           {
             "genreId": "34",
@@ -1204,23 +1100,23 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/s-k-a-t-e/6786552367"
+        "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834"
       },
       {
-        "artistName": "NoCap",
-        "id": "6776432217",
-        "name": "Heaven on Mars",
-        "releaseDate": "2026-10-02",
+        "artistName": "Morgan Wallen",
+        "id": "1818423949",
+        "name": "One Thing At A Time",
+        "releaseDate": "2023-03-03",
         "kind": "albums",
-        "artistId": "1237732480",
-        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
+        "artistId": "829142092",
+        "artistUrl": "https://music.apple.com/us/artist/morgan-wallen/829142092",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/87/41/ae874195-6c56-cc5a-332b-13e677f4bd66/075679572530.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/eb/b3/82ebb3c6-2bd4-31fd-0eb9-57667f3590e1/00602455239419_Cover.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
+            "genreId": "6",
+            "name": "Country",
+            "url": "https://itunes.apple.com/us/genre/id6"
           },
           {
             "genreId": "34",
@@ -1228,23 +1124,23 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/heaven-on-mars/6776432217"
+        "url": "https://music.apple.com/us/album/one-thing-at-a-time/1818423949"
       },
       {
-        "artistName": "Kanye West",
-        "id": "1451901307",
-        "name": "Graduation",
-        "releaseDate": "2007-09-11",
+        "artistName": "Olivia Rodrigo",
+        "id": "1582274783",
+        "name": "SOUR (Video Version)",
+        "releaseDate": "2021-05-21",
         "kind": "albums",
-        "artistId": "2715720",
-        "artistUrl": "https://music.apple.com/us/artist/kanye-west/2715720",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/db/2c/2fdb2c9d-171c-c6dc-57ee-4bae2b4bb11a/07UMGIM12671.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ce/63/06/ce6306bb-5830-af8f-8ebd-4eb7d3c14e1e/21UMGIM26092.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
           },
           {
             "genreId": "34",
@@ -1252,7 +1148,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/graduation/1451901307"
+        "url": "https://music.apple.com/us/album/sour-video-version/1582274783"
       },
       {
         "artistName": "Frank Ocean",
@@ -1284,43 +1180,20 @@
         "url": "https://music.apple.com/us/album/blonde/1146195596"
       },
       {
-        "artistName": "Westside Gunn",
-        "id": "6825097873",
-        "name": "HEELMATIC",
-        "releaseDate": "2026-11-13",
+        "artistName": "Future",
+        "id": "1621803882",
+        "name": "I NEVER LIKED YOU",
+        "releaseDate": "2022-04-29",
         "kind": "albums",
-        "artistId": "829760702",
-        "artistUrl": "https://music.apple.com/us/artist/westside-gunn/829760702",
+        "artistId": "128050210",
+        "artistUrl": "https://music.apple.com/us/artist/future/128050210",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/52/57/b0525718-8b45-0dbc-5ca8-fa839ad1707a/711641044048.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
           {
             "genreId": "18",
             "name": "Hip-Hop/Rap",
             "url": "https://itunes.apple.com/us/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/heelmatic/6825097873"
-      },
-      {
-        "artistName": "SIENNA SPIRO",
-        "id": "6769552402",
-        "name": "Visitor (Deluxe)",
-        "releaseDate": "2026-07-03",
-        "kind": "albums",
-        "artistId": "1745678083",
-        "artistUrl": "https://music.apple.com/us/artist/sienna-spiro/1745678083",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
           },
           {
             "genreId": "34",
@@ -1328,7 +1201,31 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/visitor-deluxe/6769552402"
+        "url": "https://music.apple.com/us/album/i-never-liked-you/1621803882"
+      },
+      {
+        "artistName": "Noah Kahan",
+        "id": "1728501020",
+        "name": "Stick Season (Forever)",
+        "releaseDate": "2024-02-09",
+        "kind": "albums",
+        "artistId": "328583953",
+        "artistUrl": "https://music.apple.com/us/artist/noah-kahan/328583953",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/d1/c9/45d1c98b-8753-4e02-ba23-80e0d9bd43cc/24UMGIM07395.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/us/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/stick-season-forever/1728501020"
       },
       {
         "artistName": "Drake",
@@ -1353,6 +1250,58 @@
           }
         ],
         "url": "https://music.apple.com/us/album/certified-lover-boy/1584281467"
+      },
+      {
+        "artistName": "Rylo Rodriguez",
+        "id": "6786552367",
+        "name": "S.K.A.T.E.",
+        "releaseDate": "2026-07-03",
+        "kind": "albums",
+        "artistId": "1315498588",
+        "artistUrl": "https://music.apple.com/us/artist/rylo-rodriguez/1315498588",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/e0/fd/64e0fdb9-9cf4-4e76-7493-cf9403d2dab3/26UMGIM85125.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/s-k-a-t-e/6786552367"
+      },
+      {
+        "artistName": "Mariah Carey",
+        "id": "1480780245",
+        "name": "Merry Christmas (Deluxe Anniversary Edition)",
+        "releaseDate": "1994-10-28",
+        "kind": "albums",
+        "artistId": "91853",
+        "artistUrl": "https://music.apple.com/us/artist/mariah-carey/91853",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/db/b1/1fdbb174-b7f3-2cb9-1e28-83e8137b95ae/886447958520.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/merry-christmas-deluxe-anniversary-edition/1480780245"
       },
       {
         "artistName": "Drake",
@@ -1384,39 +1333,15 @@
         "url": "https://music.apple.com/us/album/nothing-was-the-same-deluxe/1440829462"
       },
       {
-        "artistName": "ADÉLA",
-        "id": "6792883860",
-        "name": "PRIMA",
-        "releaseDate": "2026-09-04",
+        "artistName": "NoCap",
+        "id": "6776432217",
+        "name": "Heaven on Mars",
+        "releaseDate": "2026-10-02",
         "kind": "albums",
-        "artistId": "1765924916",
-        "artistUrl": "https://music.apple.com/us/artist/ad%C3%A9la/1765924916",
+        "artistId": "1237732480",
+        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/prima/6792883860"
-      },
-      {
-        "artistName": "Future",
-        "id": "6784327271",
-        "name": "The Real Me",
-        "releaseDate": "2026-07-10",
-        "kind": "albums",
-        "artistId": "128050210",
-        "artistUrl": "https://music.apple.com/us/artist/future/128050210",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/a0/75/8ea0757a-6859-9c50-e92b-944979cc0d53/196874557198.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/87/41/ae874195-6c56-cc5a-332b-13e677f4bd66/075679572530.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1429,31 +1354,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/the-real-me/6784327271"
-      },
-      {
-        "artistName": "Fatt Smaxk",
-        "id": "6801669602",
-        "name": "Smaxk Season 3: Banks House",
-        "releaseDate": "2026-08-20",
-        "kind": "albums",
-        "artistId": "1896351038",
-        "artistUrl": "https://music.apple.com/us/artist/fatt-smaxk/1896351038",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/22/08/d9220887-c67d-4c47-330d-3bcfc8b241d8/075679565495.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/smaxk-season-3-banks-house/6801669602"
+        "url": "https://music.apple.com/us/album/heaven-on-mars/6776432217"
       },
       {
         "artistName": "Drake",
@@ -1490,6 +1391,53 @@
         "url": "https://music.apple.com/us/album/thank-me-later/1440762388"
       },
       {
+        "artistName": "SIENNA SPIRO",
+        "id": "6769552402",
+        "name": "Visitor (Deluxe)",
+        "releaseDate": "2026-07-03",
+        "kind": "albums",
+        "artistId": "1745678083",
+        "artistUrl": "https://music.apple.com/us/artist/sienna-spiro/1745678083",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/visitor-deluxe/6769552402"
+      },
+      {
+        "artistName": "Kanye West",
+        "id": "1451901307",
+        "name": "Graduation",
+        "releaseDate": "2007-09-11",
+        "kind": "albums",
+        "artistId": "2715720",
+        "artistUrl": "https://music.apple.com/us/artist/kanye-west/2715720",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/db/2c/2fdb2c9d-171c-c6dc-57ee-4bae2b4bb11a/07UMGIM12671.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/graduation/1451901307"
+      },
+      {
         "artistName": "Morgan Wallen",
         "id": "1818409982",
         "name": "Dangerous: The Double Album",
@@ -1514,62 +1462,15 @@
         "url": "https://music.apple.com/us/album/dangerous-the-double-album/1818409982"
       },
       {
-        "artistName": "SleepTherapy",
-        "id": "1884132534",
-        "name": "Thunderstorms For Sleep",
-        "releaseDate": "2026-03-03",
+        "artistName": "Future",
+        "id": "6784327271",
+        "name": "The Real Me",
+        "releaseDate": "2026-07-10",
         "kind": "albums",
-        "artistId": "993038489",
-        "artistUrl": "https://music.apple.com/us/artist/sleeptherapy/993038489",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "7",
-            "name": "Electronic",
-            "url": "https://itunes.apple.com/us/genre/id7"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534"
-      },
-      {
-        "artistName": "Rihanna",
-        "id": "1440933869",
-        "name": "ANTI (Deluxe)",
-        "releaseDate": "2016-01-28",
-        "kind": "albums",
-        "artistId": "63346553",
-        "artistUrl": "https://music.apple.com/us/artist/rihanna/63346553",
+        "artistId": "128050210",
+        "artistUrl": "https://music.apple.com/us/artist/future/128050210",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e9/60/11e9600c-7f3a-424b-1643-97c69f7e8067/16UMGIM03373.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/anti-deluxe/1440933869"
-      },
-      {
-        "artistName": "Jack Harlow",
-        "id": "6829221591",
-        "name": "Sweet Action II",
-        "releaseDate": "2026-11-06",
-        "kind": "albums",
-        "artistId": "1047679432",
-        "artistUrl": "https://music.apple.com/us/artist/jack-harlow/1047679432",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3f/e8/443fe891-43ef-1f3d-a2e3-8a2bccae58e0/075679547897.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/a0/75/8ea0757a-6859-9c50-e92b-944979cc0d53/196874557198.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1582,7 +1483,31 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/sweet-action-ii/6829221591"
+        "url": "https://music.apple.com/us/album/the-real-me/6784327271"
+      },
+      {
+        "artistName": "ADÉLA",
+        "id": "6792883860",
+        "name": "PRIMA",
+        "releaseDate": "2026-09-04",
+        "kind": "albums",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/us/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/prima/6792883860"
       },
       {
         "artistName": "Drake",
@@ -1614,44 +1539,109 @@
         "url": "https://music.apple.com/us/album/scorpion/1418213110"
       },
       {
-        "artistName": "Sleepy Hallow",
-        "id": "6827331170",
-        "name": "STILL SLEEP ??",
+        "artistName": "Derrol & Deep Sleep Rain & Thunder",
+        "id": "1887612995",
+        "name": "Rain Sounds for Sleep",
+        "releaseDate": "2026-03-25",
+        "kind": "albums",
+        "artistId": "1520475076",
+        "artistUrl": "https://music.apple.com/us/artist/derrol/1520475076",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/44/e7/0644e783-62bc-4453-8d0c-0fc836141d09/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/rain-sounds-for-sleep/1887612995"
+      },
+      {
+        "artistName": "Justin Bieber",
+        "id": "1440640693",
+        "name": "Under The Mistletoe (Deluxe Edition)",
+        "releaseDate": "2011-11-01",
+        "kind": "albums",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/us/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/under-the-mistletoe-deluxe-edition/1440640693"
+      },
+      {
+        "artistName": "Fatt Smaxk",
+        "id": "6801669602",
+        "name": "Smaxk Season 3: Banks House",
+        "releaseDate": "2026-08-20",
+        "kind": "albums",
+        "artistId": "1896351038",
+        "artistUrl": "https://music.apple.com/us/artist/fatt-smaxk/1896351038",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/22/08/d9220887-c67d-4c47-330d-3bcfc8b241d8/075679565495.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/smaxk-season-3-banks-house/6801669602"
+      },
+      {
+        "artistName": "Offset",
+        "id": "6832783991",
+        "name": "GMFU",
         "releaseDate": "2026-11-13",
         "kind": "albums",
-        "artistId": "1266711112",
-        "artistUrl": "https://music.apple.com/us/artist/sleepy-hallow/1266711112",
+        "artistId": "3973268",
+        "artistUrl": "https://music.apple.com/us/artist/offset/3973268",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/bd/a7/edbda7a0-c48c-4fff-9cfe-4cef17984a9c/196874782088.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/100x100bb.jpg",
         "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
           {
             "genreId": "18",
             "name": "Hip-Hop/Rap",
             "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/still-sleep/6827331170"
+        "url": "https://music.apple.com/us/album/gmfu/6832783991"
       },
       {
-        "artistName": "Bryson Tiller",
-        "id": "1532924004",
-        "name": "T R A P S O U L (Deluxe)",
-        "releaseDate": "2015-09-25",
+        "artistName": "Rihanna",
+        "id": "1440933869",
+        "name": "ANTI (Deluxe)",
+        "releaseDate": "2016-01-28",
         "kind": "albums",
-        "artistId": "642591128",
-        "artistUrl": "https://music.apple.com/us/artist/bryson-tiller/642591128",
+        "artistId": "63346553",
+        "artistUrl": "https://music.apple.com/us/artist/rihanna/63346553",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/6d/cb/8f6dcb7d-e1a0-ba80-aa36-c0d7a1f2936e/886448736653.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e9/60/11e9600c-7f3a-424b-1643-97c69f7e8067/16UMGIM03373.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/us/genre/id15"
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
           },
           {
             "genreId": "34",
@@ -1659,31 +1649,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/t-r-a-p-s-o-u-l-deluxe/1532924004"
-      },
-      {
-        "artistName": "Anderson .Paak & Cordae",
-        "id": "6801692287",
-        "name": "Heavy Is The Crown",
-        "releaseDate": "2026-10-23",
-        "kind": "albums",
-        "artistId": "855484536",
-        "artistUrl": "https://music.apple.com/us/artist/anderson-paak/855484536",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/81/23/2b8123af-f191-32ea-e856-fc4ad33599b6/199316732108_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/heavy-is-the-crown/6801692287"
+        "url": "https://music.apple.com/us/album/anti-deluxe/1440933869"
       },
       {
         "artistName": "Tate McRae",
@@ -1710,6 +1676,30 @@
         "url": "https://music.apple.com/us/album/so-close-to-what-deluxe/1853104433"
       },
       {
+        "artistName": "Bryson Tiller",
+        "id": "1532924004",
+        "name": "T R A P S O U L (Deluxe)",
+        "releaseDate": "2015-09-25",
+        "kind": "albums",
+        "artistId": "642591128",
+        "artistUrl": "https://music.apple.com/us/artist/bryson-tiller/642591128",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/6d/cb/8f6dcb7d-e1a0-ba80-aa36-c0d7a1f2936e/886448736653.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/t-r-a-p-s-o-u-l-deluxe/1532924004"
+      },
+      {
         "artistName": "Drake",
         "id": "1716979097",
         "name": "For All The Dogs Scary Hours Edition",
@@ -1732,6 +1722,174 @@
           }
         ],
         "url": "https://music.apple.com/us/album/for-all-the-dogs-scary-hours-edition/1716979097"
+      },
+      {
+        "artistName": "Latto",
+        "id": "6774372200",
+        "name": "Big Mama",
+        "releaseDate": "2026-05-29",
+        "kind": "albums",
+        "artistId": "419799506",
+        "artistUrl": "https://music.apple.com/us/artist/latto/419799506",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/75/0f/78750f43-51a6-972d-b0e9-127fe0b00d85/196874450932.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/big-mama/6774372200"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1581531934",
+        "name": "SoulFly (Deluxe Version)",
+        "releaseDate": "2021-03-26",
+        "kind": "albums",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/05/95/58/059558a0-b73a-56f8-74de-854786d9968e/886449496983.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/soulfly-deluxe-version/1581531934"
+      },
+      {
+        "artistName": "Lil Durk",
+        "id": "1631419758",
+        "name": "7220 (Deluxe)",
+        "releaseDate": "2022-03-11",
+        "kind": "albums",
+        "artistId": "541282483",
+        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/d6/b9/53d6b9fb-8353-228d-d846-f13171d94a2d/196589267719.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/7220-deluxe/1631419758"
+      },
+      {
+        "artistName": "Lil Baby",
+        "id": "1534816297",
+        "name": "My Turn (Deluxe)",
+        "releaseDate": "2020-02-28",
+        "kind": "albums",
+        "artistId": "1276656483",
+        "artistUrl": "https://music.apple.com/us/artist/lil-baby/1276656483",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/97/3a/70973a36-b897-e20e-4698-c05d4f5ee24f/20UMGIM30253.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/my-turn-deluxe/1534816297"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1736994915",
+        "name": "GUTS (spilled)",
+        "releaseDate": "2023-09-08",
+        "kind": "albums",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/4c/6a/5a4c6aac-318a-b5a6-a481-15141d65fddc/24UMGIM30484.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/guts-spilled/1736994915"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1705141548",
+        "name": "Nostalgia",
+        "releaseDate": "2023-09-15",
+        "kind": "albums",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/a7/ea/5ba7eac4-dbbd-8ebf-7ec4-92ee97a442c3/196871436434.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/nostalgia/1705141548"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1742057774",
+        "name": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
+        "releaseDate": "2024-04-19",
+        "kind": "albums",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/86/59/a486593a-53c9-1c2a-5122-8f25339f7359/24UMGIM44778.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/the-tortured-poets-department-the-anthology/1742057774"
       },
       {
         "artistName": "Fuerza Regida",
@@ -1759,54 +1917,6 @@
       },
       {
         "artistName": "Rod Wave",
-        "id": "1581531934",
-        "name": "SoulFly (Deluxe Version)",
-        "releaseDate": "2021-03-26",
-        "kind": "albums",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/05/95/58/059558a0-b73a-56f8-74de-854786d9968e/886449496983.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/soulfly-deluxe-version/1581531934"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1705141548",
-        "name": "Nostalgia",
-        "releaseDate": "2023-09-15",
-        "kind": "albums",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/a7/ea/5ba7eac4-dbbd-8ebf-7ec4-92ee97a442c3/196871436434.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/nostalgia/1705141548"
-      },
-      {
-        "artistName": "Rod Wave",
         "id": "1772368554",
         "name": "Last Lap",
         "releaseDate": "2024-10-11",
@@ -1830,15 +1940,15 @@
         "url": "https://music.apple.com/us/album/last-lap/1772368554"
       },
       {
-        "artistName": "Lil Durk",
-        "id": "1631419758",
-        "name": "7220 (Deluxe)",
-        "releaseDate": "2022-03-11",
+        "artistName": "Kendrick Lamar",
+        "id": "1471264092",
+        "name": "good kid, m.A.A.d city (Deluxe)",
+        "releaseDate": "2012-10-22",
         "kind": "albums",
-        "artistId": "541282483",
-        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
+        "artistId": "368183298",
+        "artistUrl": "https://music.apple.com/us/artist/kendrick-lamar/368183298",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/d6/b9/53d6b9fb-8353-228d-d846-f13171d94a2d/196589267719.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/9e/6a/ac9e6ad5-27a5-baef-0e33-795b2f42c3cf/12UMGIM52990.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1851,97 +1961,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/7220-deluxe/1631419758"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736994915",
-        "name": "GUTS (spilled)",
-        "releaseDate": "2023-09-08",
-        "kind": "albums",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/4c/6a/5a4c6aac-318a-b5a6-a481-15141d65fddc/24UMGIM30484.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/guts-spilled/1736994915"
-      },
-      {
-        "artistName": "Lil Baby",
-        "id": "1534816297",
-        "name": "My Turn (Deluxe)",
-        "releaseDate": "2020-02-28",
-        "kind": "albums",
-        "artistId": "1276656483",
-        "artistUrl": "https://music.apple.com/us/artist/lil-baby/1276656483",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/97/3a/70973a36-b897-e20e-4698-c05d4f5ee24f/20UMGIM30253.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/my-turn-deluxe/1534816297"
-      },
-      {
-        "artistName": "U2",
-        "id": "6833589758",
-        "name": "Carnaval De Luz (Deluxe Edition)",
-        "releaseDate": "2026-11-12",
-        "kind": "albums",
-        "artistId": "78500",
-        "artistUrl": "https://music.apple.com/us/artist/u2/78500",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/1f/4c/8d1f4cb0-fe24-5bf5-c912-764b62c9f287/26UM1IM19145.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "20",
-            "name": "Alternative",
-            "url": "https://itunes.apple.com/us/genre/id20"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/carnaval-de-luz-deluxe-edition/6833589758"
-      },
-      {
-        "artistName": "Derrol & Deep Sleep Rain & Thunder",
-        "id": "1887612995",
-        "name": "Rain Sounds for Sleep",
-        "releaseDate": "2026-03-25",
-        "kind": "albums",
-        "artistId": "1520475076",
-        "artistUrl": "https://music.apple.com/us/artist/derrol/1520475076",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/44/e7/0644e783-62bc-4453-8d0c-0fc836141d09/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/rain-sounds-for-sleep/1887612995"
+        "url": "https://music.apple.com/us/album/good-kid-m-a-a-d-city-deluxe/1471264092"
       },
       {
         "artistName": "Harry Styles",
@@ -1965,6 +1985,76 @@
           }
         ],
         "url": "https://music.apple.com/us/album/kiss-all-the-time-disco-occasionally/1870984032"
+      },
+      {
+        "artistName": "Cheema Y & Gur Sidhu",
+        "id": "6838298907",
+        "name": "Area 51",
+        "releaseDate": "2026-11-27",
+        "kind": "albums",
+        "artistId": "1533522190",
+        "artistUrl": "https://music.apple.com/us/artist/cheema-y/1533522190",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/99/12/e1991268-dae1-c79f-a096-1f0465964e6f/711641361428.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/area-51/6838298907"
+      },
+      {
+        "artistName": "Snoh Aalegra",
+        "id": "6819862096",
+        "name": "Legendary Love",
+        "releaseDate": "2026-11-13",
+        "kind": "albums",
+        "artistId": "891968156",
+        "artistUrl": "https://music.apple.com/us/artist/snoh-aalegra/891968156",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/legendary-love/6819862096"
+      },
+      {
+        "artistName": "Frank Ocean",
+        "id": "1440765580",
+        "name": "channel ORANGE",
+        "releaseDate": "2012-07-10",
+        "kind": "albums",
+        "artistId": "442122051",
+        "artistUrl": "https://music.apple.com/us/artist/frank-ocean/442122051",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/f8/63/04f863fc-2852-604f-c910-a97ac069506b/12UMGIM40339.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/channel-orange/1440765580"
       },
       {
         "artistName": "Taylor Swift",
@@ -2015,44 +2105,42 @@
         "url": "https://music.apple.com/us/album/un-verano-sin-ti/1622045624"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "1742057774",
-        "name": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
-        "releaseDate": "2024-04-19",
+        "artistName": "Kelly Clarkson",
+        "id": "1537216364",
+        "name": "Wrapped In Red (Deluxe Version)",
+        "releaseDate": "2013-10-25",
         "kind": "albums",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/86/59/a486593a-53c9-1c2a-5122-8f25339f7359/24UMGIM44778.rgb.jpg/100x100bb.jpg",
+        "artistId": "316265",
+        "artistUrl": "https://music.apple.com/us/artist/kelly-clarkson/316265",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
           {
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
           }
         ],
-        "url": "https://music.apple.com/us/album/the-tortured-poets-department-the-anthology/1742057774"
+        "url": "https://music.apple.com/us/album/wrapped-in-red-deluxe-version/1537216364"
       },
       {
-        "artistName": "Kendrick Lamar",
-        "id": "1471264092",
-        "name": "good kid, m.A.A.d city (Deluxe)",
-        "releaseDate": "2012-10-22",
+        "artistName": "Nat \"King\" Cole",
+        "id": "1435551048",
+        "name": "The Christmas Song (Expanded Edition)",
+        "releaseDate": "1960-01-01",
         "kind": "albums",
-        "artistId": "368183298",
-        "artistUrl": "https://music.apple.com/us/artist/kendrick-lamar/368183298",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ac/9e/6a/ac9e6ad5-27a5-baef-0e33-795b2f42c3cf/12UMGIM52990.rgb.jpg/100x100bb.jpg",
+        "artistId": "42616562",
+        "artistUrl": "https://music.apple.com/us/artist/nat-king-cole/42616562",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
           },
           {
             "genreId": "34",
@@ -2060,55 +2148,7 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/good-kid-m-a-a-d-city-deluxe/1471264092"
-      },
-      {
-        "artistName": "Latto",
-        "id": "6774372200",
-        "name": "Big Mama",
-        "releaseDate": "2026-05-29",
-        "kind": "albums",
-        "artistId": "419799506",
-        "artistUrl": "https://music.apple.com/us/artist/latto/419799506",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/75/0f/78750f43-51a6-972d-b0e9-127fe0b00d85/196874450932.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/big-mama/6774372200"
-      },
-      {
-        "artistName": "Kanye West",
-        "id": "1440621197",
-        "name": "My Beautiful Dark Twisted Fantasy (Deluxe Edition (Explicit))",
-        "releaseDate": "2010-01-01",
-        "kind": "albums",
-        "artistId": "2715720",
-        "artistUrl": "https://music.apple.com/us/artist/kanye-west/2715720",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/79/36/4f/79364f95-df81-e427-f989-86ae4df1c3b9/10UMGIM30072.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/my-beautiful-dark-twisted-fantasy-deluxe-edition-explicit/1440621197"
+        "url": "https://music.apple.com/us/album/the-christmas-song-expanded-edition/1435551048"
       },
       {
         "artistName": "Billie Eilish",
@@ -2134,38 +2174,44 @@
         "url": "https://music.apple.com/us/album/hit-me-hard-and-soft/1739659134"
       },
       {
-        "artistName": "Ella Langley",
-        "id": "1770160322",
-        "name": "still hungover",
-        "releaseDate": "2024-11-01",
+        "artistName": "2Pac",
+        "id": "1588480719",
+        "name": "All Eyez On Me",
+        "releaseDate": "1996-02-13",
         "kind": "albums",
-        "artistId": "1384373733",
-        "artistUrl": "https://music.apple.com/us/artist/ella-langley/1384373733",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/f1/65/eff16551-2b83-202a-f923-a655a57c61b8/196872452563.jpg/100x100bb.jpg",
+        "artistId": "105998",
+        "artistUrl": "https://music.apple.com/us/artist/2pac/105998",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "6",
-            "name": "Country",
-            "url": "https://itunes.apple.com/us/genre/id6"
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
           },
           {
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/us/genre/id21"
           }
         ],
-        "url": "https://music.apple.com/us/album/still-hungover/1770160322"
+        "url": "https://music.apple.com/us/album/all-eyez-on-me/1588480719"
       },
       {
-        "artistName": "Frank Ocean",
-        "id": "1440765580",
-        "name": "channel ORANGE",
-        "releaseDate": "2012-07-10",
+        "artistName": "Sabrina Carpenter",
+        "id": "1819861154",
+        "name": "Man’s Best Friend",
+        "releaseDate": "2025-08-29",
         "kind": "albums",
-        "artistId": "442122051",
-        "artistUrl": "https://music.apple.com/us/artist/frank-ocean/442122051",
+        "artistId": "390647681",
+        "artistUrl": "https://music.apple.com/us/artist/sabrina-carpenter/390647681",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/f8/63/04f863fc-2852-604f-c910-a97ac069506b/12UMGIM40339.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/bc/ef/ccbcefb5-cf3a-1c55-0173-c37602827c7a/25UMGIM81699.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "14",
@@ -2176,14 +2222,9 @@
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/us/genre/id15"
           }
         ],
-        "url": "https://music.apple.com/us/album/channel-orange/1440765580"
+        "url": "https://music.apple.com/us/album/mans-best-friend/1819861154"
       },
       {
         "artistName": "Drake & 21 Savage",
@@ -2210,38 +2251,15 @@
         "url": "https://music.apple.com/us/album/her-loss/1652998965"
       },
       {
-        "artistName": "Kendrick Lamar",
-        "id": "1781270319",
-        "name": "GNX",
-        "releaseDate": "2024-11-22",
+        "artistName": "Lana Del Rey",
+        "id": "1440811595",
+        "name": "Born to Die",
+        "releaseDate": "2012-01-27",
         "kind": "albums",
-        "artistId": "368183298",
-        "artistUrl": "https://music.apple.com/us/artist/kendrick-lamar/368183298",
+        "artistId": "464296584",
+        "artistUrl": "https://music.apple.com/us/artist/lana-del-rey/464296584",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-Hop/Rap",
-            "url": "https://itunes.apple.com/us/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/gnx/1781270319"
-      },
-      {
-        "artistName": "Kings of Leon",
-        "id": "6802901441",
-        "name": "O My Beloved",
-        "releaseDate": "2026-11-06",
-        "kind": "albums",
-        "artistId": "1883403",
-        "artistUrl": "https://music.apple.com/us/artist/kings-of-leon/1883403",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/84/79/c2847988-ab33-0de8-0dc3-ebf0c6cbd0b4/00823375343684_Cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/d9/63/5fd96387-45fa-6b94-afd8-7b2c4a24a93b/11UMGIM38959.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "20",
@@ -2252,9 +2270,47 @@
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/us/genre/id14"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/us/genre/id21"
           }
         ],
-        "url": "https://music.apple.com/us/album/o-my-beloved/6802901441"
+        "url": "https://music.apple.com/us/album/born-to-die/1440811595"
+      },
+      {
+        "artistName": "Pentatonix",
+        "id": "1484130985",
+        "name": "The Best Of Pentatonix Christmas",
+        "releaseDate": "2019-11-20",
+        "kind": "albums",
+        "artistId": "466047278",
+        "artistUrl": "https://music.apple.com/us/artist/pentatonix/466047278",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/46/7d/b8467deb-c828-1ce9-6573-2e1303608a26/886447949801.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "8",
+            "name": "Holiday",
+            "url": "https://itunes.apple.com/us/genre/id8"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/us/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/the-best-of-pentatonix-christmas/1484130985"
       },
       {
         "artistName": "Junior H",
@@ -2281,61 +2337,15 @@
         "url": "https://music.apple.com/us/album/%24ad-boyz-4-life-ii/1709355600"
       },
       {
-        "artistName": "Michael Jackson",
-        "id": "269572838",
-        "name": "Thriller",
-        "releaseDate": "1982-11-29",
+        "artistName": "PARTYNEXTDOOR",
+        "id": "1738702582",
+        "name": "PARTYNEXTDOOR 4 (P4)",
+        "releaseDate": "2024-04-26",
         "kind": "albums",
-        "artistId": "32940",
-        "artistUrl": "https://music.apple.com/us/artist/michael-jackson/32940",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/us/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/thriller/269572838"
-      },
-      {
-        "artistName": "Benj Pasek & Justin Paul, Hugh Jackman",
-        "id": "1436091603",
-        "name": "The Greatest Showman (Original Motion Picture Soundtrack) [Sing-A-Long Edition]",
-        "releaseDate": "2017-12-08",
-        "kind": "albums",
-        "artistId": "1524860782",
-        "artistUrl": "https://music.apple.com/us/artist/pasek-paul/1524860782",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/91/b0/cf91b07c-aca2-4511-e61c-63d13b8d1117/075679868770.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          },
-          {
-            "genreId": "16",
-            "name": "Soundtrack",
-            "url": "https://itunes.apple.com/us/genre/id16"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/the-greatest-showman-original-motion-picture/1436091603"
-      },
-      {
-        "artistName": "SZA",
-        "id": "1657869377",
-        "name": "SOS",
-        "releaseDate": "2022-12-09",
-        "kind": "albums",
-        "artistId": "605800394",
-        "artistUrl": "https://music.apple.com/us/artist/sza/605800394",
+        "artistId": "666648192",
+        "artistUrl": "https://music.apple.com/us/artist/partynextdoor/666648192",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/de/c5/0ddec5e3-42f6-c550-6227-55dcd7d6b89a/39029.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "15",
@@ -2348,28 +2358,41 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/sos/1657869377"
+        "url": "https://music.apple.com/us/album/partynextdoor-4-p4/1738702582"
       },
       {
-        "artistName": "Various Artists",
-        "id": "1647061641",
-        "name": "Classic Christmas",
-        "releaseDate": "2022-09-30",
+        "artistName": "The Weeknd",
+        "id": "1440826239",
+        "name": "Beauty Behind the Madness",
+        "releaseDate": "2015-08-28",
         "kind": "albums",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/73/98/2f/73982f3a-7c79-ed56-8857-0adae57aea37/196589481887.jpg/100x100bb.jpg",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/us/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/cd/1a/40cd1a65-7948-eb96-74c6-1c4b3497456c/15UMGIM36513.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "8",
-            "name": "Holiday",
-            "url": "https://itunes.apple.com/us/genre/id8"
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/us/genre/id15"
           },
           {
             "genreId": "34",
             "name": "Music",
             "url": "https://itunes.apple.com/us/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/us/genre/id17"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/us/genre/id21"
           }
         ],
-        "url": "https://music.apple.com/us/album/classic-christmas/1647061641"
+        "url": "https://music.apple.com/us/album/beauty-behind-the-madness/1440826239"
       },
       {
         "artistName": "Loe Shimmy",
@@ -2396,38 +2419,15 @@
         "url": "https://music.apple.com/us/album/pretty-girlz-run-the-world/6790948448"
       },
       {
-        "artistName": "Olivia Rodrigo, Rachel Zegler & Flatland Cavalry",
-        "id": "1714727603",
-        "name": "The Hunger Games: The Ballad of Songbirds & Snakes (Music From & Inspired By)",
-        "releaseDate": "2023-11-17",
+        "artistName": "SZA",
+        "id": "1657869377",
+        "name": "SOS",
+        "releaseDate": "2022-12-09",
         "kind": "albums",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/5c/8e/175c8ec4-a8fd-6a14-5a1e-ea5917a1e687/23UM1IM46888.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "16",
-            "name": "Soundtrack",
-            "url": "https://itunes.apple.com/us/genre/id16"
-          },
-          {
-            "genreId": "34",
-            "name": "Music",
-            "url": "https://itunes.apple.com/us/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/us/album/the-hunger-games-the-ballad-of-songbirds-snakes/1714727603"
-      },
-      {
-        "artistName": "Chris Brown",
-        "id": "6780611205",
-        "name": "BROWN (The Chocolate Edition)",
-        "releaseDate": "2026-06-19",
-        "kind": "albums",
-        "artistId": "95705522",
-        "artistUrl": "https://music.apple.com/us/artist/chris-brown/95705522",
+        "artistId": "605800394",
+        "artistUrl": "https://music.apple.com/us/artist/sza/605800394",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/21/fd/8221fd58-b1bc-6469-a619-5091fe45b9c0/196874484470.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "15",
@@ -2440,7 +2440,31 @@
             "url": "https://itunes.apple.com/us/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/us/album/brown-the-chocolate-edition/6780611205"
+        "url": "https://music.apple.com/us/album/sos/1657869377"
+      },
+      {
+        "artistName": "Jack Harlow",
+        "id": "6829221591",
+        "name": "Sweet Action II",
+        "releaseDate": "2026-11-06",
+        "kind": "albums",
+        "artistId": "1047679432",
+        "artistUrl": "https://music.apple.com/us/artist/jack-harlow/1047679432",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3f/e8/443fe891-43ef-1f3d-a2e3-8a2bccae58e0/075679547897.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/us/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Music",
+            "url": "https://itunes.apple.com/us/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/us/album/sweet-action-ii/6829221591"
       }
     ]
   }
