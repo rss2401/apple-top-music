@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202607",
@@ -29,10 +29,23 @@
     },
     {
       "month": "202611",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 97,
+      "id": "pl.ffa2178ab08f4080bcf4075e14a1c3fe",
+      "name": "Hits R&B",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/63/d9/e7/63d9e746-0e0c-8a74-725d-46d126ba7077/U0MtTVMtV1ctUl9CX0hpdHMtQURBTV9JRD0xNDY1OTg4MTQ4LnBuZw.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/hits-r-b/pl.ffa2178ab08f4080bcf4075e14a1c3fe"
+    },
+    {
+      "month": "202611",
       "country": "us",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 31,
+      "rank": 37,
       "id": "pl.ffa2178ab08f4080bcf4075e14a1c3fe",
       "name": "R&B Hits",
       "kind": "playlists",

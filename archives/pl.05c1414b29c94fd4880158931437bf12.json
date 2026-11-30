@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 69,
+      "id": "pl.05c1414b29c94fd4880158931437bf12",
+      "name": "A Very Gospel Christmas",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/68/af/fe/68affe5f-0ca8-edf4-1088-236131d8e59a/7c068d25-1023-4668-bc15-e7cb46982839.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/a-very-gospel-christmas/pl.05c1414b29c94fd4880158931437bf12"
+    }
+  ]
+}
