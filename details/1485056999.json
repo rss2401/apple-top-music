@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1432797144,
+      "trackId": 1485056999,
+      "artistName": "Hurra Kinderlieder",
+      "trackName": "Guten Appetit",
+      "trackCensoredName": "Guten Appetit",
+      "artistViewUrl": "https://music.apple.com/de/artist/hurra-kinderlieder/1432797144?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/guten-appetit/1485056999?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video123/v4/cd/f9/3b/cdf93bbf-732c-61d0-3518-ef857941f944/mzvf_2078287826364535905.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/27/3c/41273cc2-8c1e-08fe-7413-24fdb28ee5ec/19UMGIM94428.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/27/3c/41273cc2-8c1e-08fe-7413-24fdb28ee5ec/19UMGIM94428.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/27/3c/41273cc2-8c1e-08fe-7413-24fdb28ee5ec/19UMGIM94428.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2018-03-09T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 181950,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Musik für Kinder"
+    }
+  ]
+}
