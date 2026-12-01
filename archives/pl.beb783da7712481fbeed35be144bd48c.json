@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202607",
@@ -33,6 +33,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 7,
+      "id": "pl.beb783da7712481fbeed35be144bd48c",
+      "name": "A-List：国语流行",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f8/56/3a/f8563a11-247e-2158-94ac-4e1b6e1c153f/f8be246e-6d72-4edf-afb4-46526238af84.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.beb783da7712481fbeed35be144bd48c"
+    },
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 6,
       "id": "pl.beb783da7712481fbeed35be144bd48c",
       "name": "A-List：国语流行",
       "kind": "playlists",

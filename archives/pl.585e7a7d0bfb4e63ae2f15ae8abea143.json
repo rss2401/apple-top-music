@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202610",
@@ -20,6 +20,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 44,
+      "id": "pl.585e7a7d0bfb4e63ae2f15ae8abea143",
+      "name": "Soirée 2026 🪩 Playlist Ambiance Fête",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/j_bnOPblp-NXdvszWOnDkg/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/soir%C3%A9e-2026-playlist-ambiance-f%C3%AAte/pl.585e7a7d0bfb4e63ae2f15ae8abea143"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 56,
       "id": "pl.585e7a7d0bfb4e63ae2f15ae8abea143",
       "name": "Soirée 2026 🪩 Playlist Ambiance Fête",
       "kind": "playlists",

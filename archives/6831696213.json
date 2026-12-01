@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 78,
+      "artistName": "Ms. Rachel",
+      "id": "6831696213",
+      "name": "Caterpillar",
+      "releaseDate": "2026-11-11",
+      "kind": "music-videos",
+      "artistId": "1733956832",
+      "artistUrl": "https://music.apple.com/gb/artist/ms-rachel/1733956832",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/0b/b3/930bb38e-6f46-c188-a841-992e905f2bea/Job5f0f4657-5225-4e05-98cd-d572f4af5016-252468545-PreviewImage_preview_image_10000_video_sdr-Time1793989469376.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Children’s Music"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/caterpillar/6831696213"
+    }
+  ]
+}
