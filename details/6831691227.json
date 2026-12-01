@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1733956832,
+      "trackId": 6831691227,
+      "artistName": "Ms. Rachel",
+      "trackName": "I Could Be Your Friend",
+      "trackCensoredName": "I Could Be Your Friend",
+      "artistViewUrl": "https://books.apple.com/gb/author/ms-rachel/id1733956832?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/i-could-be-your-friend/6831691227?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/80/f0/0780f008-5ea9-c098-4c1a-ccfb2b46d1b0/Job0d3b23f0-6a7f-45f8-ac28-17b4837b2568-252456994-PreviewImage_preview_image_10000_video_sdr-Time1793984346412.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/80/f0/0780f008-5ea9-c098-4c1a-ccfb2b46d1b0/Job0d3b23f0-6a7f-45f8-ac28-17b4837b2568-252456994-PreviewImage_preview_image_10000_video_sdr-Time1793984346412.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/80/f0/0780f008-5ea9-c098-4c1a-ccfb2b46d1b0/Job0d3b23f0-6a7f-45f8-ac28-17b4837b2568-252456994-PreviewImage_preview_image_10000_video_sdr-Time1793984346412.png/100x100bb.jpg",
+      "releaseDate": "2026-11-11T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Children’s Music"
+    }
+  ]
+}

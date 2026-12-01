@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "wrapperType": "track",
@@ -124,6 +124,38 @@
       "country": "CHN",
       "currency": "CNY",
       "primaryGenreName": "另类/独立"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 697833299,
+      "collectionId": 6781051268,
+      "trackId": 6781051586,
+      "artistName": "Phoebe Bridgers",
+      "collectionName": "Lost Weekend",
+      "trackName": "Lost Weekend",
+      "collectionCensoredName": "Lost Weekend",
+      "trackCensoredName": "Lost Weekend",
+      "artistViewUrl": "https://music.apple.com/fr/artist/phoebe-bridgers/697833299?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/music-video/lost-weekend/6781051586?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/lost-weekend/6781051586?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/27/f1/40/27f140d8-3439-ec2d-ee21-31e94fa06c6a/mzvf_12713312791441414595.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6a/89/9c/6a899c1b-fe4d-1e40-7486-70797a12427d/ticket.gxljrcmm.jpeg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6a/89/9c/6a899c1b-fe4d-1e40-7486-70797a12427d/ticket.gxljrcmm.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6a/89/9c/6a899c1b-fe4d-1e40-7486-70797a12427d/ticket.gxljrcmm.jpeg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-08-14T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 17,
+      "trackNumber": 17,
+      "trackTimeMillis": 15062,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Alternative"
     }
   ]
 }

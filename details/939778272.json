@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1419227,
+      "collectionId": 939775882,
+      "trackId": 939778272,
+      "artistName": "Beyoncé",
+      "collectionName": "BEYONCÉ (Platinum Edition)",
+      "trackName": "Grown Woman",
+      "collectionCensoredName": "BEYONCÉ (Platinum Edition)",
+      "trackCensoredName": "Grown Woman",
+      "artistViewUrl": "https://music.apple.com/gb/artist/beyonc%C3%A9/1419227?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/music-video/grown-woman/939778272?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/grown-woman/939778272?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/4a/b2/57/4ab25744-4e6c-5e15-d341-daa5cbb4af9f/mzvf_15199270837457569246.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/68/a6/d4/68a6d4fc-ca43-1daf-b296-f298e2b0c967/dj.pacgmdhv.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/68/a6/d4/68a6d4fc-ca43-1daf-b296-f298e2b0c967/dj.pacgmdhv.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/68/a6/d4/68a6d4fc-ca43-1daf-b296-f298e2b0c967/dj.pacgmdhv.jpg/100x100bb.jpg",
+      "collectionPrice": 19.99,
+      "trackPrice": 1.89,
+      "releaseDate": "2014-11-24T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 4,
+      "discNumber": 3,
+      "trackCount": 49,
+      "trackNumber": 18,
+      "trackTimeMillis": 264150,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1733956832,
+      "trackId": 6831696213,
+      "artistName": "Ms. Rachel",
+      "trackName": "Caterpillar",
+      "trackCensoredName": "Caterpillar",
+      "artistViewUrl": "https://books.apple.com/gb/author/ms-rachel/id1733956832?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/caterpillar/6831696213?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/0b/b3/930bb38e-6f46-c188-a841-992e905f2bea/Job5f0f4657-5225-4e05-98cd-d572f4af5016-252468545-PreviewImage_preview_image_10000_video_sdr-Time1793989469376.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/0b/b3/930bb38e-6f46-c188-a841-992e905f2bea/Job5f0f4657-5225-4e05-98cd-d572f4af5016-252468545-PreviewImage_preview_image_10000_video_sdr-Time1793989469376.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/0b/b3/930bb38e-6f46-c188-a841-992e905f2bea/Job5f0f4657-5225-4e05-98cd-d572f4af5016-252468545-PreviewImage_preview_image_10000_video_sdr-Time1793989469376.png/100x100bb.jpg",
+      "releaseDate": "2026-11-11T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Children’s Music"
+    }
+  ]
+}
