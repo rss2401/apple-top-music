@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 29,
+      "artistName": "Freya Skye",
+      "id": "6838950027",
+      "name": "crushed",
+      "releaseDate": "2026-12-02",
+      "kind": "music-videos",
+      "artistId": "1541643053",
+      "artistUrl": "https://music.apple.com/gb/artist/freya-skye/1541643053",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/67/ae/7c/67ae7cc6-6eb9-a31a-b565-269494a2b7c9/26UM1IM50232.crop.jpg/100x69mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/crushed/6838950027"
+    }
+  ]
+}

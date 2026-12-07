@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -27,7 +27,7 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-music-videos",
-      "rank": 94,
+      "rank": 1,
       "artistName": "Jamie Miller",
       "id": "6838828360",
       "name": "Babydoll",
@@ -45,10 +45,31 @@
     },
     {
       "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 70,
+      "artistName": "Jamie Miller",
+      "id": "6838828360",
+      "name": "Babydoll",
+      "releaseDate": "2026-11-25",
+      "kind": "music-videos",
+      "artistId": "381183610",
+      "artistUrl": "https://music.apple.com/fr/artist/jamie-miller/381183610",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f5/3e/cb/f53ecb2c-a811-1c86-9127-050a27c1163a/26UM1IM46955.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/babydoll/6838828360"
+    },
+    {
+      "month": "202612",
       "country": "gb",
       "mediaType": "music",
       "feed": "top-music-videos",
-      "rank": 16,
+      "rank": 5,
       "artistName": "Jamie Miller",
       "id": "6838828360",
       "name": "Babydoll",

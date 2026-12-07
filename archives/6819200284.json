@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 91,
+      "artistName": "Étienne Daho",
+      "id": "6819200284",
+      "name": "Eden Daho Live Symphonique",
+      "releaseDate": "2026-12-04",
+      "kind": "albums",
+      "artistId": "14549493",
+      "artistUrl": "https://music.apple.com/fr/artist/%C3%A9tienne-daho/14549493",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/cd/a9/09cda9c1-04ae-8010-e314-8ba548c09ea8/26UMGIM79673.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/eden-daho-live-symphonique/6819200284"
+    }
+  ]
+}

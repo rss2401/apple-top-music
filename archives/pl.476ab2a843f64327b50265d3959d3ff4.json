@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 81,
+      "id": "pl.476ab2a843f64327b50265d3959d3ff4",
+      "name": "10cc Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/70/ba/8a/70ba8a52-eb36-31cd-5c08-9b12baa22848/pr_source.png/100x100SC.FPESS05.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/10cc-essentials/pl.476ab2a843f64327b50265d3959d3ff4"
+    }
+  ]
+}

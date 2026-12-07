@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 98,
+      "artistName": "Various Artists",
+      "id": "1440778159",
+      "name": "The Muppet Christmas Carol (Special Anniversary Edition)",
+      "releaseDate": "2005-01-01",
+      "kind": "albums",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/6b/3b/806b3bda-699e-8c77-9691-89a30b962ce2/00050086141470.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "16",
+          "name": "Soundtrack",
+          "url": "https://itunes.apple.com/gb/genre/id16"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "4",
+          "name": "Children’s Music",
+          "url": "https://itunes.apple.com/gb/genre/id4"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/the-muppet-christmas-carol-special-anniversary-edition/1440778159"
+    }
+  ]
+}

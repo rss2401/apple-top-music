@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 95,
+      "id": "pl.eaac0be5b1864fd3813426c19530d8a0",
+      "name": "Bryson Tiller’s The Neo Trapsoul Tour Set List",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/1c/e3/361ce3aa-9ec8-c3a3-40e5-d0d123018659/ami-identity-27fcee505de9d053596e21e9c7f101d2-2025-10-01T22-51-40.141Z_cropped.png/100x100SC.FPSL03.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/bryson-tillers-the-neo-trapsoul-tour-set-list/pl.eaac0be5b1864fd3813426c19530d8a0"
+    }
+  ]
+}

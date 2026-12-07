@@ -68,29 +68,29 @@
     },
     {
       "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 92,
+      "id": "pl.7a1d8bd609c44c318d71bf1a0a1e89b5",
+      "name": "每日热歌",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7e/75/10/7e751092-c5a5-2abc-3dd7-f60f40d69336/U0MtTVMtV1ctRXZlcnlkYXlfSGl0cy1BREFNX0lEPTEyMDA4NzQ5NDAucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E6%AF%8F%E6%97%A5%E7%83%AD%E6%AD%8C/pl.7a1d8bd609c44c318d71bf1a0a1e89b5"
+    },
+    {
+      "month": "202612",
       "country": "fr",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 29,
+      "rank": 28,
       "id": "pl.7a1d8bd609c44c318d71bf1a0a1e89b5",
       "name": "Que des hits",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7e/75/10/7e751092-c5a5-2abc-3dd7-f60f40d69336/U0MtTVMtV1ctRXZlcnlkYXlfSGl0cy1BREFNX0lEPTEyMDA4NzQ5NDAucG5n.png/100x100SC.DN02.jpg?l=fr-FR",
       "genres": [],
       "url": "https://music.apple.com/fr/playlist/que-des-hits/pl.7a1d8bd609c44c318d71bf1a0a1e89b5"
-    },
-    {
-      "month": "202612",
-      "country": "gb",
-      "mediaType": "music",
-      "feed": "top-playlists",
-      "rank": 78,
-      "id": "pl.7a1d8bd609c44c318d71bf1a0a1e89b5",
-      "name": "Everyday Hits",
-      "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7e/75/10/7e751092-c5a5-2abc-3dd7-f60f40d69336/U0MtTVMtV1ctRXZlcnlkYXlfSGl0cy1BREFNX0lEPTEyMDA4NzQ5NDAucG5n.png/100x100SC.DN02.jpg?l=en-GB",
-      "genres": [],
-      "url": "https://music.apple.com/gb/playlist/everyday-hits/pl.7a1d8bd609c44c318d71bf1a0a1e89b5"
     }
   ]
 }

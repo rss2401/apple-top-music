@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -31,10 +31,33 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 86,
+      "artistName": "Doris Day",
+      "id": "186748283",
+      "name": "Here Comes Santa Claus (Down Santa Claus Lane)",
+      "releaseDate": "1949-01-01",
+      "kind": "songs",
+      "artistId": "461709",
+      "artistUrl": "https://music.apple.com/de/artist/doris-day/461709",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 88,
+      "rank": 63,
       "artistName": "Doris Day",
       "id": "186748283",
       "name": "Here Comes Santa Claus (Down Santa Claus Lane)",
