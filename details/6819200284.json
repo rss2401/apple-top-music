@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 14549493,
+      "collectionId": 6819200284,
+      "amgArtistId": 141619,
+      "artistName": "Étienne Daho",
+      "collectionName": "Eden Daho Live Symphonique",
+      "collectionCensoredName": "Eden Daho Live Symphonique",
+      "artistViewUrl": "https://music.apple.com/fr/artist/%C3%A9tienne-daho/14549493?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/eden-daho-live-symphonique/6819200284?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/cd/a9/09cda9c1-04ae-8010-e314-8ba548c09ea8/26UMGIM79673.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/cd/a9/09cda9c1-04ae-8010-e314-8ba548c09ea8/26UMGIM79673.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 19,
+      "copyright": "℗ 2026 Barclay",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-04T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

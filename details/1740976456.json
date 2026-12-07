@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1438242979,
+      "trackId": 1740976456,
+      "artistName": "Nina Chuba",
+      "trackName": "NINA",
+      "trackCensoredName": "NINA",
+      "artistViewUrl": "https://music.apple.com/de/artist/nina-chuba/1438242979?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/nina/1740976456?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/22/fc/7b/22fc7b4b-999a-c873-8239-68535880e1fe/mzvf_15711561756974891358.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e3/9e/67/e39e674a-d770-d80e-a792-fad36ffcbd80/1968718167620101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e3/9e/67/e39e674a-d770-d80e-a792-fad36ffcbd80/1968718167620101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e3/9e/67/e39e674a-d770-d80e-a792-fad36ffcbd80/1968718167620101.jpg/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2024-04-12T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 160448,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop/Rap"
+    }
+  ]
+}

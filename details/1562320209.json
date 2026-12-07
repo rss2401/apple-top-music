@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 394390215,
+      "trackId": 1562320209,
+      "artistName": "Nathan Evans",
+      "trackName": "Wellerman",
+      "trackCensoredName": "Wellerman (Sea Shanty)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/nathan-evans/394390215?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/wellerman-sea-shanty/1562320209?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/78/d2/d4/78d2d432-7e3b-22b6-307d-84510d9983fc/mzvf_10824128626521656325.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/ba/5e/e5/ba5ee5b3-dde0-335a-a1f0-1af34782e7f2/21UMGIM29866.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/ba/5e/e5/ba5ee5b3-dde0-335a-a1f0-1af34782e7f2/21UMGIM29866.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/ba/5e/e5/ba5ee5b3-dde0-335a-a1f0-1af34782e7f2/21UMGIM29866.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2021-04-09T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 155518,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

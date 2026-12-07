@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 4035426,
+      "collectionId": 1440778159,
+      "artistName": "Various Artists",
+      "collectionName": "The Muppet Christmas Carol (Special Anniversary Edition)",
+      "collectionCensoredName": "The Muppet Christmas Carol (Special Anniversary Edition)",
+      "collectionViewUrl": "https://music.apple.com/gb/album/the-muppet-christmas-carol-special-anniversary-edition/1440778159?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/6b/3b/806b3bda-699e-8c77-9691-89a30b962ce2/00050086141470.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/6b/3b/806b3bda-699e-8c77-9691-89a30b962ce2/00050086141470.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 18,
+      "copyright": "This Compilation ℗ 2005 Walt Disney Records",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2005-01-01T08:00:00Z",
+      "primaryGenreName": "Soundtrack"
+    }
+  ]
+}

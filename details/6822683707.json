@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1693143714,
+      "collectionId": 6822683707,
+      "artistName": "Mucco",
+      "collectionName": "Kaltes Blut",
+      "collectionCensoredName": "Kaltes Blut",
+      "artistViewUrl": "https://music.apple.com/de/artist/mucco/1693143714?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/kaltes-blut/6822683707?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/dc/53/16dc5325-6a76-b0c3-7abe-ca0195eade26/26UM1IM33351.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/dc/53/16dc5325-6a76-b0c3-7abe-ca0195eade26/26UM1IM33351.rgb.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 19,
+      "copyright": "Distributed by Capitol Records; ℗ 2027 Life is Pain",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2027-02-19T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}
