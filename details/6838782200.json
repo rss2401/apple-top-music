@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1681950860,
+      "collectionId": 6838781974,
+      "trackId": 6838782200,
+      "artistName": "HOUZ",
+      "collectionName": "MACAN GTS (feat. Lagui) - Single",
+      "trackName": "MACAN GTS (feat. Lagui)",
+      "collectionCensoredName": "MACAN GTS (feat. Lagui) - Single",
+      "trackCensoredName": "MACAN GTS (feat. Lagui)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/houz/1681950860?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/macan-gts-feat-lagui/6838781974?i=6838782200&uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/album/macan-gts-feat-lagui/6838781974?i=6838782200&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ea/e6/d9eae669-4ff6-3f9d-e9d9-56e38706ea74/mzaf_13678890958490166121.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/d4/f0/0cd4f000-8877-e1e3-503d-d621583e6a93/196875028468.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/d4/f0/0cd4f000-8877-e1e3-503d-d621583e6a93/196875028468.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/d4/f0/0cd4f000-8877-e1e3-503d-d621583e6a93/196875028468.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-03T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 185194,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

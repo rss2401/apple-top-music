@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1044417443,
+      "collectionId": 6844740322,
+      "trackId": 6844740333,
+      "artistName": "Ravyn Lenae",
+      "collectionName": "Apple Music Sessions",
+      "trackName": "Find It One Day (Apple Music Sessions)",
+      "collectionCensoredName": "Apple Music Sessions",
+      "trackCensoredName": "Find It One Day (Apple Music Sessions)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/ravyn-lenae/1044417443?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/music-video/find-it-one-day-apple-music-sessions/6844740333?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/find-it-one-day-apple-music-sessions/6844740333?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/40/f3/49/40f3498e-8991-39b4-8624-f206e29f5a66/mzvf_11247432857015685914.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/fd/35/c7fd3556-7da7-bd50-731c-26dffb15a313/USATV2613244.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/fd/35/c7fd3556-7da7-bd50-731c-26dffb15a313/USATV2613244.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/fd/35/c7fd3556-7da7-bd50-731c-26dffb15a313/USATV2613244.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-12-09T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 3,
+      "trackNumber": 3,
+      "trackTimeMillis": 245014,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "R&B/Soul"
+    }
+  ]
+}

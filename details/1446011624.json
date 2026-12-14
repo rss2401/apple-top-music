@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 161541223,
+      "collectionId": 1446011390,
+      "trackId": 1446011624,
+      "artistName": "Gotye",
+      "collectionName": "Somebody That I Used to Know (feat. Kimbra) - Single",
+      "trackName": "Somebody That I Used To Know (feat. Kimbra)",
+      "collectionCensoredName": "Somebody That I Used to Know (feat. Kimbra) - Single",
+      "trackCensoredName": "Somebody That I Used To Know (feat. Kimbra)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/gotye/161541223?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/music-video/somebody-that-i-used-to-know-feat-kimbra/1446011624?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/somebody-that-i-used-to-know-feat-kimbra/1446011624?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/55/5c/2e/555c2eed-87b0-b407-0816-666856d2923b/mzvf_14645607028995445756.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/64/15/68/64156809-1eb1-db26-9a7f-223b3b33c598/11UMGIM17697.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/64/15/68/64156809-1eb1-db26-9a7f-223b3b33c598/11UMGIM17697.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/64/15/68/64156809-1eb1-db26-9a7f-223b3b33c598/11UMGIM17697.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "trackPrice": 1.89,
+      "releaseDate": "2011-12-30T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 2,
+      "trackNumber": 2,
+      "trackTimeMillis": 244457,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Alternative"
+    }
+  ]
+}
