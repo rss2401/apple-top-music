@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 100,
+      "id": "pl.002491e4d4af40c086262e51c2ed510f",
+      "name": "Grand Theft Auto VI: The Official Playlist",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/93/d1/7e/93d17ec0-20b5-79e9-ecc3-fd48275a80ad/f8d4732b-5ff0-4bd2-8b05-53c5e92f6608.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/grand-theft-auto-vi-the-official-playlist/pl.002491e4d4af40c086262e51c2ed510f"
+    }
+  ]
+}

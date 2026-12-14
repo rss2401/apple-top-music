@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 86,
+      "artistName": "Hurra Kinderlieder",
+      "id": "1777783957",
+      "name": "Mensch Maulwurf",
+      "releaseDate": "2024-11-15",
+      "kind": "music-videos",
+      "artistId": "1432797144",
+      "artistUrl": "https://music.apple.com/de/artist/hurra-kinderlieder/1432797144",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f9/d1/3e/f9d13e28-3371-0ad7-5b0d-b39b747ace70/24UM1IM22189.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Musik für Kinder"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/mensch-maulwurf/1777783957"
+    }
+  ]
+}

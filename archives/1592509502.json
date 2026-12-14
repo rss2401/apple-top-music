@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 69,
+      "artistName": "HeyKids Comptine Pour Bébé",
+      "id": "1592509502",
+      "name": "Père Noël",
+      "releaseDate": "2021-11-19",
+      "kind": "music-videos",
+      "artistId": "1502382056",
+      "artistUrl": "https://music.apple.com/fr/artist/heykids-comptine-pour-b%C3%A9b%C3%A9/1502382056",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/49/78/49/497849fe-9bbd-6e58-19df-c3342cb95b63/8720623701833_US23A1541107.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Musique pour enfants"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/p%C3%A8re-no%C3%ABl/1592509502"
+    }
+  ]
+}

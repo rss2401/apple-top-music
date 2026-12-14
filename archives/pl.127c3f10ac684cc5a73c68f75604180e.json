@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 91,
+      "id": "pl.127c3f10ac684cc5a73c68f75604180e",
+      "name": "Apres Ski Hits 2027 - Die Beste Party Playlist",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SuMjn2EKXekRwPriyCgvaw/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/apres-ski-hits-2027-die-beste-party-playlist/pl.127c3f10ac684cc5a73c68f75604180e"
+    }
+  ]
+}

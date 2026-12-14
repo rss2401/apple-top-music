@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 58,
+      "artistName": "Ravyn Lenae",
+      "id": "6844740333",
+      "name": "Find It One Day (Apple Music Sessions)",
+      "releaseDate": "2026-12-09",
+      "kind": "music-videos",
+      "artistId": "1044417443",
+      "artistUrl": "https://music.apple.com/fr/artist/ravyn-lenae/1044417443",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/fd/35/c7fd3556-7da7-bd50-731c-26dffb15a313/USATV2613244.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/find-it-one-day-apple-music-sessions/6844740333"
+    }
+  ]
+}

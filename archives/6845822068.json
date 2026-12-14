@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 14,
+      "artistName": "SCH",
+      "id": "6845822068",
+      "name": "Romanée-Conti",
+      "releaseDate": "2026-12-10",
+      "kind": "music-videos",
+      "artistId": "252981331",
+      "artistUrl": "https://music.apple.com/fr/artist/sch/252981331",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/a6/be/6fa6be1d-c946-2ba1-1df6-ed3a7a706916/FR1A92603792.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/roman%C3%A9e-conti/6845822068"
+    }
+  ]
+}

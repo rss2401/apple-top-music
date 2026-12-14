@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -29,7 +29,7 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 39,
+      "rank": 35,
       "artistName": "Gwen Stefani",
       "id": "1536494812",
       "name": "You Make It Feel Like Christmas (feat. Blake Shelton)",
@@ -52,7 +52,7 @@
       "country": "gb",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 72,
+      "rank": 60,
       "artistName": "Gwen Stefani",
       "id": "1536494812",
       "name": "You Make It Feel Like Christmas (feat. Blake Shelton)",
@@ -69,6 +69,34 @@
         }
       ],
       "url": "https://music.apple.com/gb/album/you-make-it-feel-like-christmas-feat-blake-shelton/1536494800?i=1536494812"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 89,
+      "artistName": "Gwen Stefani",
+      "id": "1536494812",
+      "name": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+      "releaseDate": "2017-09-22",
+      "kind": "songs",
+      "artistId": "108717",
+      "artistUrl": "https://music.apple.com/us/artist/gwen-stefani/108717",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/89/5d/a1895dd5-f61e-e14e-b7b2-c1c4aa434934/20UMGIM91349.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "8",
+          "name": "Holiday",
+          "url": "https://itunes.apple.com/us/genre/id8"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/you-make-it-feel-like-christmas-feat-blake-shelton/1536494800?i=1536494812"
     }
   ]
 }
