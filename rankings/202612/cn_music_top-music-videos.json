@@ -14,8 +14,24 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "cn",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 7 Dec 2026 15:45:50 +0000",
+    "updated": "Mon, 14 Dec 2026 21:12:38 +0000",
     "results": [
+      {
+        "artistName": "Ariana Grande",
+        "id": "6839351719",
+        "name": "the eternal sunshine tour live",
+        "releaseDate": "2026-12-12",
+        "kind": "music-videos",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2c/55/52/2c55525c-d88d-6b3e-f766-a5a4997875b8/26UM1IM50602.crop.jpg/100x38mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/the-eternal-sunshine-tour-live/6839351719"
+      },
       {
         "artistName": "IVE",
         "id": "6829612008",
@@ -65,6 +81,22 @@
         "url": "https://music.apple.com/cn/music-video/petal-in-the-pavement/1895421122"
       },
       {
+        "artistName": "Ariana Grande",
+        "id": "6839354148",
+        "name": "the eternal sunshine tour live",
+        "releaseDate": "2026-12-12",
+        "kind": "music-videos",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/33/42/21/334221b3-ac01-3a3d-9c7f-a50bc648cfab/26UM1IM50602.crop.jpg/100x38mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/the-eternal-sunshine-tour-live/6839354148"
+      },
+      {
         "artistName": "Olivia Rodrigo",
         "id": "1889992132",
         "name": "you seem pretty sad for a girl so in love",
@@ -79,22 +111,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/music-video/you-seem-pretty-sad-for-a-girl-so-in-love/1889992132"
-      },
-      {
-        "artistName": "Billie Eilish",
-        "id": "1739659279",
-        "name": "HIT ME HARD AND SOFT",
-        "releaseDate": "2024-04-10",
-        "kind": "music-videos",
-        "artistId": "1065981054",
-        "artistUrl": "https://music.apple.com/cn/artist/billie-eilish/1065981054",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/df/d9/b4/dfd9b420-8931-1f56-9e74-6c3a9eeacaf5/dj.wlrpsjut.jpg/100x178mv.jpg",
-        "genres": [
-          {
-            "name": "另类/独立"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/hit-me-hard-and-soft/1739659279"
       },
       {
         "artistName": "Lukas Graham",
@@ -113,6 +129,22 @@
         "url": "https://music.apple.com/cn/music-video/7-years/1069510392"
       },
       {
+        "artistName": "Billie Eilish",
+        "id": "1739659279",
+        "name": "HIT ME HARD AND SOFT",
+        "releaseDate": "2024-04-10",
+        "kind": "music-videos",
+        "artistId": "1065981054",
+        "artistUrl": "https://music.apple.com/cn/artist/billie-eilish/1065981054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/df/d9/b4/dfd9b420-8931-1f56-9e74-6c3a9eeacaf5/dj.wlrpsjut.jpg/100x178mv.jpg",
+        "genres": [
+          {
+            "name": "另类/独立"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/hit-me-hard-and-soft/1739659279"
+      },
+      {
         "artistName": "Troye Sivan",
         "id": "6837567880",
         "name": "Troye Meets World (Apple Music Live)",
@@ -120,6 +152,7 @@
         "kind": "music-videos",
         "artistId": "396295677",
         "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
+        "contentAdvisoryRating": "Explict",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bf/39/3b/bf393b17-f97a-fbd7-89aa-0b2ccf455531/26UM1IM33918.crop.jpg/100x56mv.jpg",
         "genres": [
           {
@@ -127,6 +160,22 @@
           }
         ],
         "url": "https://music.apple.com/cn/music-video/troye-meets-world-apple-music-live/6837567880"
+      },
+      {
+        "artistName": "Troye Sivan",
+        "id": "6837567883",
+        "name": "Le Boy (Apple Music Live)",
+        "releaseDate": "2026-11-20",
+        "kind": "music-videos",
+        "artistId": "396295677",
+        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d4/81/b8/d481b86b-67e8-842b-b3e1-60a27591f128/26UM1IM40914.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/le-boy-apple-music-live/6837567883"
       },
       {
         "artistName": "JOLIN蔡依林",
@@ -146,38 +195,6 @@
       },
       {
         "artistName": "Troye Sivan",
-        "id": "6837567883",
-        "name": "Le Boy (Apple Music Live)",
-        "releaseDate": "2026-11-20",
-        "kind": "music-videos",
-        "artistId": "396295677",
-        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d4/81/b8/d481b86b-67e8-842b-b3e1-60a27591f128/26UM1IM40914.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/le-boy-apple-music-live/6837567883"
-      },
-      {
-        "artistName": "Troye Sivan",
-        "id": "6837567885",
-        "name": "Cowboy (Apple Music Live)",
-        "releaseDate": "2026-11-20",
-        "kind": "music-videos",
-        "artistId": "396295677",
-        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/68/92/be689272-eff0-e933-32aa-c4c5fd6ba924/26UM1IM33919.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/cowboy-apple-music-live/6837567885"
-      },
-      {
-        "artistName": "Troye Sivan",
         "id": "6837567886",
         "name": "FF (Apple Music LIve)",
         "releaseDate": "2026-11-20",
@@ -194,20 +211,20 @@
         "url": "https://music.apple.com/cn/music-video/ff-apple-music-live/6837567886"
       },
       {
-        "artistName": "李玟",
-        "id": "578117701",
-        "name": "想你的365天",
-        "releaseDate": "2006-08-24",
+        "artistName": "Troye Sivan",
+        "id": "6837567885",
+        "name": "Cowboy (Apple Music Live)",
+        "releaseDate": "2026-11-20",
         "kind": "music-videos",
-        "artistId": "15772775",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%8E%E7%8E%9F/15772775",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/4e/88/62/4e8862e8-0a96-061e-17ea-dc3e284b0c7a/dj.yqbdwmki.jpg/100x77mv.jpg",
+        "artistId": "396295677",
+        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/68/92/be689272-eff0-e933-32aa-c4c5fd6ba924/26UM1IM33919.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "世界音乐"
+            "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/%E6%83%B3%E4%BD%A0%E7%9A%84365%E5%A4%A9/578117701"
+        "url": "https://music.apple.com/cn/music-video/cowboy-apple-music-live/6837567885"
       },
       {
         "artistName": "Justin Bieber",
@@ -227,22 +244,6 @@
         "url": "https://music.apple.com/cn/music-video/peaches-feat-daniel-caesar-giv%C4%93on/1561059957"
       },
       {
-        "artistName": "防弹少年团",
-        "id": "1868862608",
-        "name": "ARMYRANG²",
-        "releaseDate": "2026-03-20",
-        "kind": "music-videos",
-        "artistId": "883131348",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%98%B2%E5%BC%B9%E5%B0%91%E5%B9%B4%E5%9B%A2/883131348",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a5/57/70/a5577093-bcd8-700e-2c74-f793d2a81bc7/Job1d038e96-962f-43b2-8591-4e1f35d0236e-214073447-PreviewImage_preview_image_45000_video_sdr-Time1768358006611.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/armyrang/1868862608"
-      },
-      {
         "artistName": "伯贤",
         "id": "1472448433",
         "name": "UN Village",
@@ -259,20 +260,36 @@
         "url": "https://music.apple.com/cn/music-video/un-village/1472448433"
       },
       {
-        "artistName": "LISA",
-        "id": "6804003004",
-        "name": "PRESS PLAY",
-        "releaseDate": "2026-10-23",
+        "artistName": "李玟",
+        "id": "578117701",
+        "name": "想你的365天",
+        "releaseDate": "2006-08-24",
         "kind": "music-videos",
-        "artistId": "1583908668",
-        "artistUrl": "https://music.apple.com/cn/artist/lisa/1583908668",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/20/f3/3820f3e1-9860-9d4f-9b1f-e8f959254a15/1968747126960107.jpg/100x69mv.jpg",
+        "artistId": "15772775",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%8E%E7%8E%9F/15772775",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/4e/88/62/4e8862e8-0a96-061e-17ea-dc3e284b0c7a/dj.yqbdwmki.jpg/100x77mv.jpg",
         "genres": [
           {
-            "name": "国际流行"
+            "name": "世界音乐"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/press-play/6804003004"
+        "url": "https://music.apple.com/cn/music-video/%E6%83%B3%E4%BD%A0%E7%9A%84365%E5%A4%A9/578117701"
+      },
+      {
+        "artistName": "周杰伦",
+        "id": "1891109365",
+        "name": "爱琴海",
+        "releaseDate": "2026-04-06",
+        "kind": "music-videos",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/13/01/be13010f-d867-45b3-f7c9-3dccd229f675/26UMGIM41441.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E7%88%B1%E7%90%B4%E6%B5%B7/1891109365"
       },
       {
         "artistName": "Troye Sivan",
@@ -308,20 +325,20 @@
         "url": "https://music.apple.com/cn/music-video/one-of-your-girls-apple-music-live/6837567889"
       },
       {
-        "artistName": "Troye Sivan",
-        "id": "6837568046",
-        "name": "Party (Apple Music Live)",
-        "releaseDate": "2026-11-20",
+        "artistName": "防弹少年团",
+        "id": "1868862608",
+        "name": "ARMYRANG²",
+        "releaseDate": "2026-03-20",
         "kind": "music-videos",
-        "artistId": "396295677",
-        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/94/64/d29464a2-e69d-2039-a800-bc1381badf85/26UM1IM36372.crop.jpg/100x56mv.jpg",
+        "artistId": "883131348",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%98%B2%E5%BC%B9%E5%B0%91%E5%B9%B4%E5%9B%A2/883131348",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a5/57/70/a5577093-bcd8-700e-2c74-f793d2a81bc7/Job1d038e96-962f-43b2-8591-4e1f35d0236e-214073447-PreviewImage_preview_image_45000_video_sdr-Time1768358006611.png/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/party-apple-music-live/6837568046"
+        "url": "https://music.apple.com/cn/music-video/armyrang/1868862608"
       },
       {
         "artistName": "周杰伦",
@@ -340,20 +357,37 @@
         "url": "https://music.apple.com/cn/music-video/%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E4%BD%9C%E5%93%81/1726905177"
       },
       {
-        "artistName": "周杰伦",
-        "id": "1891109365",
-        "name": "爱琴海",
-        "releaseDate": "2026-04-06",
+        "artistName": "LISA",
+        "id": "6804003004",
+        "name": "PRESS PLAY",
+        "releaseDate": "2026-10-23",
         "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/13/01/be13010f-d867-45b3-f7c9-3dccd229f675/26UMGIM41441.crop.jpg/100x56mv.jpg",
+        "artistId": "1583908668",
+        "artistUrl": "https://music.apple.com/cn/artist/lisa/1583908668",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/20/f3/3820f3e1-9860-9d4f-9b1f-e8f959254a15/1968747126960107.jpg/100x69mv.jpg",
         "genres": [
           {
-            "name": "国语流行"
+            "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/%E7%88%B1%E7%90%B4%E6%B5%B7/1891109365"
+        "url": "https://music.apple.com/cn/music-video/press-play/6804003004"
+      },
+      {
+        "artistName": "Troye Sivan",
+        "id": "6837568047",
+        "name": "Rush (Apple Music Live)",
+        "releaseDate": "2026-11-20",
+        "kind": "music-videos",
+        "artistId": "396295677",
+        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/47/85/27478581-a943-3fc3-bede-6c4413e4f596/26UM1IM36377.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/rush-apple-music-live/6837568047"
       },
       {
         "artistName": "Troye Sivan",
@@ -374,20 +408,37 @@
       },
       {
         "artistName": "Troye Sivan",
-        "id": "6837568047",
-        "name": "Rush (Apple Music Live)",
+        "id": "6837568048",
+        "name": "She’s the Best (Apple Music Live)",
         "releaseDate": "2026-11-20",
         "kind": "music-videos",
         "artistId": "396295677",
         "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/47/85/27478581-a943-3fc3-bede-6c4413e4f596/26UM1IM36377.crop.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2f/0d/44/2f0d441f-6b4c-8170-d6d8-1ee738cba7df/26UM1IM36382.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/rush-apple-music-live/6837568047"
+        "url": "https://music.apple.com/cn/music-video/shes-the-best-apple-music-live/6837568048"
+      },
+      {
+        "artistName": "Troye Sivan",
+        "id": "6837568046",
+        "name": "Party (Apple Music Live)",
+        "releaseDate": "2026-11-20",
+        "kind": "music-videos",
+        "artistId": "396295677",
+        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d2/94/64/d29464a2-e69d-2039-a800-bc1381badf85/26UM1IM36372.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/party-apple-music-live/6837568046"
       },
       {
         "artistName": "Zane Lowe & Jackson Wang",
@@ -407,86 +458,20 @@
         "url": "https://music.apple.com/cn/music-video/jackson-wang-the-zane-lowe-interview/1827142044"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "1833329009",
-        "name": "And, baby, that’s show business for you",
-        "releaseDate": "2025-10-03",
+        "artistName": "王力宏",
+        "id": "578123042",
+        "name": "我们的歌",
+        "releaseDate": "2007-01-11",
         "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/64/af/6b/64af6b79-fc3b-347b-11a8-039815b9c41e/25UM1IM20144.crop.jpg/100x53mv.jpg",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/5b/a9/92/5ba992c8-b675-8d9b-db90-1d12c0c21016/8888802741060101VIC.jpg/100x55mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/and-baby-thats-show-business-for-you/1833329009"
-      },
-      {
-        "artistName": "Troye Sivan",
-        "id": "6837568048",
-        "name": "She’s the Best (Apple Music Live)",
-        "releaseDate": "2026-11-20",
-        "kind": "music-videos",
-        "artistId": "396295677",
-        "artistUrl": "https://music.apple.com/cn/artist/troye-sivan/396295677",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2f/0d/44/2f0d441f-6b4c-8170-d6d8-1ee738cba7df/26UM1IM36382.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/shes-the-best-apple-music-live/6837568048"
-      },
-      {
-        "artistName": "Queen",
-        "id": "1457380748",
-        "name": "Bohemian Rhapsody (Live)",
-        "releaseDate": "2007-10-29",
-        "kind": "music-videos",
-        "artistId": "3296287",
-        "artistUrl": "https://music.apple.com/cn/artist/queen/3296287",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/ef/22/06/ef220669-5359-210a-6acd-59b54dff4f40/00670211047967_00019.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "摇滚"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/bohemian-rhapsody-live/1457380748"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "1726906324",
-        "name": "还在流浪",
-        "releaseDate": "2022-07-15",
-        "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/45/03/dc/4503dced-7ee5-2905-01ad-a84e70b6d65e/23UM1IM68552.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E8%BF%98%E5%9C%A8%E6%B5%81%E6%B5%AA/1726906324"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582275119",
-        "name": "drivers license",
-        "releaseDate": "2021-06-02",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/47/ff/65/47ff65b6-82bf-6a0a-4ecd-942ad4b45e17/20UM1IM17122.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/drivers-license/1582275119"
+        "url": "https://music.apple.com/cn/music-video/%E6%88%91%E4%BB%AC%E7%9A%84%E6%AD%8C/578123042"
       },
       {
         "artistName": "蔡徐坤",
@@ -506,20 +491,150 @@
         "url": "https://music.apple.com/cn/music-video/colder/1875835428"
       },
       {
-        "artistName": "王力宏",
-        "id": "578123042",
-        "name": "我们的歌",
-        "releaseDate": "2007-01-11",
+        "artistName": "周杰伦",
+        "id": "1726906324",
+        "name": "还在流浪",
+        "releaseDate": "2022-07-15",
         "kind": "music-videos",
-        "artistId": "117741179",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/5b/a9/92/5ba992c8-b675-8d9b-db90-1d12c0c21016/8888802741060101VIC.jpg/100x55mv.jpg",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/45/03/dc/4503dced-7ee5-2905-01ad-a84e70b6d65e/23UM1IM68552.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E8%BF%98%E5%9C%A8%E6%B5%81%E6%B5%AA/1726906324"
+      },
+      {
+        "artistName": "陈明",
+        "id": "578120809",
+        "name": "我要找到你",
+        "releaseDate": "2006-03-17",
+        "kind": "music-videos",
+        "artistId": "388255112",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E6%98%8E/388255112",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/20/dc/44/20dc44b8-c95b-8d0d-8d31-20ba2e10a010/1111160259070101VIC.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E6%88%91%E8%A6%81%E6%89%BE%E5%88%B0%E4%BD%A0/578120809"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1833329009",
+        "name": "And, baby, that’s show business for you",
+        "releaseDate": "2025-10-03",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/64/af/6b/64af6b79-fc3b-347b-11a8-039815b9c41e/25UM1IM20144.crop.jpg/100x53mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/%E6%88%91%E4%BB%AC%E7%9A%84%E6%AD%8C/578123042"
+        "url": "https://music.apple.com/cn/music-video/and-baby-thats-show-business-for-you/1833329009"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1795692827",
+        "name": "Cry For Me",
+        "releaseDate": "2025-02-11",
+        "kind": "music-videos",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/37/a5/ca/37a5ca8c-101e-520c-4bd9-2842642c4267/25UMGIM10670.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/灵魂乐"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/cry-for-me/1795692827"
+      },
+      {
+        "artistName": "Queen",
+        "id": "1457380748",
+        "name": "Bohemian Rhapsody (Live)",
+        "releaseDate": "2007-10-29",
+        "kind": "music-videos",
+        "artistId": "3296287",
+        "artistUrl": "https://music.apple.com/cn/artist/queen/3296287",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/ef/22/06/ef220669-5359-210a-6acd-59b54dff4f40/00670211047967_00019.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "摇滚"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/bohemian-rhapsody-live/1457380748"
+      },
+      {
+        "artistName": "周杰伦",
+        "id": "1726906771",
+        "name": "Mojito",
+        "releaseDate": "2020-06-12",
+        "kind": "music-videos",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ed/47/a6/ed47a66b-d9a1-5cc7-fa61-34d19cd600b3/23UM1IM68557.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/mojito/1726906771"
+      },
+      {
+        "artistName": "ROSÉ",
+        "id": "6813277229",
+        "name": "new trick",
+        "releaseDate": "2026-09-17",
+        "kind": "music-videos",
+        "artistId": "1406242696",
+        "artistUrl": "https://music.apple.com/cn/artist/ros%C3%A9/1406242696",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/13/18/e213183b-cb84-df80-22f0-ef06c77e22a3/USATV2608420.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/new-trick/6813277229"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1582275119",
+        "name": "drivers license",
+        "releaseDate": "2021-06-02",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/47/ff/65/47ff65b6-82bf-6a0a-4ecd-942ad4b45e17/20UM1IM17122.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/drivers-license/1582275119"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "6823265158",
+        "name": "Housewife",
+        "releaseDate": "2026-10-15",
+        "kind": "music-videos",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/cn/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/62/87/94/62879474-c631-1382-da11-1f174bc5cd05/1968748401600101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/housewife/6823265158"
       },
       {
         "artistName": "Lady Gaga",
@@ -536,23 +651,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/music-video/intro-apple-music-live/1896549222"
-      },
-      {
-        "artistName": "Justin Bieber & Benny Blanco",
-        "id": "1561059675",
-        "name": "Lonely",
-        "releaseDate": "2020-10-15",
-        "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/d7/41/24/d7412436-229b-c4de-39bd-636632281016/20UMGIM84220.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/lonely/1561059675"
       },
       {
         "artistName": "Lady Gaga",
@@ -587,6 +685,23 @@
         "url": "https://music.apple.com/cn/music-video/%E5%A4%A7%E8%89%BA%E6%9C%AF%E5%AE%B6/735740072"
       },
       {
+        "artistName": "Justin Bieber & Benny Blanco",
+        "id": "1561059675",
+        "name": "Lonely",
+        "releaseDate": "2020-10-15",
+        "kind": "music-videos",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/d7/41/24/d7412436-229b-c4de-39bd-636632281016/20UMGIM84220.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/lonely/1561059675"
+      },
+      {
         "artistName": "Shakira",
         "id": "1445003400",
         "name": "Try Everything (From \"Zootopia\")",
@@ -601,203 +716,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/music-video/try-everything-from-zootopia/1445003400"
-      },
-      {
-        "artistName": "Lady Gaga",
-        "id": "1896549225",
-        "name": "Abracadabra (Apple Music Live)",
-        "releaseDate": "2026-05-14",
-        "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1c/d0/49/1cd04972-2626-f743-d85d-da46876723fb/26UMGIM55529.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/abracadabra-apple-music-live/1896549225"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1561059672",
-        "name": "Holy (feat. Chance the Rapper)",
-        "releaseDate": "2020-10-08",
-        "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/81/55/60/815560a5-4cf9-b927-8546-e93ab54bd46a/20UMGIM75056.crop.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/holy-feat-chance-the-rapper/1561059672"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582275120",
-        "name": "deja vu",
-        "releaseDate": "2021-06-02",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/1f/46/34/1f463450-14e1-2e2a-9dfb-3134ee9fe597/21UMGIM26160.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/deja-vu/1582275120"
-      },
-      {
-        "artistName": "Tate McRae",
-        "id": "6823265158",
-        "name": "Housewife",
-        "releaseDate": "2026-10-15",
-        "kind": "music-videos",
-        "artistId": "1446365464",
-        "artistUrl": "https://music.apple.com/cn/artist/tate-mcrae/1446365464",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/62/87/94/62879474-c631-1382-da11-1f174bc5cd05/1968748401600101.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/housewife/6823265158"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1895421032",
-        "name": "petal in the pavement",
-        "releaseDate": "2026-04-28",
-        "kind": "music-videos",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ac/b5/c2/acb5c21e-ef85-3a46-dbb4-b6fa139ddfbe/26UMGIM51134.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/petal-in-the-pavement/1895421032"
-      },
-      {
-        "artistName": "ROSÉ",
-        "id": "6813277229",
-        "name": "new trick",
-        "releaseDate": "2026-09-17",
-        "kind": "music-videos",
-        "artistId": "1406242696",
-        "artistUrl": "https://music.apple.com/cn/artist/ros%C3%A9/1406242696",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e2/13/18/e213183b-cb84-df80-22f0-ef06c77e22a3/USATV2608420.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/new-trick/6813277229"
-      },
-      {
-        "artistName": "Jackson Wang",
-        "id": "6813225507",
-        "name": "Thank You",
-        "releaseDate": "2026-09-20",
-        "kind": "music-videos",
-        "artistId": "1219157172",
-        "artistUrl": "https://music.apple.com/cn/artist/jackson-wang/1219157172",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e6/a1/5f/e6a15fd3-e750-9de8-a509-f4d95ce582c6/4347376.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/thank-you/6813225507"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736996227",
-        "name": "vampire",
-        "releaseDate": "2023-06-29",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/e1/a8/bce1a812-dd85-0ec5-4a40-1875eb584442/23UMGIM74369.crop.jpg/100x71mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/vampire/1736996227"
-      },
-      {
-        "artistName": "JOLIN蔡依林",
-        "id": "835308386",
-        "name": "Dr. Jolin",
-        "releaseDate": "2013-11-11",
-        "kind": "music-videos",
-        "artistId": "152678183",
-        "artistUrl": "https://music.apple.com/cn/artist/jolin%E8%94%A1%E4%BE%9D%E6%9E%97/152678183",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/43/1f/55/431f550b-b5d6-c38f-82b4-75e50616cd5b/TWA541200130.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/dr-jolin/835308386"
-      },
-      {
-        "artistName": "Drake & Don Toliver",
-        "id": "6818210123",
-        "name": "Solar Eclipse",
-        "releaseDate": "2026-10-02",
-        "kind": "music-videos",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/cn/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/d3/ce/f4d3ced8-8095-a64e-3029-8de8fec09d3d/26UM1IM28173.crop.jpg/100x58mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/solar-eclipse/6818210123"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1544323622",
-        "name": "7 rings (Bonus Video)",
-        "releaseDate": "2019-01-18",
-        "kind": "music-videos",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/45/aa/5d/45aa5d83-4262-d24f-ac3c-90b7163c7cb9/19UMGIM01957.crop.jpg/100x41mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/7-rings-bonus-video/1544323622"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1795692827",
-        "name": "Cry For Me",
-        "releaseDate": "2025-02-11",
-        "kind": "music-videos",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/37/a5/ca/37a5ca8c-101e-520c-4bd9-2842642c4267/25UMGIM10670.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/灵魂乐"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/cry-for-me/1795692827"
       },
       {
         "artistName": "Phoebe Bridgers",
@@ -816,100 +734,52 @@
         "url": "https://music.apple.com/cn/music-video/lost-weekend/6781051586"
       },
       {
-        "artistName": "Playboi Carti & The Weeknd",
-        "id": "1795692888",
-        "name": "Timeless",
-        "releaseDate": "2025-01-30",
+        "artistName": "Ariana Grande",
+        "id": "1895421032",
+        "name": "petal in the pavement",
+        "releaseDate": "2026-04-28",
         "kind": "music-videos",
-        "artistId": "982372505",
-        "artistUrl": "https://music.apple.com/cn/artist/playboi-carti/982372505",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/42/ee/d0/42eed06e-0516-7949-2a9d-05c05ddfe1dd/24UM1IM06876.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/灵魂乐"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/timeless/1795692888"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "1726906771",
-        "name": "Mojito",
-        "releaseDate": "2020-06-12",
-        "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/ed/47/a6/ed47a66b-d9a1-5cc7-fa61-34d19cd600b3/23UM1IM68557.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/mojito/1726906771"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "1888057800",
-        "name": "淘金小镇",
-        "releaseDate": "2026-03-26",
-        "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/18/18/fe/1818fe01-ade0-f793-2aa5-53b292c75824/26UMGIM36315.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E6%B7%98%E9%87%91%E5%B0%8F%E9%95%87/1888057800"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1561059936",
-        "name": "Anyone",
-        "releaseDate": "2020-10-08",
-        "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e7/a3/ec/e7a3ec9a-4a08-f55a-cd6f-f4b3e7e7b687/20UM1IM18648.crop.jpg/100x41mv.jpg",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ac/b5/c2/acb5c21e-ef85-3a46-dbb4-b6fa139ddfbe/26UMGIM51134.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/anyone/1561059936"
+        "url": "https://music.apple.com/cn/music-video/petal-in-the-pavement/1895421032"
       },
       {
-        "artistName": "陈明",
-        "id": "578120809",
-        "name": "我要找到你",
-        "releaseDate": "2006-03-17",
+        "artistName": "Jackson Wang",
+        "id": "6813225507",
+        "name": "Thank You",
+        "releaseDate": "2026-09-20",
         "kind": "music-videos",
-        "artistId": "388255112",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E6%98%8E/388255112",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/20/dc/44/20dc44b8-c95b-8d0d-8d31-20ba2e10a010/1111160259070101VIC.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E6%88%91%E8%A6%81%E6%89%BE%E5%88%B0%E4%BD%A0/578120809"
-      },
-      {
-        "artistName": "Sam Smith",
-        "id": "6807688225",
-        "name": "Sam Smith: Music Room (Live from Apple Music Studios)",
-        "releaseDate": "2026-09-17",
-        "kind": "music-videos",
-        "artistId": "156488786",
-        "artistUrl": "https://music.apple.com/cn/artist/sam-smith/156488786",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/95/37/03/953703b1-1e65-cdde-bfb5-41c199b4299d/26UM1IM08474.crop.jpg/100x56mv.jpg",
+        "artistId": "1219157172",
+        "artistUrl": "https://music.apple.com/cn/artist/jackson-wang/1219157172",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e6/a1/5f/e6a15fd3-e750-9de8-a509-f4d95ce582c6/4347376.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/sam-smith-music-room-live-from-apple-music-studios/6807688225"
+        "url": "https://music.apple.com/cn/music-video/thank-you/6813225507"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1896549225",
+        "name": "Abracadabra (Apple Music Live)",
+        "releaseDate": "2026-05-14",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1c/d0/49/1cd04972-2626-f743-d85d-da46876723fb/26UMGIM55529.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/abracadabra-apple-music-live/1896549225"
       },
       {
         "artistName": "Bad Bunny",
@@ -944,37 +814,36 @@
         "url": "https://music.apple.com/cn/music-video/open-hearts/1795692881"
       },
       {
-        "artistName": "Idina Menzel",
-        "id": "1445008146",
-        "name": "Let It Go (From \"Frozen\")",
-        "releaseDate": "2013-12-07",
+        "artistName": "Justin Bieber",
+        "id": "1561059672",
+        "name": "Holy (feat. Chance the Rapper)",
+        "releaseDate": "2020-10-08",
         "kind": "music-videos",
-        "artistId": "3297504",
-        "artistUrl": "https://music.apple.com/cn/artist/idina-menzel/3297504",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/8e/8e/e8/8e8ee849-6b46-8e88-dbd7-2c5582cb21d1/13DMGIM04689_1_1.jpg/100x41mv.jpg",
-        "genres": [
-          {
-            "name": "原声音乐"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/let-it-go-from-frozen/1445008146"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582275121",
-        "name": "good 4 u",
-        "releaseDate": "2021-06-02",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/93/a5/77/93a57747-96d4-dad7-709d-61088d900378/21UMGIM39043.crop.jpg/100x75mv.jpg",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/81/55/60/815560a5-4cf9-b927-8546-e93ab54bd46a/20UMGIM75056.crop.jpg/100x42mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/good-4-u/1582275121"
+        "url": "https://music.apple.com/cn/music-video/holy-feat-chance-the-rapper/1561059672"
+      },
+      {
+        "artistName": "Playboi Carti & The Weeknd",
+        "id": "1795692888",
+        "name": "Timeless",
+        "releaseDate": "2025-01-30",
+        "kind": "music-videos",
+        "artistId": "982372505",
+        "artistUrl": "https://music.apple.com/cn/artist/playboi-carti/982372505",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/42/ee/d0/42eed06e-0516-7949-2a9d-05c05ddfe1dd/24UM1IM06876.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/灵魂乐"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/timeless/1795692888"
       },
       {
         "artistName": "周杰伦",
@@ -993,165 +862,53 @@
         "url": "https://music.apple.com/cn/music-video/%E5%A4%AA%E9%98%B3%E4%B9%8B%E5%AD%90/1887481475"
       },
       {
-        "artistName": "ROSÉ & Bruno Mars",
-        "id": "1774570775",
-        "name": "APT.",
-        "releaseDate": "2024-10-18",
+        "artistName": "周杰伦",
+        "id": "1888057800",
+        "name": "淘金小镇",
+        "releaseDate": "2026-03-26",
         "kind": "music-videos",
-        "artistId": "1406242696",
-        "artistUrl": "https://music.apple.com/cn/artist/ros%C3%A9/1406242696",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/75/b1/1675b15b-501a-3b70-b599-45976fdc1975/USATV2404158.sca1.jpg/100x56mv.jpg",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/18/18/fe/1818fe01-ade0-f793-2aa5-53b292c75824/26UMGIM36315.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "国际流行"
+            "name": "国语流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/apt/1774570775"
+        "url": "https://music.apple.com/cn/music-video/%E6%B7%98%E9%87%91%E5%B0%8F%E9%95%87/1888057800"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "6816241368",
-        "name": "Patient Zero",
-        "releaseDate": "2026-09-28",
+        "artistName": "Justin Bieber",
+        "id": "1561059936",
+        "name": "Anyone",
+        "releaseDate": "2020-10-08",
         "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e7/a3/ec/e7a3ec9a-4a08-f55a-cd6f-f4b3e7e7b687/20UM1IM18648.crop.jpg/100x41mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/patient-zero/6816241368"
+        "url": "https://music.apple.com/cn/music-video/anyone/1561059936"
       },
       {
         "artistName": "Olivia Rodrigo",
-        "id": "1736996236",
-        "name": "bad idea right?",
-        "releaseDate": "2023-08-10",
+        "id": "1582275120",
+        "name": "deja vu",
+        "releaseDate": "2021-06-02",
         "kind": "music-videos",
         "artistId": "979458609",
         "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d3/54/4cd35423-2d9a-dc27-548b-290a41054c3a/23UMGIM91248.crop.jpg/100x75mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/1f/46/34/1f463450-14e1-2e2a-9dfb-3134ee9fe597/21UMGIM26160.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/bad-idea-right/1736996236"
-      },
-      {
-        "artistName": "Taylor Swift",
-        "id": "1736268559",
-        "name": "All’s fair in love and poetry...",
-        "releaseDate": "2024-03-17",
-        "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/50/f2/54/50f2543c-c49b-6fff-c2a1-ffc3e68b69e7/24UMGIM30410.crop.jpg/100x179mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/alls-fair-in-love-and-poetry/1736268559"
-      },
-      {
-        "artistName": "王力宏",
-        "id": "303975430",
-        "name": "春雨里洗过的太阳",
-        "releaseDate": "2009-01-15",
-        "kind": "music-videos",
-        "artistId": "117741179",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/50/f5/3d/mzi.wbjbehgs.jpg/100x53mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E6%98%A5%E9%9B%A8%E9%87%8C%E6%B4%97%E8%BF%87%E7%9A%84%E5%A4%AA%E9%98%B3/303975430"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "6780377407",
-        "name": "女儿殿下",
-        "releaseDate": "2026-06-15",
-        "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/eb/6e/c7eb6e69-85ab-4f07-79ad-001393f179d3/26UMGIM74230.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E5%A5%B3%E5%84%BF%E6%AE%BF%E4%B8%8B/6780377407"
-      },
-      {
-        "artistName": "Taylor Swift",
-        "id": "1690841286",
-        "name": "Surprise Announcement (Taylor's Version)",
-        "releaseDate": "2023-07-06",
-        "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/a1/8a/c5/a18ac573-372d-58ce-5321-db63eead1062/23UMGIM63544.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/surprise-announcement-taylors-version/1690841286"
-      },
-      {
-        "artistName": "LISA",
-        "id": "6825840513",
-        "name": "Tarantino",
-        "releaseDate": "2026-10-23",
-        "kind": "music-videos",
-        "artistId": "1583908668",
-        "artistUrl": "https://music.apple.com/cn/artist/lisa/1583908668",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4c/e6/00/4ce60034-10d0-347f-5614-c0bd53517349/1968748981610101.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/tarantino/6825840513"
-      },
-      {
-        "artistName": "Lady Gaga",
-        "id": "1896549226",
-        "name": "Garden Of Eden (Apple Music Live)",
-        "releaseDate": "2026-05-14",
-        "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/11/9e/be/119ebe4a-3662-ca7e-78b0-f82becc90d91/26UMGIM55530.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/garden-of-eden-apple-music-live/1896549226"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "6839629838",
-        "name": "湘女多情",
-        "releaseDate": "2026-11-27",
-        "kind": "music-videos",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/91/99/7c/91997cbf-dba0-a6a0-f08e-5331f5f94ab9/26UM1IM39874.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E6%B9%98%E5%A5%B3%E5%A4%9A%E6%83%85/6839629838"
+        "url": "https://music.apple.com/cn/music-video/deja-vu/1582275120"
       },
       {
         "artistName": "周杰伦",
@@ -1170,215 +927,36 @@
         "url": "https://music.apple.com/cn/music-video/i-do/1889837584"
       },
       {
-        "artistName": "陈奕迅",
-        "id": "1446017657",
-        "name": "路...一直都在 (Final Version)",
-        "releaseDate": "2008-01-01",
+        "artistName": "Taylor Swift",
+        "id": "1690841286",
+        "name": "Surprise Announcement (Taylor's Version)",
+        "releaseDate": "2023-07-06",
         "kind": "music-videos",
-        "artistId": "137938148",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/34/03/4d/dj.ovphhrrl.tif/100x75mv.jpg",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/a1/8a/c5/a18ac573-372d-58ce-5321-db63eead1062/23UMGIM63544.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/%E8%B7%AF-%E4%B8%80%E7%9B%B4%E9%83%BD%E5%9C%A8-final-version/1446017657"
+        "url": "https://music.apple.com/cn/music-video/surprise-announcement-taylors-version/1690841286"
       },
       {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582275124",
-        "name": "brutal",
-        "releaseDate": "2021-08-22",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c7/1b/29/c71b29bd-bedb-21c6-9c9e-585712340757/21UMGIM82699.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/brutal/1582275124"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736996573",
-        "name": "get him back!",
-        "releaseDate": "2023-09-12",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/22/84/d322840a-f6ec-9873-f9a1-1ae7c558b1ea/23UM1IM03853.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/get-him-back/1736996573"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1896838804",
-        "name": "hate that i made you love me",
-        "releaseDate": "2026-05-29",
-        "kind": "music-videos",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/35/2f/38352f69-e1aa-6237-1d0c-069e6f021179/26UMGIM66505.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/hate-that-i-made-you-love-me/1896838804"
-      },
-      {
-        "artistName": "周杰伦 & 五月天 阿信",
-        "id": "1726907111",
-        "name": "说好不哭",
-        "releaseDate": "2019-09-16",
+        "artistName": "周杰伦",
+        "id": "6780377407",
+        "name": "女儿殿下",
+        "releaseDate": "2026-06-15",
         "kind": "music-videos",
         "artistId": "300117743",
         "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/61/6e/3f/616e3f09-1c30-f23f-bab5-da5f49cd535a/23UM1IM68553.crop.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/eb/6e/c7eb6e69-85ab-4f07-79ad-001393f179d3/26UMGIM74230.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国语流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1726907111"
-      },
-      {
-        "artistName": "P1Harmony",
-        "id": "6827384651",
-        "name": "'BLOW UP' Special Video (side A)",
-        "releaseDate": "2026-11-06",
-        "kind": "music-videos",
-        "artistId": "1536862708",
-        "artistUrl": "https://music.apple.com/cn/artist/p1harmony/1536862708",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d0/49/07/d04907f2-cbe9-87f0-ac05-51cc90126699/8800388626814_KSA002653066.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "K-Pop"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/blow-up-special-video-side-a/6827384651"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1544323623",
-        "name": "thank u, next (Bonus Video)",
-        "releaseDate": "2018-11-30",
-        "kind": "music-videos",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/5b/ef/31/5bef315d-5070-dc0b-f3f9-59041c15dd20/18UMGIM82261.crop.jpg/100x41mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/thank-u-next-bonus-video/1544323623"
-      },
-      {
-        "artistName": "Don Toliver",
-        "id": "1810796718",
-        "name": "Lose My Mind (feat. Doja Cat)",
-        "releaseDate": "2025-06-27",
-        "kind": "music-videos",
-        "artistId": "1237012992",
-        "artistUrl": "https://music.apple.com/cn/artist/don-toliver/1237012992",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/fa/0a/8ffa0a5d-d005-e713-3102-986f27ff4582/dj.mpdjgtwj.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/lose-my-mind-feat-doja-cat/1810796718"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1795692982",
-        "name": "Red Terror",
-        "releaseDate": "2025-02-01",
-        "kind": "music-videos",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/6d/ca/ff6dca4f-6b21-8920-1d86-f51efa7e36fa/25UMGIM09610.crop.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/灵魂乐"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/red-terror/1795692982"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1561059945",
-        "name": "Hold On",
-        "releaseDate": "2020-10-08",
-        "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/64/0f/08/640f0856-80e5-dba8-59d3-a99d510d9043/21UMGIM13728.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/hold-on/1561059945"
-      },
-      {
-        "artistName": "JOLIN蔡依林",
-        "id": "1403428785",
-        "name": "I'm Not Yours (feat. 安室奈美惠)",
-        "releaseDate": "2014-01-27",
-        "kind": "music-videos",
-        "artistId": "152678183",
-        "artistUrl": "https://music.apple.com/cn/artist/jolin%E8%94%A1%E4%BE%9D%E6%9E%97/152678183",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/17/db/b7/17dbb71c-8b5d-0992-6f49-f69047f77c88/TWA541457205.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国语流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/im-not-yours-feat-%E5%AE%89%E5%AE%A4%E5%A5%88%E7%BE%8E%E6%83%A0/1403428785"
-      },
-      {
-        "artistName": "任奫灿",
-        "id": "6831706966",
-        "name": "Goldberg Variations, BWV 988: Var. 21. Canone alla Settima (Live at Carnegie Hall, New York, 2025)",
-        "releaseDate": "2026-02-06",
-        "kind": "music-videos",
-        "artistId": "1582635190",
-        "artistUrl": "https://music.apple.com/cn/artist/%E4%BB%BB%E5%A5%AB%E7%81%BF/1582635190",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e1/00/ad/e100ad51-baec-5efd-6ff8-703eacf6c6b7/26UM1IM42825.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "古典"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/goldberg-variations-bwv-988-var-21-canone-alla-settima/6831706966"
-      },
-      {
-        "artistName": "Third Eye Blind",
-        "id": "6795642428",
-        "name": "Semi-Charmed Life (Live from Apple Music Studios)",
-        "releaseDate": "2026-08-04",
-        "kind": "music-videos",
-        "artistId": "733629",
-        "artistUrl": "https://music.apple.com/cn/artist/third-eye-blind/733629",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/47/c4/7e/47c47e37-98dd-f1d2-f418-03a921757979/885288109061_1_3.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "另类/独立"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/semi-charmed-life-live-from-apple-music-studios/6795642428"
+        "url": "https://music.apple.com/cn/music-video/%E5%A5%B3%E5%84%BF%E6%AE%BF%E4%B8%8B/6780377407"
       },
       {
         "artistName": "Lady Gaga",
@@ -1398,53 +976,262 @@
       },
       {
         "artistName": "Ariana Grande",
-        "id": "1544323624",
-        "name": "break up with your girlfriend, i'm bored (Bonus Video)",
-        "releaseDate": "2019-02-08",
+        "id": "1896838804",
+        "name": "hate that i made you love me",
+        "releaseDate": "2026-05-29",
+        "kind": "music-videos",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/35/2f/38352f69-e1aa-6237-1d0c-069e6f021179/26UMGIM66505.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/hate-that-i-made-you-love-me/1896838804"
+      },
+      {
+        "artistName": "周杰伦",
+        "id": "6839629838",
+        "name": "湘女多情",
+        "releaseDate": "2026-11-27",
+        "kind": "music-videos",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/91/99/7c/91997cbf-dba0-a6a0-f08e-5331f5f94ab9/26UM1IM39874.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E6%B9%98%E5%A5%B3%E5%A4%9A%E6%83%85/6839629838"
+      },
+      {
+        "artistName": "Justin Bieber",
+        "id": "1561059945",
+        "name": "Hold On",
+        "releaseDate": "2020-10-08",
+        "kind": "music-videos",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/64/0f/08/640f0856-80e5-dba8-59d3-a99d510d9043/21UMGIM13728.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/hold-on/1561059945"
+      },
+      {
+        "artistName": "周杰伦 & 五月天 阿信",
+        "id": "1726907111",
+        "name": "说好不哭",
+        "releaseDate": "2019-09-16",
+        "kind": "music-videos",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/61/6e/3f/616e3f09-1c30-f23f-bab5-da5f49cd535a/23UM1IM68553.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1726907111"
+      },
+      {
+        "artistName": "Ariana Grande",
+        "id": "1544323622",
+        "name": "7 rings (Bonus Video)",
+        "releaseDate": "2019-01-18",
         "kind": "music-videos",
         "artistId": "412778295",
         "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/8a/73/ff/8a73ff99-7350-4547-2e2a-3165e25388c4/19UMGIM05021.crop.jpg/100x42mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/45/aa/5d/45aa5d83-4262-d24f-ac3c-90b7163c7cb9/19UMGIM01957.crop.jpg/100x41mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/break-up-with-your-girlfriend-im-bored-bonus-video/1544323624"
+        "url": "https://music.apple.com/cn/music-video/7-rings-bonus-video/1544323622"
       },
       {
-        "artistName": "Kendrick Lamar",
-        "id": "1836358807",
-        "name": "Super Bowl LIX Halftime Show (Live)",
-        "releaseDate": "2025-02-09",
+        "artistName": "ROSÉ & Bruno Mars",
+        "id": "1774570775",
+        "name": "APT.",
+        "releaseDate": "2024-10-18",
         "kind": "music-videos",
-        "artistId": "368183298",
-        "artistUrl": "https://music.apple.com/cn/artist/kendrick-lamar/368183298",
+        "artistId": "1406242696",
+        "artistUrl": "https://music.apple.com/cn/artist/ros%C3%A9/1406242696",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/75/b1/1675b15b-501a-3b70-b599-45976fdc1975/USATV2404158.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/apt/1774570775"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1736268559",
+        "name": "All’s fair in love and poetry...",
+        "releaseDate": "2024-03-17",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/50/f2/54/50f2543c-c49b-6fff-c2a1-ffc3e68b69e7/24UMGIM30410.crop.jpg/100x179mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/alls-fair-in-love-and-poetry/1736268559"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "6816241368",
+        "name": "Patient Zero",
+        "releaseDate": "2026-09-28",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/patient-zero/6816241368"
+      },
+      {
+        "artistName": "JOLIN蔡依林",
+        "id": "835308386",
+        "name": "Dr. Jolin",
+        "releaseDate": "2013-11-11",
+        "kind": "music-videos",
+        "artistId": "152678183",
+        "artistUrl": "https://music.apple.com/cn/artist/jolin%E8%94%A1%E4%BE%9D%E6%9E%97/152678183",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/43/1f/55/431f550b-b5d6-c38f-82b4-75e50616cd5b/TWA541200130.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/dr-jolin/835308386"
+      },
+      {
+        "artistName": "Sam Smith",
+        "id": "6807688225",
+        "name": "Sam Smith: Music Room (Live from Apple Music Studios)",
+        "releaseDate": "2026-09-17",
+        "kind": "music-videos",
+        "artistId": "156488786",
+        "artistUrl": "https://music.apple.com/cn/artist/sam-smith/156488786",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/95/37/03/953703b1-1e65-cdde-bfb5-41c199b4299d/26UM1IM08474.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/sam-smith-music-room-live-from-apple-music-studios/6807688225"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1795692982",
+        "name": "Red Terror",
+        "releaseDate": "2025-02-01",
+        "kind": "music-videos",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/6d/ca/ff6dca4f-6b21-8920-1d86-f51efa7e36fa/25UMGIM09610.crop.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/灵魂乐"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/red-terror/1795692982"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1736996227",
+        "name": "vampire",
+        "releaseDate": "2023-06-29",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7f/33/b8/7f33b8d1-2087-174a-caab-159db645ed48/8721253684213_NL8RL2504438.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "嘻哈/说唱"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/super-bowl-lix-halftime-show-live/1836358807"
-      },
-      {
-        "artistName": "Lady Gaga",
-        "id": "1792667184",
-        "name": "Abracadabra",
-        "releaseDate": "2025-02-02",
-        "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e9/b5/e0/e9b5e0a9-8c2d-9c55-af39-63aefd21d94c/dj.fdyxknjl.jpg/100x52mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bc/e1/a8/bce1a812-dd85-0ec5-4a40-1875eb584442/23UMGIM74369.crop.jpg/100x71mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/abracadabra/1792667184"
+        "url": "https://music.apple.com/cn/music-video/vampire/1736996227"
+      },
+      {
+        "artistName": "NewJeans",
+        "id": "1743446583",
+        "name": "Bubble Gum",
+        "releaseDate": "2024-04-26",
+        "kind": "music-videos",
+        "artistId": "1635469693",
+        "artistUrl": "https://music.apple.com/cn/artist/newjeans/1635469693",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/89/2e/fe/892efe19-a9d6-943e-ed3c-31c5877101a2/Jobdeab394d-cd92-49d3-ad98-d54c6ea42050-167014937-PreviewImage_preview_image_98066_video_sdr-Time1714148619921.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "K-Pop"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/bubble-gum/1743446583"
+      },
+      {
+        "artistName": "Idina Menzel",
+        "id": "1445008146",
+        "name": "Let It Go (From \"Frozen\")",
+        "releaseDate": "2013-12-07",
+        "kind": "music-videos",
+        "artistId": "3297504",
+        "artistUrl": "https://music.apple.com/cn/artist/idina-menzel/3297504",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/8e/8e/e8/8e8ee849-6b46-8e88-dbd7-2c5582cb21d1/13DMGIM04689_1_1.jpg/100x41mv.jpg",
+        "genres": [
+          {
+            "name": "原声音乐"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/let-it-go-from-frozen/1445008146"
+      },
+      {
+        "artistName": "LISA",
+        "id": "6825840513",
+        "name": "Tarantino",
+        "releaseDate": "2026-10-23",
+        "kind": "music-videos",
+        "artistId": "1583908668",
+        "artistUrl": "https://music.apple.com/cn/artist/lisa/1583908668",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4c/e6/00/4ce60034-10d0-347f-5614-c0bd53517349/1968748981610101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/tarantino/6825840513"
+      },
+      {
+        "artistName": "Drake & Don Toliver",
+        "id": "6818210123",
+        "name": "Solar Eclipse",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/cn/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/d3/ce/f4d3ced8-8095-a64e-3029-8de8fec09d3d/26UM1IM28173.crop.jpg/100x58mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/solar-eclipse/6818210123"
       },
       {
         "artistName": "蔡徐坤",
@@ -1463,36 +1250,263 @@
         "url": "https://music.apple.com/cn/music-video/deadman/1829405071"
       },
       {
-        "artistName": "JOLIN蔡依林",
-        "id": "559737700",
-        "name": "天空",
-        "releaseDate": "2012-09-07",
-        "kind": "music-videos",
-        "artistId": "152678183",
-        "artistUrl": "https://music.apple.com/cn/artist/jolin%E8%94%A1%E4%BE%9D%E6%9E%97/152678183",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/39/54/d8/3954d812-e767-64b4-403d-f479df1138a6/dj.omcrjhdv.jpg/100x73mv.jpg",
-        "genres": [
-          {
-            "name": "世界音乐"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/%E5%A4%A9%E7%A9%BA/559737700"
-      },
-      {
         "artistName": "Lady Gaga",
-        "id": "1792667180",
-        "name": "Disease",
-        "releaseDate": "2025-03-07",
+        "id": "1896549226",
+        "name": "Garden Of Eden (Apple Music Live)",
+        "releaseDate": "2026-05-14",
         "kind": "music-videos",
         "artistId": "277293880",
         "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/5a/b0/86/5ab08661-9998-68a7-c1f7-905283e639cc/24UM1IM21049.crop.jpg/100x69mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/11/9e/be/119ebe4a-3662-ca7e-78b0-f82becc90d91/26UMGIM55530.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/disease/1792667180"
+        "url": "https://music.apple.com/cn/music-video/garden-of-eden-apple-music-live/1896549226"
+      },
+      {
+        "artistName": "Lady Gaga & Bruno Mars",
+        "id": "1837311226",
+        "name": "Die With A Smile",
+        "releaseDate": "2025-03-07",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/5b/89/575b8999-dc03-91dc-2aee-aeea37c49f48/24UMGIM87625.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/die-with-a-smile/1837311226"
+      },
+      {
+        "artistName": "周杰伦",
+        "id": "1726908141",
+        "name": "告白气球",
+        "releaseDate": "2016-10-27",
+        "kind": "music-videos",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/f7/08/47f7086c-5294-92b1-066e-622bb3b153d0/24UMGIM00275.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1726908141"
+      },
+      {
+        "artistName": "Ariana Grande",
+        "id": "1544323623",
+        "name": "thank u, next (Bonus Video)",
+        "releaseDate": "2018-11-30",
+        "kind": "music-videos",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/5b/ef/31/5bef315d-5070-dc0b-f3f9-59041c15dd20/18UMGIM82261.crop.jpg/100x41mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/thank-u-next-bonus-video/1544323623"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1896549228",
+        "name": "Vanish Into You (Apple Music Live)",
+        "releaseDate": "2026-05-14",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f6/65/8a/f6658a51-ef83-ffc6-b291-4ba0dc1869f5/26UMGIM55533.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/vanish-into-you-apple-music-live/1896549228"
+      },
+      {
+        "artistName": "Don Toliver",
+        "id": "1810796718",
+        "name": "Lose My Mind (feat. Doja Cat)",
+        "releaseDate": "2025-06-27",
+        "kind": "music-videos",
+        "artistId": "1237012992",
+        "artistUrl": "https://music.apple.com/cn/artist/don-toliver/1237012992",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/fa/0a/8ffa0a5d-d005-e713-3102-986f27ff4582/dj.mpdjgtwj.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/lose-my-mind-feat-doja-cat/1810796718"
+      },
+      {
+        "artistName": "王力宏",
+        "id": "1600238503",
+        "name": "天地龙鳞",
+        "releaseDate": "2021-12-14",
+        "kind": "music-videos",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/16/73/21/16732123-0b76-4d95-4d4b-73c723984ceb/Job56d6750f-2870-4608-8488-44b258a85b41-126806843-PreviewImage_preview_image_152720_video_sdr-Time1639481467262.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E5%A4%A9%E5%9C%B0%E9%BE%99%E9%B3%9E/1600238503"
+      },
+      {
+        "artistName": "Kanye West",
+        "id": "6782267818",
+        "name": "KING",
+        "releaseDate": "2026-06-19",
+        "kind": "music-videos",
+        "artistId": "2715720",
+        "artistUrl": "https://music.apple.com/cn/artist/kanye-west/2715720",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f3/fe/71/f3fe7107-8cad-f599-6bee-0ecdc1404cf8/712132042055_21_thumbnail.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "嘻哈/说唱"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/king/6782267818"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1837311227",
+        "name": "Abracadabra",
+        "releaseDate": "2025-03-07",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/af/4c/74/af4c74a7-0191-1d78-b108-edebeb670300/25UMGIM06689.crop.jpg/100x52mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/abracadabra/1837311227"
+      },
+      {
+        "artistName": "P1Harmony",
+        "id": "6827384651",
+        "name": "'BLOW UP' Special Video (side A)",
+        "releaseDate": "2026-11-06",
+        "kind": "music-videos",
+        "artistId": "1536862708",
+        "artistUrl": "https://music.apple.com/cn/artist/p1harmony/1536862708",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d0/49/07/d04907f2-cbe9-87f0-ac05-51cc90126699/8800388626814_KSA002653066.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "K-Pop"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/blow-up-special-video-side-a/6827384651"
+      },
+      {
+        "artistName": "Yung Miami",
+        "id": "6843156223",
+        "name": "Just Might Go (Apple Music Sessions)",
+        "releaseDate": "2026-12-08",
+        "kind": "music-videos",
+        "artistId": "1476226954",
+        "artistUrl": "https://music.apple.com/cn/artist/yung-miami/1476226954",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/51/7f/9e/517f9e33-7454-d69a-ac79-80ead0b119f9/26UM1IM55612.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/just-might-go-apple-music-sessions/6843156223"
+      },
+      {
+        "artistName": "Third Eye Blind",
+        "id": "6795642428",
+        "name": "Semi-Charmed Life (Live from Apple Music Studios)",
+        "releaseDate": "2026-08-04",
+        "kind": "music-videos",
+        "artistId": "733629",
+        "artistUrl": "https://music.apple.com/cn/artist/third-eye-blind/733629",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/47/c4/7e/47c47e37-98dd-f1d2-f418-03a921757979/885288109061_1_3.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "另类/独立"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/semi-charmed-life-live-from-apple-music-studios/6795642428"
+      },
+      {
+        "artistName": "王力宏",
+        "id": "578120524",
+        "name": "两个人不等於我们",
+        "releaseDate": "2006-08-29",
+        "kind": "music-videos",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/00/74/78/0074782a-1b9f-6331-da7c-ddd5e4ab3a9f/8888805880050101VIC.jpg/100x53mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E4%B8%A4%E4%B8%AA%E4%BA%BA%E4%B8%8D%E7%AD%89%E6%96%BC%E6%88%91%E4%BB%AC/578120524"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1837311228",
+        "name": "The Dead Dance",
+        "releaseDate": "2025-03-07",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/3a/08/963a0848-37b7-d498-616b-f1cb268826e3/25UM1IM26866.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/the-dead-dance/1837311228"
+      },
+      {
+        "artistName": "王力宏",
+        "id": "303975430",
+        "name": "春雨里洗过的太阳",
+        "releaseDate": "2009-01-15",
+        "kind": "music-videos",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/50/f5/3d/mzi.wbjbehgs.jpg/100x53mv.jpg",
+        "genres": [
+          {
+            "name": "国语流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E6%98%A5%E9%9B%A8%E9%87%8C%E6%B4%97%E8%BF%87%E7%9A%84%E5%A4%AA%E9%98%B3/303975430"
+      },
+      {
+        "artistName": "陈奕迅",
+        "id": "1446017657",
+        "name": "路...一直都在 (Final Version)",
+        "releaseDate": "2008-01-01",
+        "kind": "music-videos",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/34/03/4d/dj.ovphhrrl.tif/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "国际流行"
+          }
+        ],
+        "url": "https://music.apple.com/cn/music-video/%E8%B7%AF-%E4%B8%80%E7%9B%B4%E9%83%BD%E5%9C%A8-final-version/1446017657"
       },
       {
         "artistName": "周杰伦",
@@ -1512,51 +1526,52 @@
       },
       {
         "artistName": "Olivia Rodrigo",
-        "id": "6779088157",
-        "name": "stupid song",
-        "releaseDate": "2026-06-12",
+        "id": "1582275121",
+        "name": "good 4 u",
+        "releaseDate": "2021-06-02",
         "kind": "music-videos",
         "artistId": "979458609",
         "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/11/73/f1/1173f162-6f91-a6c2-a03d-0a6fadef6540/26UMGIM71578.crop.jpg/100x60mv.jpg",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/93/a5/77/93a57747-96d4-dad7-709d-61088d900378/21UMGIM39043.crop.jpg/100x75mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/stupid-song/6779088157"
+        "url": "https://music.apple.com/cn/music-video/good-4-u/1582275121"
       },
       {
-        "artistName": "Madonna",
-        "id": "1892545389",
-        "name": "CONFESSIONS II",
-        "releaseDate": "2026-04-17",
+        "artistName": "陈奕迅 & eason and the duo band",
+        "id": "1441544208",
+        "name": "破坏王",
+        "releaseDate": "2018-10-17",
         "kind": "music-videos",
-        "artistId": "20044",
-        "artistUrl": "https://music.apple.com/cn/artist/madonna/20044",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/a4/5b/80a45b31-82f3-55c0-55c1-4f8e77794c07/USWBV2603088.sca1.jpg/100x56mv.jpg",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/47/70/cb/4770cbc1-1dd0-23f4-631e-ffaaf663440a/00602567962861_00016.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "国际流行"
+            "name": "粤语流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/confessions-ii/1892545389"
+        "url": "https://music.apple.com/cn/music-video/%E7%A0%B4%E5%9D%8F%E7%8E%8B/1441544208"
       },
       {
-        "artistName": "Harry Styles",
-        "id": "6826449413",
-        "name": "Coming Up Roses",
-        "releaseDate": "2026-10-26",
+        "artistName": "Lady Gaga",
+        "id": "1792667184",
+        "name": "Abracadabra",
+        "releaseDate": "2025-02-02",
         "kind": "music-videos",
-        "artistId": "471260289",
-        "artistUrl": "https://music.apple.com/cn/artist/harry-styles/471260289",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a2/af/c9/a2afc982-b21c-d5cd-760d-02be93ed7f2f/1968748877760101.jpg/100x56mv.jpg",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e9/b5/e0/e9b5e0a9-8c2d-9c55-af39-63aefd21d94c/dj.fdyxknjl.jpg/100x52mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/coming-up-roses/6826449413"
+        "url": "https://music.apple.com/cn/music-video/abracadabra/1792667184"
       },
       {
         "artistName": "Lady Gaga",
@@ -1575,68 +1590,52 @@
         "url": "https://music.apple.com/cn/music-video/perfect-celebrity-apple-music-live/1896549227"
       },
       {
-        "artistName": "Lady Gaga & Bruno Mars",
-        "id": "1792667181",
-        "name": "Die With A Smile",
-        "releaseDate": "2025-03-07",
+        "artistName": "周杰伦",
+        "id": "1726904918",
+        "name": "等你下课 (feat. 杨瑞代)",
+        "releaseDate": "2018-01-18",
         "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d9/b7/6a/d9b76aae-35c8-1309-a0d1-6741a2968d74/24UMGIM87625.crop.jpg/100x56mv.jpg",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ef/f9/b9/eff9b99f-b34f-b550-11b0-29b89a380905/23UM1IM68560.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "国际流行"
+            "name": "国语流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/die-with-a-smile/1792667181"
+        "url": "https://music.apple.com/cn/music-video/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AF%BE-feat-%E6%9D%A8%E7%91%9E%E4%BB%A3/1726904918"
       },
       {
-        "artistName": "Lady Gaga & Bruno Mars",
-        "id": "1896549244",
-        "name": "Die With A Smile (Apple Music Live)",
-        "releaseDate": "2026-05-14",
+        "artistName": "Madonna",
+        "id": "1892545389",
+        "name": "CONFESSIONS II",
+        "releaseDate": "2026-04-17",
         "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ea/03/ea/ea03ea8b-855a-7b12-b341-33aa67acc3ae/26UMGIM55557.crop.jpg/100x56mv.jpg",
+        "artistId": "20044",
+        "artistUrl": "https://music.apple.com/cn/artist/madonna/20044",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/a4/5b/80a45b31-82f3-55c0-55c1-4f8e77794c07/USWBV2603088.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/die-with-a-smile-apple-music-live/1896549244"
+        "url": "https://music.apple.com/cn/music-video/confessions-ii/1892545389"
       },
       {
-        "artistName": "Elton John",
-        "id": "6828442748",
-        "name": "Your Song (Apple Music Live)",
-        "releaseDate": "2026-10-30",
+        "artistName": "王力宏",
+        "id": "303975727",
+        "name": "心跳",
+        "releaseDate": "2009-01-08",
         "kind": "music-videos",
-        "artistId": "54657",
-        "artistUrl": "https://music.apple.com/cn/artist/elton-john/54657",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/cd/23/15/cd2315b7-9b36-d69a-71ad-cfcec4a44f37/26UM1IM28522.crop.jpg/100x57mv.jpg",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/53/bd/a1/mzi.gesyxtyv.jpg/100x58mv.jpg",
         "genres": [
           {
             "name": "国际流行"
           }
         ],
-        "url": "https://music.apple.com/cn/music-video/your-song-apple-music-live/6828442748"
-      },
-      {
-        "artistName": "Lady Gaga",
-        "id": "1837311228",
-        "name": "The Dead Dance",
-        "releaseDate": "2025-03-07",
-        "kind": "music-videos",
-        "artistId": "277293880",
-        "artistUrl": "https://music.apple.com/cn/artist/lady-gaga/277293880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/3a/08/963a0848-37b7-d498-616b-f1cb268826e3/25UM1IM26866.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "国际流行"
-          }
-        ],
-        "url": "https://music.apple.com/cn/music-video/the-dead-dance/1837311228"
+        "url": "https://music.apple.com/cn/music-video/%E5%BF%83%E8%B7%B3/303975727"
       }
     ]
   }
