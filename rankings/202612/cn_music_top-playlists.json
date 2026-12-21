@@ -14,7 +14,7 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "cn",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 14 Dec 2026 21:12:41 +0000",
+    "updated": "Mon, 21 Dec 2026 12:00:18 +0000",
     "results": [
       {
         "id": "pl.6d8228f57b864a4296dc02d9761a0d9b",
@@ -25,6 +25,14 @@
         "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.6d8228f57b864a4296dc02d9761a0d9b"
       },
       {
+        "id": "pl.b0e04e25887741ea845e1d5c88397fd4",
+        "name": "圣诞必备",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E5%BF%85%E5%A4%87/pl.b0e04e25887741ea845e1d5c88397fd4"
+      },
+      {
         "id": "pl.bd4ebee971d243cbb47f363617abeefe",
         "name": "A-List 国语流行：2026 年度最佳",
         "kind": "playlists",
@@ -33,28 +41,12 @@
         "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.bd4ebee971d243cbb47f363617abeefe"
       },
       {
-        "id": "pl.864c41dd82dc4922b21e9718091e08c7",
-        "name": "冬日恋歌",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/41/72/ba/4172ba6c-fe91-f853-fa8c-bcd6b315e1ff/000a8466-23bd-4084-90df-5c4134e288f0.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%86%AC%E6%97%A5%E6%81%8B%E6%AD%8C/pl.864c41dd82dc4922b21e9718091e08c7"
-      },
-      {
         "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
         "name": "今日热门",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/9f/2f/909f2f6f-7002-fee4-d608-8d43c827a51e/802cd397-d2b7-4ddb-9c93-436af5d0e4dd.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/75/ee/c9/75eec93e-cfa8-8ee1-171d-e13e6d58df76/c58fccda-0195-4a63-ae76-f990630ef7b9.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
         "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E7%83%AD%E9%97%A8/pl.f4d106fed2bd41149aaacabb233eb5eb"
-      },
-      {
-        "id": "pl.48229b41bbfc47d7af39dae8e8b5276e",
-        "name": "KPOPWRLD",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e7/33/b6/e733b65a-f503-765d-c2a0-9ff4ad88a991/04eac662-d9ac-4969-a13f-da2d7a287c81.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/kpopwrld/pl.48229b41bbfc47d7af39dae8e8b5276e"
       },
       {
         "id": "pl.d467987f72384448b2bebe52c0b212d6",
@@ -73,20 +65,20 @@
         "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E9%97%A8%E5%9B%BD%E8%AF%AD%E5%84%BF%E6%AD%8C/pl.0e7af289974f45f2bdfc4f665fff38b6"
       },
       {
-        "id": "pl.b0e04e25887741ea845e1d5c88397fd4",
-        "name": "圣诞必备",
+        "id": "pl.48229b41bbfc47d7af39dae8e8b5276e",
+        "name": "KPOPWRLD",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e7/33/b6/e733b65a-f503-765d-c2a0-9ff4ad88a991/04eac662-d9ac-4969-a13f-da2d7a287c81.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E5%BF%85%E5%A4%87/pl.b0e04e25887741ea845e1d5c88397fd4"
+        "url": "https://music.apple.com/cn/playlist/kpopwrld/pl.48229b41bbfc47d7af39dae8e8b5276e"
       },
       {
-        "id": "pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
-        "name": "R&B 进行时",
+        "id": "pl.beb783da7712481fbeed35be144bd48c",
+        "name": "A-List：国语流行",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/47/62/e9476206-f925-9e8d-4532-82cb3e09bfe1/542201d0-36b6-412d-8ddd-8ecf744e8e0c.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b4/ba/ea/b4baeac4-a5a0-4ed8-4201-6a1f3eb9be11/bd5fbc25-3098-4750-a1ce-3a0f7aa99c14.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/r-b-%E8%BF%9B%E8%A1%8C%E6%97%B6/pl.b7ae3e0a28e84c5c96c4284b6a6c70af"
+        "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.beb783da7712481fbeed35be144bd48c"
       },
       {
         "id": "pl.8e9831f8282c46bc80aceea9399bb32d",
@@ -97,12 +89,20 @@
         "url": "https://music.apple.com/cn/playlist/%E5%9B%BD%E8%AF%AD%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.8e9831f8282c46bc80aceea9399bb32d"
       },
       {
-        "id": "pl.beb783da7712481fbeed35be144bd48c",
-        "name": "A-List：国语流行",
+        "id": "pl.df64d6dd79a842aebabdd2d20ec85b9e",
+        "name": "KPOPWRLD：2026 年度最佳",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b7/6d/1a/b76d1a56-e00b-58f2-47f7-6f62e47a892e/de396a65-c60d-40f8-b288-79f44c9b0f92.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e4/7a/a7e47ad7-5703-7144-3149-0dc5c667f6fe/81857f77-b0f6-48f8-a932-422f2384c671.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.beb783da7712481fbeed35be144bd48c"
+        "url": "https://music.apple.com/cn/playlist/kpopwrld-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.df64d6dd79a842aebabdd2d20ec85b9e"
+      },
+      {
+        "id": "pl.b7ae3e0a28e84c5c96c4284b6a6c70af",
+        "name": "R&B 进行时",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/11/68/d7/1168d736-562b-b939-1084-14091a86ddcf/901e8232-0bbd-4064-9a50-d2622dfa1198.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/r-b-%E8%BF%9B%E8%A1%8C%E6%97%B6/pl.b7ae3e0a28e84c5c96c4284b6a6c70af"
       },
       {
         "id": "pl.7e7a5f6fe95e4e6393bf85df3a5d5dc2",
@@ -113,76 +113,12 @@
         "url": "https://music.apple.com/cn/playlist/%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%83%AD%E6%AD%8C-2025/pl.7e7a5f6fe95e4e6393bf85df3a5d5dc2"
       },
       {
-        "id": "pl.df64d6dd79a842aebabdd2d20ec85b9e",
-        "name": "KPOPWRLD：2026 年度最佳",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e4/7a/a7e47ad7-5703-7144-3149-0dc5c667f6fe/81857f77-b0f6-48f8-a932-422f2384c671.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/kpopwrld-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.df64d6dd79a842aebabdd2d20ec85b9e"
-      },
-      {
-        "id": "pl.dbd712beded846dca273d5d3259d28aa",
-        "name": "纯粹・专注",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E4%B8%93%E6%B3%A8/pl.dbd712beded846dca273d5d3259d28aa"
-      },
-      {
-        "id": "pl.c43266de1cc742f39c91d6b1f7c9fd88",
-        "name": "温习经典：K-Pop",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/a7/ea/65a7ea35-4c90-389d-27d6-1b3f6937cee4/U0MtTVMtV1ctSy1Qb3BfVGhyb3diYWNrLUFEQU1fSUQ9MTM3MjQxMTUyNC5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%B8%A9%E4%B9%A0%E7%BB%8F%E5%85%B8-k-pop/pl.c43266de1cc742f39c91d6b1f7c9fd88"
-      },
-      {
-        "id": "pl.7094457cee324d6ebb28388ccaeca7f3",
-        "name": "唱歌：国语流行",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/97/ac/46/97ac46c8-af71-d22e-1a9e-637f53c1a97b/59d2d29c-bd76-4e2c-8a0c-26cd985a1a77.png/100x25cc.jpg",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%94%B1%E6%AD%8C-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.7094457cee324d6ebb28388ccaeca7f3"
-      },
-      {
         "id": "pl.31991c6bcf0447ac9f16c07678a5a0a0",
         "name": "A-List：粤语流行",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/bd/92/f3bd9229-bb6c-0575-9aeb-9abedb2bfe7b/82284e6b-81ea-4eae-a266-00fd048da11c.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8c/90/eb/8c90ebd1-9028-0a33-6b1d-d0e7ee45dd3b/9eea0788-ab7d-4e2d-bd5f-af32dcd0b709.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
         "url": "https://music.apple.com/cn/playlist/a-list-%E7%B2%A4%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.31991c6bcf0447ac9f16c07678a5a0a0"
-      },
-      {
-        "id": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
-        "name": "A-List: 国际流行",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/83/c4/b883c4ec-2404-49b0-c438-3ad47c842bae/75ddf9fc-1401-4e2c-a1ba-61dc1b29684c.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E9%99%85%E6%B5%81%E8%A1%8C/pl.5ee8333dbe944d9f9151e97d92d1ead9"
-      },
-      {
-        "id": "pl.cc8fb0f0a2aa4e289107b31a64296975",
-        "name": "2008 年国语流行畅销金曲",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f6/c4/4c/f6c44c34-243d-21c3-1b7a-8d291322246d/824e8306-1310-4cdc-90fc-71ce0cec5d11.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2008-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.cc8fb0f0a2aa4e289107b31a64296975"
-      },
-      {
-        "id": "pl.4ca588baec174b5484269e41432a3ce0",
-        "name": "C-Pop 潮：2026 年度最佳",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/96/97/b5/9697b500-dd7d-bab8-dacc-a6b5ac892b7a/7b93b0a5-4b3f-4765-9453-ca75df05e439.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.4ca588baec174b5484269e41432a3ce0"
-      },
-      {
-        "id": "pl.7d657a836db14d768accd2e6ffd1b0ad",
-        "name": "今日全球热歌",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/93/7a/5f/937a5f9e-6c2d-54a4-5d81-8b51ca0f2c08/U0MtTVMtV1ctSW50ZXJuYXRpb25hbF9IaXRzX1RvZGF5LUFEQU1fSUQ9MTE0OTIzMDE0Mi5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E5%85%A8%E7%90%83%E7%83%AD%E6%AD%8C/pl.7d657a836db14d768accd2e6ffd1b0ad"
       },
       {
         "id": "pl.ef66aed13c7f426ead91ac9aa1d3ba20",
@@ -193,12 +129,68 @@
         "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4-11-%E6%9C%88%E6%8A%96%E9%9F%B3%E7%83%AD%E6%AD%8C%E6%A6%9C/pl.ef66aed13c7f426ead91ac9aa1d3ba20"
       },
       {
+        "id": "pl.dbd712beded846dca273d5d3259d28aa",
+        "name": "纯粹・专注",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/57/3e/bd/573ebdf3-c986-17e6-4bff-95bd340d4fb6/U0MtTVMtV1ctUHVyZV9Gb2N1cy1BREFNX0lEPTExMjQ1Njc1NDEucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E4%B8%93%E6%B3%A8/pl.dbd712beded846dca273d5d3259d28aa"
+      },
+      {
         "id": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
         "name": "钢琴休憩小站",
         "kind": "playlists",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/47/7c/dc477c6f-9029-bd1c-8e89-87b04042a55b/U0MtTVMtV1ctUGlhbm9fQ2hpbGwtQURBTV9JRD0xMDcyODMxMzA0LnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
         "url": "https://music.apple.com/cn/playlist/%E9%92%A2%E7%90%B4%E4%BC%91%E6%86%A9%E5%B0%8F%E7%AB%99/pl.cb4d1c09a2df4230a78d0395fe1f8fde"
+      },
+      {
+        "id": "pl.7d657a836db14d768accd2e6ffd1b0ad",
+        "name": "今日全球热歌",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/93/7a/5f/937a5f9e-6c2d-54a4-5d81-8b51ca0f2c08/U0MtTVMtV1ctSW50ZXJuYXRpb25hbF9IaXRzX1RvZGF5LUFEQU1fSUQ9MTE0OTIzMDE0Mi5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E5%85%A8%E7%90%83%E7%83%AD%E6%AD%8C/pl.7d657a836db14d768accd2e6ffd1b0ad"
+      },
+      {
+        "id": "pl.cc8fb0f0a2aa4e289107b31a64296975",
+        "name": "2008 年国语流行畅销金曲",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f6/c4/4c/f6c44c34-243d-21c3-1b7a-8d291322246d/824e8306-1310-4cdc-90fc-71ce0cec5d11.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/2008-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.cc8fb0f0a2aa4e289107b31a64296975"
+      },
+      {
+        "id": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+        "name": "A-List: 国际流行",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/aa/2d/14/aa2d140d-202f-ae95-4eb9-863bfb33a2e3/038fa767-586c-43cb-80dd-77eeb04aa117.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/a-list-%E5%9B%BD%E9%99%85%E6%B5%81%E8%A1%8C/pl.5ee8333dbe944d9f9151e97d92d1ead9"
+      },
+      {
+        "id": "pl.7094457cee324d6ebb28388ccaeca7f3",
+        "name": "唱歌：国语流行",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/97/ac/46/97ac46c8-af71-d22e-1a9e-637f53c1a97b/59d2d29c-bd76-4e2c-8a0c-26cd985a1a77.png/100x25cc.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%94%B1%E6%AD%8C-%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.7094457cee324d6ebb28388ccaeca7f3"
+      },
+      {
+        "id": "pl.4ca588baec174b5484269e41432a3ce0",
+        "name": "C-Pop 潮：2026 年度最佳",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/96/97/b5/9697b500-dd7d-bab8-dacc-a6b5ac892b7a/7b93b0a5-4b3f-4765-9453-ca75df05e439.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.4ca588baec174b5484269e41432a3ce0"
+      },
+      {
+        "id": "pl.cf0d5ce905264da28f8f9eceebb3710f",
+        "name": "陈奕迅代表作",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/75/18/cc/7518ccc2-97be-ccc7-6a31-6bde42af81fb/mzl.yfyaenpa.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E9%99%88%E5%A5%95%E8%BF%85%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.cf0d5ce905264da28f8f9eceebb3710f"
       },
       {
         "id": "pl.3c940066ea8d47adb2d317c492a981fe",
@@ -217,30 +209,6 @@
         "url": "https://music.apple.com/cn/playlist/a-list-%E7%B2%A4%E8%AF%AD%E6%B5%81%E8%A1%8C-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.8aafdd51951540cfb51a7f80140279b2"
       },
       {
-        "id": "pl.4738ff2c16144b589f25e18eabebb1b7",
-        "name": "2026 年 10 月抖音热歌榜",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/59/4a/db/594adbf8-3ef9-51b8-9dc1-c00d2b4a238f/7fa88948-5d97-43e2-89a5-80cd8f02b470.png/100x25cc.jpg",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4-10-%E6%9C%88%E6%8A%96%E9%9F%B3%E7%83%AD%E6%AD%8C%E6%A6%9C/pl.4738ff2c16144b589f25e18eabebb1b7"
-      },
-      {
-        "id": "pl.cf0d5ce905264da28f8f9eceebb3710f",
-        "name": "陈奕迅代表作",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/75/18/cc/7518ccc2-97be-ccc7-6a31-6bde42af81fb/mzl.yfyaenpa.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E9%99%88%E5%A5%95%E8%BF%85%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.cf0d5ce905264da28f8f9eceebb3710f"
-      },
-      {
-        "id": "pl.d398088b5b114e038297c05d152ba1e4",
-        "name": "2026 年度最佳歌曲",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2d/b9/0b/2db90b03-db18-b54f-3b81-74b44eb10da3/377bba64-e6d1-4662-a718-5910130f8c88.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E6%AD%8C%E6%9B%B2/pl.d398088b5b114e038297c05d152ba1e4"
-      },
-      {
         "id": "pl.fc93c98d0aea4e24a982d6b059a07506",
         "name": "全球热门流行乐",
         "kind": "playlists",
@@ -249,12 +217,36 @@
         "url": "https://music.apple.com/cn/playlist/%E5%85%A8%E7%90%83%E7%83%AD%E9%97%A8%E6%B5%81%E8%A1%8C%E4%B9%90/pl.fc93c98d0aea4e24a982d6b059a07506"
       },
       {
-        "id": "pl.77f15cb58d5249daa94c55dd9577c3c2",
-        "name": "方大同代表作",
+        "id": "pl.c43266de1cc742f39c91d6b1f7c9fd88",
+        "name": "温习经典：K-Pop",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d9/f7/61/d9f7618e-3772-4089-b24a-da79025a4186/0e242e96-3bec-4506-af0b-e6e138578346_ami-identity-588119312477b59f89e8b3cc47b71214-2024-08-23T08-05-52.560Z_cropped.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/a7/ea/65a7ea35-4c90-389d-27d6-1b3f6937cee4/U0MtTVMtV1ctSy1Qb3BfVGhyb3diYWNrLUFEQU1fSUQ9MTM3MjQxMTUyNC5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%96%B9%E5%A4%A7%E5%90%8C%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.77f15cb58d5249daa94c55dd9577c3c2"
+        "url": "https://music.apple.com/cn/playlist/%E6%B8%A9%E4%B9%A0%E7%BB%8F%E5%85%B8-k-pop/pl.c43266de1cc742f39c91d6b1f7c9fd88"
+      },
+      {
+        "id": "pl.9d6778c5f68c4900b52bf9bda9cebf32",
+        "name": "圣诞节古典热门",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6a/53/46/6a5346ca-2b65-874d-fb30-bf57f8f96966/18268f0d-3099-4b63-b7fd-145cdbf5e4f7.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%8F%A4%E5%85%B8%E7%83%AD%E9%97%A8/pl.9d6778c5f68c4900b52bf9bda9cebf32"
+      },
+      {
+        "id": "pl.2a0a202d08c3439e95d22a73126f4417",
+        "name": "网络热播：C-Pop",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/a0/48/e9a048c7-37f6-93bc-299e-bd14f0331213/92c843ca-d268-4bd0-ae8b-dec18bc6fe41.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD-c-pop/pl.2a0a202d08c3439e95d22a73126f4417"
+      },
+      {
+        "id": "pl.b4d21a78931449bfbebf5db8887ad1c0",
+        "name": "K-Pop 圣诞金曲",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/46/0b/1b/460b1b66-0d4f-38a5-5981-5c159bcf6ee2/ce4abee5-2a4e-490d-9fe8-0f4bdcc8a83c.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/k-pop-%E5%9C%A3%E8%AF%9E%E9%87%91%E6%9B%B2/pl.b4d21a78931449bfbebf5db8887ad1c0"
       },
       {
         "id": "pl.f3a6402280a1424dafd244a740d69a68",
@@ -265,12 +257,28 @@
         "url": "https://music.apple.com/cn/playlist/%E7%B2%A4%E8%AF%AD%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.f3a6402280a1424dafd244a740d69a68"
       },
       {
-        "id": "pl.2a0a202d08c3439e95d22a73126f4417",
-        "name": "网络热播：C-Pop",
+        "id": "pl.d398088b5b114e038297c05d152ba1e4",
+        "name": "2026 年度最佳歌曲",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e9/a0/48/e9a048c7-37f6-93bc-299e-bd14f0331213/92c843ca-d268-4bd0-ae8b-dec18bc6fe41.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2d/b9/0b/2db90b03-db18-b54f-3b81-74b44eb10da3/377bba64-e6d1-4662-a718-5910130f8c88.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD-c-pop/pl.2a0a202d08c3439e95d22a73126f4417"
+        "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E6%AD%8C%E6%9B%B2/pl.d398088b5b114e038297c05d152ba1e4"
+      },
+      {
+        "id": "pl.864c41dd82dc4922b21e9718091e08c7",
+        "name": "冬日恋歌",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/41/72/ba/4172ba6c-fe91-f853-fa8c-bcd6b315e1ff/000a8466-23bd-4084-90df-5c4134e288f0.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%86%AC%E6%97%A5%E6%81%8B%E6%AD%8C/pl.864c41dd82dc4922b21e9718091e08c7"
+      },
+      {
+        "id": "pl.2b0e6e332fdf4b7a91164da3162127b5",
+        "name": "今日最佳",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/69/42/d9/6942d9a7-c272-2f38-7bca-e77ceac1f826/638864c4-8ac5-4fd8-b37b-413999ecb403.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E6%9C%80%E4%BD%B3/pl.2b0e6e332fdf4b7a91164da3162127b5"
       },
       {
         "id": "pl.cf8514b686374fadbe6807a6339dfd89",
@@ -289,6 +297,14 @@
         "url": "https://music.apple.com/cn/playlist/%E6%B4%BB%E5%8A%9B-k-pop/pl.d838905f50af4200a2ebbc614922dee9"
       },
       {
+        "id": "pl.77f15cb58d5249daa94c55dd9577c3c2",
+        "name": "方大同代表作",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/d9/f7/61/d9f7618e-3772-4089-b24a-da79025a4186/0e242e96-3bec-4506-af0b-e6e138578346_ami-identity-588119312477b59f89e8b3cc47b71214-2024-08-23T08-05-52.560Z_cropped.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E6%96%B9%E5%A4%A7%E5%90%8C%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.77f15cb58d5249daa94c55dd9577c3c2"
+      },
+      {
         "id": "pl.55294a58615e49809b072bcc528fc35c",
         "name": "2009 年国语流行畅销金曲",
         "kind": "playlists",
@@ -297,20 +313,12 @@
         "url": "https://music.apple.com/cn/playlist/2009-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.55294a58615e49809b072bcc528fc35c"
       },
       {
-        "id": "pl.d97ee2012db84330af1372c194a6ac0d",
-        "name": "点亮节日器乐曲",
+        "id": "pl.acee0ec9ce0f48e196f7df4138584852",
+        "name": "冬语",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e2/e9/fb/e2e9fb1e-5335-d102-9101-29f1d8fc6284/e0aaaba4-4607-428f-9f40-0a96003283c3.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6e/b0/45/6eb045d9-d3a5-304d-4115-659bc2fde1c1/504ab58b-98d6-4d04-a2f8-8525485402eb.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%82%B9%E4%BA%AE%E8%8A%82%E6%97%A5%E5%99%A8%E4%B9%90%E6%9B%B2/pl.d97ee2012db84330af1372c194a6ac0d"
-      },
-      {
-        "id": "pl.c2ab8af2e9e74576b3bb45d62819d5cd",
-        "name": "舒心古典",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/48/f5/fd/48f5fd9c-34db-169f-0587-a1cf17862129/6d32ff0c-0476-4267-8826-b1337f52880d.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E8%88%92%E5%BF%83%E5%8F%A4%E5%85%B8/pl.c2ab8af2e9e74576b3bb45d62819d5cd"
+        "url": "https://music.apple.com/cn/playlist/%E5%86%AC%E8%AF%AD/pl.acee0ec9ce0f48e196f7df4138584852"
       },
       {
         "id": "pl.2bb29727dbc34a63936787297305c37c",
@@ -329,12 +337,28 @@
         "url": "https://music.apple.com/cn/playlist/%E5%91%A8%E6%9D%B0%E4%BC%A6-%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.765d15dbe9074aedaa069f129e328c74"
       },
       {
+        "id": "pl.66c17ed5cc754856b944a9150483e375",
+        "name": "古典乐潮",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5b/5c/0d/5b5c0dad-c933-b00f-a77b-cc14513d28b4/9772cb63-53a0-4f7a-9468-389aa7d397bc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%8F%A4%E5%85%B8%E4%B9%90%E6%BD%AE/pl.66c17ed5cc754856b944a9150483e375"
+      },
+      {
         "id": "pl.5b7698bbcd01407a92b8457f650bebaf",
         "name": "网络热播：K-Pop",
         "kind": "playlists",
         "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/72/2f/a8/722fa8ac-caff-9803-c6cc-2102f23e38a2/c87ef09e-edf5-4d81-89c5-0baca583b439.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
         "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD-k-pop/pl.5b7698bbcd01407a92b8457f650bebaf"
+      },
+      {
+        "id": "pl.c2ab8af2e9e74576b3bb45d62819d5cd",
+        "name": "舒心古典",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/48/f5/fd/48f5fd9c-34db-169f-0587-a1cf17862129/6d32ff0c-0476-4267-8826-b1337f52880d.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E8%88%92%E5%BF%83%E5%8F%A4%E5%85%B8/pl.c2ab8af2e9e74576b3bb45d62819d5cd"
       },
       {
         "id": "pl.1e67b19d500d424396f5b9015e8fbc88",
@@ -345,52 +369,12 @@
         "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-hip-hop/pl.1e67b19d500d424396f5b9015e8fbc88"
       },
       {
-        "id": "pl.66c17ed5cc754856b944a9150483e375",
-        "name": "古典乐潮",
+        "id": "pl.fb4e0e5f294c40c2a213bbfbf17751a3",
+        "name": "王菲代表作",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d7/27/90/d727904a-501f-137a-8c61-f8b3bf4b3982/aa8a2e04-75ae-49fb-b2ca-eadfc59d3017.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/cf/07/1b/cf071bd7-7c26-4e91-8c0d-25961069ff9a/32001151-6570-484d-a6a4-14af2340d573.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%8F%A4%E5%85%B8%E4%B9%90%E6%BD%AE/pl.66c17ed5cc754856b944a9150483e375"
-      },
-      {
-        "id": "pl.92e5bbee7ab6458bbb21a83f0ab7adeb",
-        "name": "林俊杰代表作",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/db/4c/1a/db4c1ac0-5406-1769-cfab-f930f688925f/mzl.qqzdbxts.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%9E%97%E4%BF%8A%E6%9D%B0%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.92e5bbee7ab6458bbb21a83f0ab7adeb"
-      },
-      {
-        "id": "pl.38e226dfe8db48e7b5f46922aee8841e",
-        "name": "J-Pop R&B 小酌",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/4d/d0/80/4dd08013-27db-2795-12ee-cf9ee7c1129d/8c03f463-0c71-40b6-a1a8-dd51bbee14be.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/j-pop-r-b-%E5%B0%8F%E9%85%8C/pl.38e226dfe8db48e7b5f46922aee8841e"
-      },
-      {
-        "id": "pl.f54198ad42404535be13eabf3835fb22",
-        "name": "BEATstrumentals",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/9f/84/eb/9f84eb27-41eb-87e2-72fa-4cce2381884d/U0MtTVMtV1ctQkVBVHN0cnVtZW50YWxzLnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/beatstrumentals/pl.f54198ad42404535be13eabf3835fb22"
-      },
-      {
-        "id": "pl.27f88e5d6448461cae924a4a8d08ac52",
-        "name": "今日热门：2026 年度最佳",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b4/e0/39/b4e03955-0bdc-92b6-8fea-953077b384e4/bf5a5448-12c8-46d8-9235-1b15612a10dc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E7%83%AD%E9%97%A8-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.27f88e5d6448461cae924a4a8d08ac52"
-      },
-      {
-        "id": "pl.161503b34ff7441a949c81bd19525b35",
-        "name": "K-Pop 热歌 2025",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7a/36/54/7a3654dc-df98-25ff-db27-1edb21f7818b/4c0d09cf-4a0a-43fa-bf93-fd55bdb2866f.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/k-pop-%E7%83%AD%E6%AD%8C-2025/pl.161503b34ff7441a949c81bd19525b35"
+        "url": "https://music.apple.com/cn/playlist/%E7%8E%8B%E8%8F%B2%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.fb4e0e5f294c40c2a213bbfbf17751a3"
       },
       {
         "id": "pl.cf35e8031da84ba6a1c34f1f8c0d0666",
@@ -401,52 +385,28 @@
         "url": "https://music.apple.com/cn/playlist/2007-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.cf35e8031da84ba6a1c34f1f8c0d0666"
       },
       {
-        "id": "pl.3950454ced8c45a3b0cc693c2a7db97b",
-        "name": "Taylor Swift 代表作",
+        "id": "pl.38e226dfe8db48e7b5f46922aee8841e",
+        "name": "J-Pop R&B 小酌",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1c/6f/29/1c6f2982-462a-51ce-c493-a2d558c5f0eb/ami_U003aidentity_U003a994af5c375f4c3aa96cd6ced4a700799-2026-12-11T21-13-32.775Z_cropped.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/4d/d0/80/4dd08013-27db-2795-12ee-cf9ee7c1129d/8c03f463-0c71-40b6-a1a8-dd51bbee14be.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/taylor-swift-%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.3950454ced8c45a3b0cc693c2a7db97b"
+        "url": "https://music.apple.com/cn/playlist/j-pop-r-b-%E5%B0%8F%E9%85%8C/pl.38e226dfe8db48e7b5f46922aee8841e"
       },
       {
-        "id": "pl.5a26d34eb6ec4825976bdef03784537d",
-        "name": "惬意古典",
+        "id": "pl.3de89e62aa3340038e08fa325c3f3f01",
+        "name": "网络热播",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/34/24/18/34241856-c1cc-e037-5283-618a498d6e34/U0MtTVMtV1ctQ2xhc3NpY2FsX0NoaWxsLUFEQU1fSUQ9MTEyNDUxOTEzNy5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ad/58/1b/ad581bfa-c17b-de8e-1753-23ac906f6c92/5438eb52-f438-4171-8b94-64528f6e7141.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%83%AC%E6%84%8F%E5%8F%A4%E5%85%B8/pl.5a26d34eb6ec4825976bdef03784537d"
+        "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD/pl.3de89e62aa3340038e08fa325c3f3f01"
       },
       {
-        "id": "pl.bf69f54913944338a2cbbbbbc02bf07a",
-        "name": "秋声",
+        "id": "pl.92e5bbee7ab6458bbb21a83f0ab7adeb",
+        "name": "林俊杰代表作",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/dd/08/7c/dd087c02-9dfc-5149-6bca-c25bfefae73d/1033866b-4c85-4192-8906-d0efd4878886.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/db/4c/1a/db4c1ac0-5406-1769-cfab-f930f688925f/mzl.qqzdbxts.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%A7%8B%E5%A3%B0/pl.bf69f54913944338a2cbbbbbc02bf07a"
-      },
-      {
-        "id": "pl.f820ed7063f9447f8751abf885525698",
-        "name": "办公室 DJ",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/38/d1/ab/38d1ab2b-9939-54cc-faa5-109ac3956ff2/41fbfe79-2af6-43e4-b42a-bbea964b9670.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%8A%9E%E5%85%AC%E5%AE%A4-dj/pl.f820ed7063f9447f8751abf885525698"
-      },
-      {
-        "id": "pl.2b0e6e332fdf4b7a91164da3162127b5",
-        "name": "今日最佳",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1e/97/0d/1e970d17-a8bd-13b6-e56c-ce41514a454b/b4a91f42-caa1-4593-892a-414ca8aad4bd.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E6%9C%80%E4%BD%B3/pl.2b0e6e332fdf4b7a91164da3162127b5"
-      },
-      {
-        "id": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
-        "name": "沙发音乐",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%B2%99%E5%8F%91%E9%9F%B3%E4%B9%90/pl.46bf6d7a51aa48b6a27b37267d293f7f"
+        "url": "https://music.apple.com/cn/playlist/%E6%9E%97%E4%BF%8A%E6%9D%B0%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.92e5bbee7ab6458bbb21a83f0ab7adeb"
       },
       {
         "id": "pl.3bf312fc0f144045bcdf41351fa6c1bf",
@@ -457,52 +417,12 @@
         "url": "https://music.apple.com/cn/playlist/%E7%88%B5%E5%A3%AB%E5%9C%A3%E8%AF%9E%E5%A4%9C/pl.3bf312fc0f144045bcdf41351fa6c1bf"
       },
       {
-        "id": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
-        "name": "Rap Life",
+        "id": "pl.4738ff2c16144b589f25e18eabebb1b7",
+        "name": "2026 年 10 月抖音热歌榜",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/10/1e/55/101e55a4-4224-afbf-e5bd-37bc97f0d0aa/c004b54c-c6ce-4e6f-8b4e-e4024fbf7dd3.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/59/4a/db/594adbf8-3ef9-51b8-9dc1-c00d2b4a238f/7fa88948-5d97-43e2-89a5-80cd8f02b470.png/100x25cc.jpg",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5"
-      },
-      {
-        "id": "pl.a784f95d4f504d579647523ff95433be",
-        "name": "K-Pop 新歌",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/95/ed/bc/95edbc85-6994-6fc2-851f-5e62b2d720ec/2818a03f-9b9d-4747-8545-862deb5b14eb.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/k-pop-%E6%96%B0%E6%AD%8C/pl.a784f95d4f504d579647523ff95433be"
-      },
-      {
-        "id": "pl.6db5f7b47286460e9928d09d9ac0be69",
-        "name": "助跑热门歌曲",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/fd/7b/a2fd7bc6-05ef-47f9-7c29-81244c68881a/contsched.gaoyqjgq.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%8A%A9%E8%B7%91%E7%83%AD%E9%97%A8%E6%AD%8C%E6%9B%B2/pl.6db5f7b47286460e9928d09d9ac0be69"
-      },
-      {
-        "id": "pl.ad09ef940a6e4fbe945eafab033d1aaf",
-        "name": "热播金曲：粤语流行",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/da/fc/43dafc4c-5ee6-dd1b-ab59-51e98f489142/fa4b0ab0-1a81-441e-8686-18926f6622bc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-%E7%B2%A4%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.ad09ef940a6e4fbe945eafab033d1aaf"
-      },
-      {
-        "id": "pl.ffc344338c3d4ff394ddcf94d766c143",
-        "name": "纯粹·宁静",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/11/9e/d1/119ed137-c74d-e639-a7e1-0c75331f11c6/U0MtTVMtV1ctUHVyZV9DYWxtLUFEQU1fSUQ9MTUxODEzODQzNi5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E5%AE%81%E9%9D%99/pl.ffc344338c3d4ff394ddcf94d766c143"
-      },
-      {
-        "id": "pl.e231b9cf7b03478f8d5a1f99ebb02a20",
-        "name": "2006 年国语流行畅销金曲",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/18/7e/e8187e23-27a5-dff1-8780-5bdbe7f1d39f/8c3bb6c5-671a-49bf-a04f-8453707e7180.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2006-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.e231b9cf7b03478f8d5a1f99ebb02a20"
+        "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4-10-%E6%9C%88%E6%8A%96%E9%9F%B3%E7%83%AD%E6%AD%8C%E6%A6%9C/pl.4738ff2c16144b589f25e18eabebb1b7"
       },
       {
         "id": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
@@ -513,20 +433,76 @@
         "url": "https://music.apple.com/cn/playlist/%E8%8A%82%E6%97%A5%E6%B5%81%E8%A1%8C%E9%87%91%E6%9B%B2/pl.6ea68024aeae49ca9e81eaac6ef929cf"
       },
       {
-        "id": "pl.fa1e4b518c7244a086390d49aeb65d1e",
-        "name": "热播金曲：K-Pop",
+        "id": "pl.bab07a26e51745ada6ef35d2a949c6d6",
+        "name": "最爱圣诞颂歌",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ea/f2/35/eaf23568-83e0-64e6-5111-6a896222d0a1/2078feb8-1aec-4014-9c84-523fa7ed48d9.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/a8/cc/c8/a8ccc8ff-b1f1-1a59-0753-b00f0a9fae1e/cc600665-d34c-4f4b-88a6-c9b6af22ab2d.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-k-pop/pl.fa1e4b518c7244a086390d49aeb65d1e"
+        "url": "https://music.apple.com/cn/playlist/%E6%9C%80%E7%88%B1%E5%9C%A3%E8%AF%9E%E9%A2%82%E6%AD%8C/pl.bab07a26e51745ada6ef35d2a949c6d6"
       },
       {
-        "id": "pl.0b448cf227014bde8f986ecad02c93de",
-        "name": "图书馆时光",
+        "id": "pl.3950454ced8c45a3b0cc693c2a7db97b",
+        "name": "Taylor Swift 代表作",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/24/84/da/2484da22-c85a-bcc1-99fc-bb47669b8eed/U0MtTVMtV1ctTGl2aW5nX2luX3RoZV9MaWJyYXJ5LUFEQU1fSUQ9OTc2NDQ4Nzc1LnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/1c/6f/29/1c6f2982-462a-51ce-c493-a2d558c5f0eb/ami_U003aidentity_U003a994af5c375f4c3aa96cd6ced4a700799-2026-12-11T21-13-32.775Z_cropped.png/100x100SC.FPESS05.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%97%B6%E5%85%89/pl.0b448cf227014bde8f986ecad02c93de"
+        "url": "https://music.apple.com/cn/playlist/taylor-swift-%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.3950454ced8c45a3b0cc693c2a7db97b"
+      },
+      {
+        "id": "pl.f54198ad42404535be13eabf3835fb22",
+        "name": "BEATstrumentals",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/9f/84/eb/9f84eb27-41eb-87e2-72fa-4cce2381884d/U0MtTVMtV1ctQkVBVHN0cnVtZW50YWxzLnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/beatstrumentals/pl.f54198ad42404535be13eabf3835fb22"
+      },
+      {
+        "id": "pl.161503b34ff7441a949c81bd19525b35",
+        "name": "K-Pop 热歌 2025",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7a/36/54/7a3654dc-df98-25ff-db27-1edb21f7818b/4c0d09cf-4a0a-43fa-bf93-fd55bdb2866f.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/k-pop-%E7%83%AD%E6%AD%8C-2025/pl.161503b34ff7441a949c81bd19525b35"
+      },
+      {
+        "id": "pl.ad09ef940a6e4fbe945eafab033d1aaf",
+        "name": "热播金曲：粤语流行",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/da/fc/43dafc4c-5ee6-dd1b-ab59-51e98f489142/fa4b0ab0-1a81-441e-8686-18926f6622bc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-%E7%B2%A4%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.ad09ef940a6e4fbe945eafab033d1aaf"
+      },
+      {
+        "id": "pl.27f88e5d6448461cae924a4a8d08ac52",
+        "name": "今日热门：2026 年度最佳",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b4/e0/39/b4e03955-0bdc-92b6-8fea-953077b384e4/bf5a5448-12c8-46d8-9235-1b15612a10dc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E7%83%AD%E9%97%A8-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.27f88e5d6448461cae924a4a8d08ac52"
+      },
+      {
+        "id": "pl.f820ed7063f9447f8751abf885525698",
+        "name": "办公室 DJ",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/38/d1/ab/38d1ab2b-9939-54cc-faa5-109ac3956ff2/41fbfe79-2af6-43e4-b42a-bbea964b9670.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%8A%9E%E5%85%AC%E5%AE%A4-dj/pl.f820ed7063f9447f8751abf885525698"
+      },
+      {
+        "id": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
+        "name": "Rap Life",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5d/d4/65/5dd465e9-33a3-c363-ceeb-071538e65c9a/7dfb240f-de11-442a-9701-01105d0d4e1b.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5"
+      },
+      {
+        "id": "pl.d710b9dcbdc54590b9cfbe09c3be4902",
+        "name": "清晨古典乐",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3f/58/6d/3f586ddb-de0a-0a1a-1fe6-e20dc015ec0f/0ffead24-034a-4681-8992-03fad801ffc5.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E6%B8%85%E6%99%A8%E5%8F%A4%E5%85%B8%E4%B9%90/pl.d710b9dcbdc54590b9cfbe09c3be4902"
       },
       {
         "id": "pl.6b1b5dfda067443481265436811002f1",
@@ -537,12 +513,28 @@
         "url": "https://music.apple.com/cn/playlist/2010-%E5%B9%B4%E4%BB%A3%E6%B5%81%E8%A1%8C%E4%B9%90%E4%BB%A3%E8%A1%A8%E4%BD%9C%E5%93%81/pl.6b1b5dfda067443481265436811002f1"
       },
       {
-        "id": "pl.fb4e0e5f294c40c2a213bbfbf17751a3",
-        "name": "王菲代表作",
+        "id": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
+        "name": "沙发音乐",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d9/da/f5/d9daf550-3c5f-0c1b-9d75-0b69daa7db33/pr_source.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%8E%8B%E8%8F%B2%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.fb4e0e5f294c40c2a213bbfbf17751a3"
+        "url": "https://music.apple.com/cn/playlist/%E6%B2%99%E5%8F%91%E9%9F%B3%E4%B9%90/pl.46bf6d7a51aa48b6a27b37267d293f7f"
+      },
+      {
+        "id": "pl.e231b9cf7b03478f8d5a1f99ebb02a20",
+        "name": "2006 年国语流行畅销金曲",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e8/18/7e/e8187e23-27a5-dff1-8780-5bdbe7f1d39f/8c3bb6c5-671a-49bf-a04f-8453707e7180.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/2006-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.e231b9cf7b03478f8d5a1f99ebb02a20"
+      },
+      {
+        "id": "pl.bf69f54913944338a2cbbbbbc02bf07a",
+        "name": "秋声",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/dd/08/7c/dd087c02-9dfc-5149-6bca-c25bfefae73d/1033866b-4c85-4192-8906-d0efd4878886.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%A7%8B%E5%A3%B0/pl.bf69f54913944338a2cbbbbbc02bf07a"
       },
       {
         "id": "pl.9eba8510029645e0a4bd3d7fba087a4d",
@@ -553,36 +545,60 @@
         "url": "https://music.apple.com/cn/playlist/%E4%B8%AD%E5%98%BB%E5%90%88%E7%92%A7/pl.9eba8510029645e0a4bd3d7fba087a4d"
       },
       {
-        "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
-        "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+        "id": "pl.6db5f7b47286460e9928d09d9ac0be69",
+        "name": "助跑热门歌曲",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/fd/7b/a2fd7bc6-05ef-47f9-7c29-81244c68881a/contsched.gaoyqjgq.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+        "url": "https://music.apple.com/cn/playlist/%E5%8A%A9%E8%B7%91%E7%83%AD%E9%97%A8%E6%AD%8C%E6%9B%B2/pl.6db5f7b47286460e9928d09d9ac0be69"
       },
       {
-        "id": "pl.9a964a33c1484aec8fdb0cac3e7771ed",
-        "name": "惬意流行歌",
+        "id": "pl.a784f95d4f504d579647523ff95433be",
+        "name": "K-Pop 新歌",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features122/v4/b4/e4/3e/b4e43e28-d2cb-2169-0106-6b9c80163b34/e581e29d-a3f4-40c5-9ec4-8c747b5fc7dc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/95/ed/bc/95edbc85-6994-6fc2-851f-5e62b2d720ec/2818a03f-9b9d-4747-8545-862deb5b14eb.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%83%AC%E6%84%8F%E6%B5%81%E8%A1%8C%E6%AD%8C/pl.9a964a33c1484aec8fdb0cac3e7771ed"
+        "url": "https://music.apple.com/cn/playlist/k-pop-%E6%96%B0%E6%AD%8C/pl.a784f95d4f504d579647523ff95433be"
       },
       {
-        "id": "pl.974aaf3abeca4e86a954719e83bb1fb1",
-        "name": "C-Pop 潮",
+        "id": "pl.5a26d34eb6ec4825976bdef03784537d",
+        "name": "惬意古典",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/71/a3/4c/71a34c91-5916-3460-4d16-30c7c46901b4/2755f967-fa76-49c8-bade-a6ab6e69d9ab.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/89/da/5d/89da5d6c-d998-5524-ec28-297402d41302/ce1f0519-16ed-4ab7-8a04-516c1ff43d79.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE/pl.974aaf3abeca4e86a954719e83bb1fb1"
+        "url": "https://music.apple.com/cn/playlist/%E6%83%AC%E6%84%8F%E5%8F%A4%E5%85%B8/pl.5a26d34eb6ec4825976bdef03784537d"
       },
       {
-        "id": "pl.d710b9dcbdc54590b9cfbe09c3be4902",
-        "name": "清晨古典乐",
+        "id": "pl.6b498dbf3aed441dac75bd335e1d3dd5",
+        "name": "圣诞古典乐",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/29/dd/92/29dd9284-4367-6bf3-a41a-9d8c815d707c/6f65f2a2-1094-479b-bdcf-548f85bb440f.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/45/e4/6c/45e46cbb-ce68-532c-861d-24944825cd1a/6ae6f3e1-fed6-4539-a859-ccf4b84cc5e9.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%B8%85%E6%99%A8%E5%8F%A4%E5%85%B8%E4%B9%90/pl.d710b9dcbdc54590b9cfbe09c3be4902"
+        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E5%8F%A4%E5%85%B8%E4%B9%90/pl.6b498dbf3aed441dac75bd335e1d3dd5"
+      },
+      {
+        "id": "pl.fa1e4b518c7244a086390d49aeb65d1e",
+        "name": "热播金曲：K-Pop",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ea/f2/35/eaf23568-83e0-64e6-5111-6a896222d0a1/2078feb8-1aec-4014-9c84-523fa7ed48d9.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E6%92%AD%E9%87%91%E6%9B%B2-k-pop/pl.fa1e4b518c7244a086390d49aeb65d1e"
+      },
+      {
+        "id": "pl.ffc344338c3d4ff394ddcf94d766c143",
+        "name": "纯粹·宁静",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/11/9e/d1/119ed137-c74d-e639-a7e1-0c75331f11c6/U0MtTVMtV1ctUHVyZV9DYWxtLUFEQU1fSUQ9MTUxODEzODQzNi5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E5%AE%81%E9%9D%99/pl.ffc344338c3d4ff394ddcf94d766c143"
+      },
+      {
+        "id": "pl.0b448cf227014bde8f986ecad02c93de",
+        "name": "图书馆时光",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/24/84/da/2484da22-c85a-bcc1-99fc-bb47669b8eed/U0MtTVMtV1ctTGl2aW5nX2luX3RoZV9MaWJyYXJ5LUFEQU1fSUQ9OTc2NDQ4Nzc1LnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%97%B6%E5%85%89/pl.0b448cf227014bde8f986ecad02c93de"
       },
       {
         "id": "pl.cb022217e9864fe69ae79831db2f31ce",
@@ -593,28 +609,28 @@
         "url": "https://music.apple.com/cn/playlist/%E5%94%B1%E6%AD%8C-%E7%B2%A4%E8%AF%AD%E6%B5%81%E8%A1%8C/pl.cb022217e9864fe69ae79831db2f31ce"
       },
       {
-        "id": "pl.b3dcb52a0a8c48f2a867ae62f63671e0",
-        "name": "C-Pop 新歌",
+        "id": "pl.7a1d8bd609c44c318d71bf1a0a1e89b5",
+        "name": "每日热歌",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/9e/28/62/9e2862b8-8b62-5404-d304-3dabf40dcff8/7409ce9f-d4e9-4a6c-ab15-f2e4409dbf36.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7e/75/10/7e751092-c5a5-2abc-3dd7-f60f40d69336/U0MtTVMtV1ctRXZlcnlkYXlfSGl0cy1BREFNX0lEPTEyMDA4NzQ5NDAucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/c-pop-%E6%96%B0%E6%AD%8C/pl.b3dcb52a0a8c48f2a867ae62f63671e0"
+        "url": "https://music.apple.com/cn/playlist/%E6%AF%8F%E6%97%A5%E7%83%AD%E6%AD%8C/pl.7a1d8bd609c44c318d71bf1a0a1e89b5"
       },
       {
-        "id": "pl.bebd6f2ab1df483b82811252f283e18c",
-        "name": "咖啡与沉思",
+        "id": "pl.abcfcd364050431db617cfa27c2ebb75",
+        "name": "国语健身歌",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/bd/fd/e4/bdfde402-742c-03db-4b5f-0782c19abaf2/213b940f-bb50-4d9d-8f67-204b6d431b77.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/97/0e/80/970e8049-c9d4-d2c2-a59d-25dd0601859d/U0MtTVMtV1ctTWFuZG9wb3BfV29ya291dC1BREFNX0lEPTk5MTE1ODU1Ni5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%92%96%E5%95%A1%E4%B8%8E%E6%B2%89%E6%80%9D/pl.bebd6f2ab1df483b82811252f283e18c"
+        "url": "https://music.apple.com/cn/playlist/%E5%9B%BD%E8%AF%AD%E5%81%A5%E8%BA%AB%E6%AD%8C/pl.abcfcd364050431db617cfa27c2ebb75"
       },
       {
-        "id": "pl.6f2ff1b77b004bc69752937076dc9103",
-        "name": "冬之古典乐",
+        "id": "pl.b5e8dbe8a706496496e1292466839207",
+        "name": "轻松不插电",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/68/c1/71/68c1719e-f8fb-480a-ac11-71980722c958/4ff1e685-1c50-4d2f-9397-389684c5eb83.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c5/51/38/c5513893-6092-3ab0-9a1d-e8e8001feeef/119b050f-feb9-472f-81ee-96fd6643fe9e.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%86%AC%E4%B9%8B%E5%8F%A4%E5%85%B8%E4%B9%90/pl.6f2ff1b77b004bc69752937076dc9103"
+        "url": "https://music.apple.com/cn/playlist/%E8%BD%BB%E6%9D%BE%E4%B8%8D%E6%8F%92%E7%94%B5/pl.b5e8dbe8a706496496e1292466839207"
       },
       {
         "id": "pl.63271312c084419891982eab46cc68ac",
@@ -625,28 +641,12 @@
         "url": "https://music.apple.com/cn/playlist/%E6%83%AC%E6%84%8F%E7%88%B5%E5%A3%AB/pl.63271312c084419891982eab46cc68ac"
       },
       {
-        "id": "pl.dcc30348803d4d2ab81642c87d933e90",
-        "name": "醇享灵魂爵士",
+        "id": "pl.ff12e9388197404397abc6c11b639f16",
+        "name": "演出曲目单：单依纯《纯妹妹 2.0》巡演",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f9/c5/09/f9c509a3-28a4-a62a-6fe5-754f50a116cf/file_cropped.png/100x100SC.FPSL03.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E9%86%87%E4%BA%AB%E7%81%B5%E9%AD%82%E7%88%B5%E5%A3%AB/pl.dcc30348803d4d2ab81642c87d933e90"
-      },
-      {
-        "id": "pl.7525e7e5e04f44269ce48ae05d39d209",
-        "name": "Lo-Fi 星期天",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/a8/79/88/a8798897-8b4a-3bd1-b4ef-a1be8a36175d/d74a81a0-36b2-4b90-bbd8-bd1b0d851f71.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/lo-fi-%E6%98%9F%E6%9C%9F%E5%A4%A9/pl.7525e7e5e04f44269ce48ae05d39d209"
-      },
-      {
-        "id": "pl.49fa4124be174a3da9e5ec43b0d07e65",
-        "name": "凝神电音",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4f/0c/32/4f0c329f-c57f-5157-a5d3-323c4746ad10/U0MtTVMtV1ctSGVhZHNwYWNlLUFEQU1fSUQ9MTEyNDU0OTI3MC5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%87%9D%E7%A5%9E%E7%94%B5%E9%9F%B3/pl.49fa4124be174a3da9e5ec43b0d07e65"
+        "url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-%E5%8D%95%E4%BE%9D%E7%BA%AF-%E7%BA%AF%E5%A6%B9%E5%A6%B9-2-0-%E5%B7%A1%E6%BC%94/pl.ff12e9388197404397abc6c11b639f16"
       },
       {
         "id": "pl.725376c1e6b14915b7e27a919db39c52",
@@ -657,52 +657,12 @@
         "url": "https://music.apple.com/cn/playlist/%E7%83%AD%E9%97%A8%E8%BD%BB%E6%9D%BE%E5%90%AC/pl.725376c1e6b14915b7e27a919db39c52"
       },
       {
-        "id": "pl.4cc4518c3d7e4f4a8a80a6408911a7b1",
-        "name": "Johann Sebastian Bach Essentials",
+        "id": "pl.dcc30348803d4d2ab81642c87d933e90",
+        "name": "醇享灵魂爵士",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/1e/7c/2c/1e7c2c61-612f-f395-f485-1d34393f76eb/mza_15524077328646909844.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/johann-sebastian-bach-essentials/pl.4cc4518c3d7e4f4a8a80a6408911a7b1"
-      },
-      {
-        "id": "pl.1fae9425c12b45bb899ef13937a29290",
-        "name": "2005 年国语流行畅销金曲",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4c/a6/b8/4ca6b8f3-90c2-65de-c0d9-9f17ec3be381/e6fd94c9-1c48-4b78-9a5d-eab54e57ff84.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2005-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.1fae9425c12b45bb899ef13937a29290"
-      },
-      {
-        "id": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
-        "name": "Rap Life：2026 年度最佳",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3d/19/15/3d191528-b023-c8c5-aa58-ffb85311c716/44a1519f-7ef9-4449-bb36-3bc6a176c9b8.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/rap-life-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.9f8ca9ff4a094a0abbb7f46ac83a32d9"
-      },
-      {
-        "id": "pl.efaeab71d9cd4e079d9d1097c3b6b525",
-        "name": "Adele Essentials",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/2d/df/a22ddf71-9254-043c-c162-11fbc25c5ff3/mzl.ilbjswky.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/adele-essentials/pl.efaeab71d9cd4e079d9d1097c3b6b525"
-      },
-      {
-        "id": "pl.430084f191b94bd5a2d283bf013c4f7b",
-        "name": "林俊杰：情歌精选",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/db/4c/1a/db4c1ac0-5406-1769-cfab-f930f688925f/mzl.qqzdbxts.jpg/100x100SC.FPLS04.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%9E%97%E4%BF%8A%E6%9D%B0-%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.430084f191b94bd5a2d283bf013c4f7b"
-      },
-      {
-        "id": "pl.aef136be308444b1a3305c4bede4dc06",
-        "name": "健身 K-Pop ",
-        "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/7e/e5/dc7ee519-930e-30c4-7bb2-2bbb66fc0cd4/U0MtTVMtV1ctSy1Qb3BfV29ya291dC1BREFNX0lEPTEyMDM1MzgyNTYucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
-        "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%81%A5%E8%BA%AB-k-pop/pl.aef136be308444b1a3305c4bede4dc06"
+        "url": "https://music.apple.com/cn/playlist/%E9%86%87%E4%BA%AB%E7%81%B5%E9%AD%82%E7%88%B5%E5%A3%AB/pl.dcc30348803d4d2ab81642c87d933e90"
       },
       {
         "id": "pl.542bacdd2b87490183a2257e139cc22d",
@@ -713,44 +673,52 @@
         "url": "https://music.apple.com/cn/playlist/%E5%AD%99%E7%87%95%E5%A7%BF%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.542bacdd2b87490183a2257e139cc22d"
       },
       {
-        "id": "pl.625750a7c4bb48a9b0934792ee8592b3",
-        "name": "邓紫棋：情歌精选",
+        "id": "pl.7525e7e5e04f44269ce48ae05d39d209",
+        "name": "Lo-Fi 星期天",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/2b/42/77/2b4277c2-ec47-dddd-cc76-9b404d993fa1/mzl.amnjyjro.jpg/100x100SC.FPLS04.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/a8/79/88/a8798897-8b4a-3bd1-b4ef-a1be8a36175d/d74a81a0-36b2-4b90-bbd8-bd1b0d851f71.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E9%82%93%E7%B4%AB%E6%A3%8B-%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.625750a7c4bb48a9b0934792ee8592b3"
+        "url": "https://music.apple.com/cn/playlist/lo-fi-%E6%98%9F%E6%9C%9F%E5%A4%A9/pl.7525e7e5e04f44269ce48ae05d39d209"
       },
       {
-        "id": "pl.021a68aefef7467c9ab0383ed5ec809b",
-        "name": "纯粹钢琴",
+        "id": "pl.ea28d88865b84b13bf3dafaec5d7a44d",
+        "name": "圣诞儿童音乐",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/93/0b/66/930b6672-a3a1-4c73-c608-bb8ec9344d5b/U0MtTVMtV1ctUHVyZV9QaWFuby1BREFNX0lEPTEzNDY3MTk5OTMucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c8/34/11/c834113f-d82a-f830-db73-b173fb0a84da/8d593a4b-4d6c-419f-9b41-08d83014a3a9.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9%E9%92%A2%E7%90%B4/pl.021a68aefef7467c9ab0383ed5ec809b"
+        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E5%84%BF%E7%AB%A5%E9%9F%B3%E4%B9%90/pl.ea28d88865b84b13bf3dafaec5d7a44d"
       },
       {
-        "id": "pl.2510d5601e3a49d4a62e39b3eb3018cf",
-        "name": "演出曲目单：The Weeknd《After Hours Til Dawn》巡演",
+        "id": "pl.974aaf3abeca4e86a954719e83bb1fb1",
+        "name": "C-Pop 潮",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/5a/56/a4/5a56a4df-e9bf-8388-3bd3-72fdb1570d18/ami-identity-777ad796f94973f081f3e54e4b81fcb1-2026-04-16T21-49-06.937Z_cropped.png/100x100SC.FPSL03.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/47/9f/d1/479fd1eb-51b1-b657-e80b-f5f937def6c2/46d7063a-3953-46d2-80a3-91755f1d5055.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-the-weeknd-after-hours-til-dawn-%E5%B7%A1%E6%BC%94/pl.2510d5601e3a49d4a62e39b3eb3018cf"
+        "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE/pl.974aaf3abeca4e86a954719e83bb1fb1"
       },
       {
-        "id": "pl.35323002b653460090e3d1b9a9707482",
-        "name": "抖音 2025 年度热歌榜",
+        "id": "pl.bebd6f2ab1df483b82811252f283e18c",
+        "name": "咖啡与沉思",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a1/e8/59/a1e8590e-c7ab-564b-8462-f45fce53d10b/bac8c595-fbe0-4b18-bae9-cd9743207c5e.png/100x25cc.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/bd/fd/e4/bdfde402-742c-03db-4b5f-0782c19abaf2/213b940f-bb50-4d9d-8f67-204b6d431b77.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E6%8A%96%E9%9F%B3-2025-%E5%B9%B4%E5%BA%A6%E7%83%AD%E6%AD%8C%E6%A6%9C/pl.35323002b653460090e3d1b9a9707482"
+        "url": "https://music.apple.com/cn/playlist/%E5%92%96%E5%95%A1%E4%B8%8E%E6%B2%89%E6%80%9D/pl.bebd6f2ab1df483b82811252f283e18c"
       },
       {
-        "id": "pl.5b592259afcf480f99ad30f6d25243d5",
-        "name": "2004 年国语流行畅销金曲",
+        "id": "pl.ad0ee1557e3e4feba314fd70f7982766",
+        "name": "纯粹・健身",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/13/18/07/13180732-82ce-b6cd-b640-8141446286bf/d68ffadc-55f0-4caa-af24-ffcb1124bb8f.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6d/56/85/6d5685d4-d8bd-d19a-5f8b-8226c1b384dd/f9dedde7-b559-40e4-b8fb-64ca89e2cbbd.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/2004-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.5b592259afcf480f99ad30f6d25243d5"
+        "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E5%81%A5%E8%BA%AB/pl.ad0ee1557e3e4feba314fd70f7982766"
+      },
+      {
+        "id": "pl.49fa4124be174a3da9e5ec43b0d07e65",
+        "name": "凝神电音",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/4f/0c/32/4f0c329f-c57f-5157-a5d3-323c4746ad10/U0MtTVMtV1ctSGVhZHNwYWNlLUFEQU1fSUQ9MTEyNDU0OTI3MC5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E5%87%9D%E7%A5%9E%E7%94%B5%E9%9F%B3/pl.49fa4124be174a3da9e5ec43b0d07e65"
       },
       {
         "id": "pl.26d9247c66f849a287b045f33fe96506",
@@ -761,36 +729,52 @@
         "url": "https://music.apple.com/cn/playlist/%E6%BC%94%E5%87%BA%E6%9B%B2%E7%9B%AE%E5%8D%95-%E8%96%9B%E4%B9%8B%E8%B0%A6-2026-%E5%B9%B4-%E4%B8%87%E5%85%BD%E4%B9%8B%E7%8E%8B-%E4%B8%96%E7%95%8C%E5%B7%A1%E6%BC%94/pl.26d9247c66f849a287b045f33fe96506"
       },
       {
-        "id": "pl.3de89e62aa3340038e08fa325c3f3f01",
-        "name": "网络热播",
+        "id": "pl.aef136be308444b1a3305c4bede4dc06",
+        "name": "健身 K-Pop ",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d2/d3/a9/d2d3a9d8-98ef-aee0-5ad0-f7c4d3272b07/fe219327-1f83-4eb2-8f2f-789f52f5cc4c.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/7e/e5/dc7ee519-930e-30c4-7bb2-2bbb66fc0cd4/U0MtTVMtV1ctSy1Qb3BfV29ya291dC1BREFNX0lEPTEyMDM1MzgyNTYucG5n.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD/pl.3de89e62aa3340038e08fa325c3f3f01"
+        "url": "https://music.apple.com/cn/playlist/%E5%81%A5%E8%BA%AB-k-pop/pl.aef136be308444b1a3305c4bede4dc06"
       },
       {
-        "id": "pl.fd06425fad934dcf9ac0fde49fd0a425",
-        "name": "网络热播：流行乐",
+        "id": "pl.1fae9425c12b45bb899ef13937a29290",
+        "name": "2005 年国语流行畅销金曲",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/38/77/56/387756bb-c22b-6466-9017-64939746d04a/8eaad741-ed09-45d8-9f6f-804889f500d9.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4c/a6/b8/4ca6b8f3-90c2-65de-c0d9-9f17ec3be381/e6fd94c9-1c48-4b78-9a5d-eab54e57ff84.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%92%AD-%E6%B5%81%E8%A1%8C%E4%B9%90/pl.fd06425fad934dcf9ac0fde49fd0a425"
+        "url": "https://music.apple.com/cn/playlist/2005-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.1fae9425c12b45bb899ef13937a29290"
       },
       {
-        "id": "pl.1c1744bbc1174cf2880c53b302d428a0",
-        "name": "Lo-Fi 爵士",
+        "id": "pl.7fdd6e74d2324a43bae830645f268538",
+        "name": "漫威音乐",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/e3/04/b2/e304b2a0-c213-5704-ed22-9add8271e17b/433be08f-87bd-42eb-9b6f-02366839aab3.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/51/69/b8516973-8cbc-8613-8a7c-b13ccf97460b/e95db4c4-fef6-4fe8-a73d-7393cd87678c.png/100x25cc.jpg",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/lo-fi-%E7%88%B5%E5%A3%AB/pl.1c1744bbc1174cf2880c53b302d428a0"
+        "url": "https://music.apple.com/cn/playlist/%E6%BC%AB%E5%A8%81%E9%9F%B3%E4%B9%90/pl.7fdd6e74d2324a43bae830645f268538"
       },
       {
-        "id": "pl.c7932ce753644ee5909c707561279273",
-        "name": "圣诞金曲：现代乡村音乐",
+        "id": "pl.e935a6af0e12425d8a6cdded9712cff7",
+        "name": "静谧弦乐",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/30/8a/2b/308a2bc9-d231-9b50-7269-542d70f1bc46/994224f8-dd37-4a25-bfcc-6000a9b7fd10.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/21/46/b1/2146b154-276f-1b0c-4849-3247b0defdcc/1ccc454c-b424-409e-afc5-dc3defc57bc7.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%9C%A3%E8%AF%9E%E9%87%91%E6%9B%B2-%E7%8E%B0%E4%BB%A3%E4%B9%A1%E6%9D%91%E9%9F%B3%E4%B9%90/pl.c7932ce753644ee5909c707561279273"
+        "url": "https://music.apple.com/cn/playlist/%E9%9D%99%E8%B0%A7%E5%BC%A6%E4%B9%90/pl.e935a6af0e12425d8a6cdded9712cff7"
+      },
+      {
+        "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+        "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+      },
+      {
+        "id": "pl.4cc4518c3d7e4f4a8a80a6408911a7b1",
+        "name": "约翰・塞巴斯蒂安・巴赫代表作",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/1e/7c/2c/1e7c2c61-612f-f395-f485-1d34393f76eb/mza_15524077328646909844.png/100x100SC.FPESS05.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/%E7%BA%A6%E7%BF%B0-%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89-%E5%B7%B4%E8%B5%AB%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.4cc4518c3d7e4f4a8a80a6408911a7b1"
       },
       {
         "id": "pl.5ed96d329c8d4d2097affb00b9d0383d",
@@ -801,20 +785,36 @@
         "url": "https://music.apple.com/cn/playlist/90-%E5%B9%B4%E4%BB%A3%E5%9B%BD%E8%AF%AD%E6%83%85%E6%AD%8C%E4%BB%A3%E8%A1%A8%E4%BD%9C%E5%93%81/pl.5ed96d329c8d4d2097affb00b9d0383d"
       },
       {
-        "id": "pl.b3c079fea5704332baed562d8f90d3a8",
-        "name": "K-Pop 热歌 2024",
+        "id": "pl.625750a7c4bb48a9b0934792ee8592b3",
+        "name": "邓紫棋：情歌精选",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/00/a0/e1/00a0e1d4-d71b-3773-e2fe-4e7199ec288a/008229ea-53cb-40fa-8f2a-dda012421db2.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/2b/42/77/2b4277c2-ec47-dddd-cc76-9b404d993fa1/mzl.amnjyjro.jpg/100x100SC.FPLS04.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/k-pop-%E7%83%AD%E6%AD%8C-2024/pl.b3c079fea5704332baed562d8f90d3a8"
+        "url": "https://music.apple.com/cn/playlist/%E9%82%93%E7%B4%AB%E6%A3%8B-%E6%83%85%E6%AD%8C%E7%B2%BE%E9%80%89/pl.625750a7c4bb48a9b0934792ee8592b3"
       },
       {
-        "id": "pl.abcfcd364050431db617cfa27c2ebb75",
-        "name": "国语健身歌",
+        "id": "pl.5b592259afcf480f99ad30f6d25243d5",
+        "name": "2004 年国语流行畅销金曲",
         "kind": "playlists",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/97/0e/80/970e8049-c9d4-d2c2-a59d-25dd0601859d/U0MtTVMtV1ctTWFuZG9wb3BfV29ya291dC1BREFNX0lEPTk5MTE1ODU1Ni5wbmc.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/13/18/07/13180732-82ce-b6cd-b640-8141446286bf/d68ffadc-55f0-4caa-af24-ffcb1124bb8f.png/100x100SC.DN02.jpg?l=zh-Hans",
         "genres": [],
-        "url": "https://music.apple.com/cn/playlist/%E5%9B%BD%E8%AF%AD%E5%81%A5%E8%BA%AB%E6%AD%8C/pl.abcfcd364050431db617cfa27c2ebb75"
+        "url": "https://music.apple.com/cn/playlist/2004-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.5b592259afcf480f99ad30f6d25243d5"
+      },
+      {
+        "id": "pl.9f8ca9ff4a094a0abbb7f46ac83a32d9",
+        "name": "Rap Life：2026 年度最佳",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3d/19/15/3d191528-b023-c8c5-aa58-ffb85311c716/44a1519f-7ef9-4449-bb36-3bc6a176c9b8.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/rap-life-2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3/pl.9f8ca9ff4a094a0abbb7f46ac83a32d9"
+      },
+      {
+        "id": "pl.8a2e161509744600ba82d7d2d2c64b53",
+        "name": "2000 年国语流行畅销金曲",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/04/de/b0/04deb0be-0dce-1847-69ce-f3f927ef052e/5bc68e18-24ca-4ed1-825a-3e74ae77f30d.png/100x100SC.DN02.jpg?l=zh-Hans",
+        "genres": [],
+        "url": "https://music.apple.com/cn/playlist/2000-%E5%B9%B4%E5%9B%BD%E8%AF%AD%E6%B5%81%E8%A1%8C%E7%95%85%E9%94%80%E9%87%91%E6%9B%B2/pl.8a2e161509744600ba82d7d2d2c64b53"
       }
     ]
   }
