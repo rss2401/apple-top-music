@@ -1,0 +1,61 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 96,
+      "artistName": "Cafe Music BGM Channel",
+      "id": "6823506967",
+      "name": "Christmas Jazz 2026",
+      "releaseDate": "2026-11-01",
+      "kind": "albums",
+      "artistId": "1028904635",
+      "artistUrl": "https://music.apple.com/de/artist/cafe-music-bgm-channel/1028904635",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "11",
+          "name": "Jazz",
+          "url": "https://itunes.apple.com/de/genre/id11"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/christmas-jazz-2026/6823506967"
+    },
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 76,
+      "artistName": "Cafe Music BGM channel",
+      "id": "6823506967",
+      "name": "Christmas Jazz 2026",
+      "releaseDate": "2026-11-01",
+      "kind": "albums",
+      "artistId": "1028904635",
+      "artistUrl": "https://music.apple.com/jp/artist/cafe-music-bgm-channel/1028904635",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        },
+        {
+          "genreId": "11",
+          "name": "ジャズ",
+          "url": "https://itunes.apple.com/jp/genre/id11"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/christmas-jazz-2026/6823506967"
+    }
+  ]
+}

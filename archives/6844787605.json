@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 93,
+      "artistName": "アラン・シルヴェストリ",
+      "id": "6844787605",
+      "name": "アベンジャーズ/ドゥームズデイ (オリジナル・サウンドトラック)",
+      "releaseDate": "2026-12-11",
+      "kind": "albums",
+      "artistId": "611137",
+      "artistUrl": "https://music.apple.com/jp/artist/%E3%82%A2%E3%83%A9%E3%83%B3-%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A7%E3%82%B9%E3%83%88%E3%83%AA/611137",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "16",
+          "name": "サウンドトラック",
+          "url": "https://itunes.apple.com/jp/genre/id16"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/avengers-doomsday-original-motion-picture-soundtrack/6844787605"
+    }
+  ]
+}

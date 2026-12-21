@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 75,
+      "id": "pl.d82950e8bcf4452fb6b5dbe3a2567744",
+      "name": "Justin Timberlake Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages116/v4/e3/b7/57/e3b75760-1410-337b-bae7-125a60738d1d/2af9ff42-2893-4b34-be61-3df0dc61c271_ami-identity-d4df86e7fb13cd141685c0a62184b15d-2024-01-23T18-12-02.201Z_cropped.png/100x100SC.FPESS05.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/justin-timberlake-essentials/pl.d82950e8bcf4452fb6b5dbe3a2567744"
+    }
+  ]
+}

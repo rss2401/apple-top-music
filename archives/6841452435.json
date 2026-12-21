@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 4,
+      "artistName": "二宮和也",
+      "id": "6841452435",
+      "name": "Me Then / Who I am",
+      "releaseDate": "2026-12-16",
+      "kind": "albums",
+      "artistId": "393482806",
+      "artistUrl": "https://music.apple.com/jp/artist/%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F/393482806",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/0b/35/520b35f9-f2bd-d878-170d-6f1e0b0e2879/4517331102441.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "27",
+          "name": "J-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id27"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/me-then-who-i-am/6841452435"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 81,
+      "id": "pl.ce07bbc744354f969e2407fea91180dd",
+      "name": "セットリスト：TOMORROW X TOGETHER ツアー",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/36/b6/21/36b62136-b93b-5972-bc02-98e8d7fd963d/ami_U003aidentity_U003a0deb1d20fe7062edc8fdaf2072c757a7-2026-11-16T09-34-22.160Z_cropped.png/100x100SC.FPSL03.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%82%BB%E3%83%83%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88-tomorrow-x-together-%E3%83%84%E3%82%A2%E3%83%BC/pl.ce07bbc744354f969e2407fea91180dd"
+    }
+  ]
+}

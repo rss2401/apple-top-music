@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202611",
@@ -42,10 +42,23 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 78,
+      "id": "pl.f32b7801fbf24595b89a0c25d9c826b9",
+      "name": "R&B für die Feiertage",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/57/cd/6a/57cd6aa7-24b0-960c-d768-86e15c41f82e/27ada6cb-75b4-481e-8908-37ea9cf82267.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/r-b-f%C3%BCr-die-feiertage/pl.f32b7801fbf24595b89a0c25d9c826b9"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 20,
+      "rank": 16,
       "id": "pl.f32b7801fbf24595b89a0c25d9c826b9",
       "name": "R&B for the Holidays",
       "kind": "playlists",

@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 3,
   "results": [
     {
       "month": "202607",
@@ -33,19 +33,6 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 72,
-      "id": "pl.362466561d0e4e72a3401b6cf4954ae1",
-      "name": "Kinderlieder - Die Hits 2026",
-      "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Pb7mJW4kn18ox3nLiK2H6g/100x100bb.jpg",
-      "genres": [],
-      "url": "https://music.apple.com/de/playlist/kinderlieder-die-hits-2026/pl.362466561d0e4e72a3401b6cf4954ae1"
-    },
-    {
-      "month": "202612",
-      "country": "de",
-      "mediaType": "music",
-      "feed": "top-playlists",
-      "rank": 76,
       "id": "pl.362466561d0e4e72a3401b6cf4954ae1",
       "name": "Kinderlieder - Die Hits 2026",
       "kind": "playlists",

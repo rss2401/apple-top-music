@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 57,
+      "artistName": "Herencia De Grandes",
+      "id": "6845759311",
+      "name": "Una Vez Mas",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1008836404",
+      "artistUrl": "https://music.apple.com/us/artist/herencia-de-grandes/1008836404",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/83/52/bf83522f-7f91-2bac-09cb-1e63e37316f2/196875089193.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "12",
+          "name": "Latin",
+          "url": "https://itunes.apple.com/us/genre/id12"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/una-vez-mas/6845759311"
+    }
+  ]
+}

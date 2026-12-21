@@ -45,11 +45,11 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 15,
+      "rank": 10,
       "id": "pl.914196c8783d46a5ba46f38eda448a43",
       "name": "HYPED",
       "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/53/96/0a/53960a8d-6a63-3538-3103-f0661a236ccb/080c4bb2-f135-4842-a3ac-a0d2021531fe.png/100x100SC.DN02.jpg?l=de-DE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a3/6e/3d/a36e3d60-f747-954c-e2af-2deb99f90528/55dc02ef-0520-413a-a11a-392702dcb6e6.png/100x100SC.DN02.jpg?l=de-DE",
       "genres": [],
       "url": "https://music.apple.com/de/playlist/hyped/pl.914196c8783d46a5ba46f38eda448a43"
     }

@@ -1,5 +1,5 @@
 {
-  "resultCount": 19,
+  "resultCount": 18,
   "results": [
     {
       "month": "202605",
@@ -511,38 +511,10 @@
     },
     {
       "month": "202612",
-      "country": "de",
-      "mediaType": "music",
-      "feed": "top-albums",
-      "rank": 84,
-      "artistName": "Michael Jackson",
-      "id": "269572838",
-      "name": "Thriller",
-      "releaseDate": "1982-11-29",
-      "kind": "albums",
-      "artistId": "32940",
-      "artistUrl": "https://music.apple.com/de/artist/michael-jackson/32940",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
-      "genres": [
-        {
-          "genreId": "14",
-          "name": "Pop",
-          "url": "https://itunes.apple.com/de/genre/id14"
-        },
-        {
-          "genreId": "34",
-          "name": "Musik",
-          "url": "https://itunes.apple.com/de/genre/id34"
-        }
-      ],
-      "url": "https://music.apple.com/de/album/thriller/269572838"
-    },
-    {
-      "month": "202612",
       "country": "fr",
       "mediaType": "music",
       "feed": "top-albums",
-      "rank": 95,
+      "rank": 92,
       "artistName": "Michael Jackson",
       "id": "269572838",
       "name": "Thriller",
@@ -570,7 +542,7 @@
       "country": "gb",
       "mediaType": "music",
       "feed": "top-albums",
-      "rank": 83,
+      "rank": 80,
       "artistName": "Michael Jackson",
       "id": "269572838",
       "name": "Thriller",

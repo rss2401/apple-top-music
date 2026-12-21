@@ -1,0 +1,31 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 92,
+      "id": "pl.7fdd6e74d2324a43bae830645f268538",
+      "name": "漫威音乐",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b8/51/69/b8516973-8cbc-8613-8a7c-b13ccf97460b/e95db4c4-fef6-4fe8-a73d-7393cd87678c.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E6%BC%AB%E5%A8%81%E9%9F%B3%E4%B9%90/pl.7fdd6e74d2324a43bae830645f268538"
+    },
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 98,
+      "id": "pl.7fdd6e74d2324a43bae830645f268538",
+      "name": "MARVEL ベスト",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c0/e1/e1/c0e1e174-17fb-b9f8-ad80-0f4368e4591d/ddaf92a4-b11e-4532-9781-e6b1435d8449.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/marvel-%E3%83%99%E3%82%B9%E3%83%88/pl.7fdd6e74d2324a43bae830645f268538"
+    }
+  ]
+}

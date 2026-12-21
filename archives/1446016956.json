@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 98,
+      "artistName": "陈奕迅",
+      "id": "1446016956",
+      "name": "一丝不挂",
+      "releaseDate": "2010-03-22",
+      "kind": "music-videos",
+      "artistId": "137938148",
+      "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/61/e6/de/61e6de9b-2c64-b4a2-3a5a-36e572ddf184/dj.jwidvkok.jpg/100x47mv.jpg",
+      "genres": [
+        {
+          "name": "国际流行"
+        }
+      ],
+      "url": "https://music.apple.com/cn/music-video/%E4%B8%80%E4%B8%9D%E4%B8%8D%E6%8C%82/1446016956"
+    }
+  ]
+}

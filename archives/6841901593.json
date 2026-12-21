@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 47,
+      "artistName": "Matieu White & Maurane Voyer",
+      "id": "6841901593",
+      "name": "LIÉS",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1327415610",
+      "artistUrl": "https://music.apple.com/fr/artist/matieu-white/1327415610",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/e2/cd/9ae2cd2f-d68b-f96f-3a9f-91f3297bdf21/3667007283941_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "19",
+          "name": "Musiques du monde",
+          "url": "https://itunes.apple.com/fr/genre/id19"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/li%C3%A9s/6841901593"
+    }
+  ]
+}

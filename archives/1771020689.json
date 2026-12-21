@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 27,
+      "artistName": "Tokio Hotel",
+      "id": "1771020689",
+      "name": "Your Christmas",
+      "releaseDate": "2023-11-07",
+      "kind": "songs",
+      "artistId": "78215262",
+      "artistUrl": "https://music.apple.com/de/artist/tokio-hotel/78215262",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/ff/61/90ff6106-7bb1-00fc-2471-b35bbfeae39e/196872512519.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/your-christmas/1771020688?i=1771020689"
+    }
+  ]
+}

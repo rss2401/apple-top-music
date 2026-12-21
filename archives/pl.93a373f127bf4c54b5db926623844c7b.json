@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 9,
+      "id": "pl.93a373f127bf4c54b5db926623844c7b",
+      "name": "William Sheller : les indispensables",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/2a/d7/fd/2ad7fd6c-4267-c6fb-344b-2112d4a2550a/mzl.pcvdwksb.png/100x100SC.FPESS05.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/william-sheller-les-indispensables/pl.93a373f127bf4c54b5db926623844c7b"
+    }
+  ]
+}

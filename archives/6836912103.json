@@ -1,12 +1,12 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202612",
       "country": "de",
       "mediaType": "music",
       "feed": "top-albums",
-      "rank": 41,
+      "rank": 34,
       "artistName": "Hans Zimmer",
       "id": "6836912103",
       "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
@@ -36,10 +36,43 @@
     },
     {
       "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 59,
+      "artistName": "Hans Zimmer",
+      "id": "6836912103",
+      "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
+      "releaseDate": "2026-12-11",
+      "kind": "albums",
+      "artistId": "454295032",
+      "artistUrl": "https://music.apple.com/fr/artist/hans-zimmer/454295032",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "16",
+          "name": "Bande originale",
+          "url": "https://itunes.apple.com/fr/genre/id16"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/dune-part-three-original-motion-picture-soundtrack/6836912103"
+    },
+    {
+      "month": "202612",
       "country": "gb",
       "mediaType": "music",
       "feed": "top-albums",
-      "rank": 84,
+      "rank": 53,
       "artistName": "Hans Zimmer",
       "id": "6836912103",
       "name": "Dune: Part Three (Original Motion Picture Soundtrack)",

@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 85,
+      "id": "pl.48db5dd32acf4eec8236fa12e13b879a",
+      "name": "Sing : enfants",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0a/bd/a9/0abda99c-1f65-c26e-5345-d72fe596233a/f23da653-e4ac-4265-8a52-fe7ca7d94e30.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/sing-enfants/pl.48db5dd32acf4eec8236fa12e13b879a"
+    }
+  ]
+}

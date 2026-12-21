@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 40,
+      "artistName": "DA Uzi",
+      "id": "6844621795",
+      "name": "WLR - EP",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1203094063",
+      "artistUrl": "https://music.apple.com/fr/artist/da-uzi/1203094063",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/26/ea/3a26ea42-05b3-5644-59c5-878ec89f758a/711641495802.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/wlr-ep/6844621795"
+    }
+  ]
+}

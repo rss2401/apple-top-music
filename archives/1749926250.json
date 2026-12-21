@@ -1,0 +1,56 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 100,
+      "artistName": "Stevie Wonder",
+      "id": "1749926250",
+      "name": "Someday At Christmas",
+      "releaseDate": "1967-11-27",
+      "kind": "songs",
+      "artistId": "46726",
+      "artistUrl": "https://music.apple.com/de/artist/stevie-wonder/46726",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/someday-at-christmas/1749926249?i=1749926250"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 54,
+      "artistName": "Stevie Wonder",
+      "id": "1749926250",
+      "name": "Someday At Christmas",
+      "releaseDate": "1967-11-27",
+      "kind": "songs",
+      "artistId": "46726",
+      "artistUrl": "https://music.apple.com/us/artist/stevie-wonder/46726",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "8",
+          "name": "Holiday",
+          "url": "https://itunes.apple.com/us/genre/id8"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/someday-at-christmas/1749926249?i=1749926250"
+    }
+  ]
+}

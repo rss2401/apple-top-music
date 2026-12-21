@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 9,
+      "artistName": "Stray Kids",
+      "id": "6847935047",
+      "name": "SKZ-REPLAY 2026 Pt.2",
+      "releaseDate": "2026-12-17",
+      "kind": "albums",
+      "artistId": "1304823362",
+      "artistUrl": "https://music.apple.com/jp/artist/stray-kids/1304823362",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/29/a7/d329a740-46b0-8439-6c12-4406b7ae9c32/8809928959849.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "51",
+          "name": "K-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id51"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "ポップ",
+          "url": "https://itunes.apple.com/jp/genre/id14"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/skz-replay-2026-pt-2/6847935047"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 47,
+      "artistName": "Yungeen Ace",
+      "id": "6834068848",
+      "name": "The Last One",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1348100662",
+      "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/26/4c/9e264c11-103e-0e37-8fe8-522aa881e30d/808391415812.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/us/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/the-last-one/6834068848"
+    }
+  ]
+}

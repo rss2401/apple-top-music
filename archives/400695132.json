@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 89,
+      "artistName": "Alexandra Burke",
+      "id": "400695132",
+      "name": "Hallelujah",
+      "releaseDate": "2008-12-14",
+      "kind": "songs",
+      "artistId": "300109943",
+      "artistUrl": "https://music.apple.com/gb/artist/alexandra-burke/300109943",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/fb/f5/defbf5bd-9884-fc47-70a6-b0ba6badc07b/884977816136.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/gb/genre/id15"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/gb/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/hallelujah/400694666?i=400695132"
+    }
+  ]
+}

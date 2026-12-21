@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 95,
+      "artistName": "Faouzia",
+      "id": "1826530261",
+      "name": "UNETHICAL",
+      "releaseDate": "2025-08-01",
+      "kind": "songs",
+      "artistId": "414067643",
+      "artistUrl": "https://music.apple.com/fr/artist/faouzia/414067643",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/1e/a3/0e1ea38e-d4fb-7cc0-3a0a-ce53c2cd6184/193436435017_IMG.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/unethical/1826530260?i=1826530261"
+    }
+  ]
+}

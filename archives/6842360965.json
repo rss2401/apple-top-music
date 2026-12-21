@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 93,
+      "artistName": "MADEINBEN10",
+      "id": "6842360965",
+      "name": "Venus -RAPSTAR 2026-",
+      "releaseDate": "2026-12-20",
+      "kind": "songs",
+      "artistId": "1773011300",
+      "artistUrl": "https://music.apple.com/jp/artist/madeinben10/1773011300",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "ヒップホップ／ラップ",
+          "url": "https://itunes.apple.com/jp/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/venus-rapstar-2026/6842360819?i=6842360965"
+    }
+  ]
+}

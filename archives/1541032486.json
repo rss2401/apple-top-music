@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 90,
+      "artistName": "Ella Henderson & AJ Mitchell",
+      "id": "1541032486",
+      "name": "Blame It On The Mistletoe",
+      "releaseDate": "2020-12-04",
+      "kind": "songs",
+      "artistId": "567487911",
+      "artistUrl": "https://music.apple.com/de/artist/ella-henderson/567487911",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/06/77/71067765-4920-aece-98de-9a914a72e7f3/190295065676.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/blame-it-on-the-mistletoe/1541032483?i=1541032486"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 85,
+      "artistName": "Bing Crosby, David Bowie & London Symphony Orchestra",
+      "id": "1482952073",
+      "name": "Peace On Earth / The Little Drummer Boy",
+      "releaseDate": "2019-11-22",
+      "kind": "songs",
+      "artistId": "25687",
+      "artistUrl": "https://music.apple.com/gb/artist/bing-crosby/25687",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/01/7b/02017b4b-0ff6-9207-5e5c-800862c24a05/19UMGIM91545.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/peace-on-earth-the-little-drummer-boy/1482951936?i=1482952073"
+    }
+  ]
+}

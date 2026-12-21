@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 89,
+      "id": "pl.ad2712b11dfd4fb69aa904cc6abd75f7",
+      "name": "クリスマス・洋楽ソング -Christmas Songs-",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/sO2s9xPbjEEJ8j_hPvCq0g/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E6%B4%8B%E6%A5%BD%E3%82%BD%E3%83%B3%E3%82%B0-christmas-songs/pl.ad2712b11dfd4fb69aa904cc6abd75f7"
+    }
+  ]
+}

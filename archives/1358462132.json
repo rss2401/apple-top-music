@@ -1,5 +1,5 @@
 {
-  "resultCount": 6,
+  "resultCount": 7,
   "results": [
     {
       "month": "202611",
@@ -80,7 +80,7 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 28,
+      "rank": 24,
       "artistName": "Bobby Helms",
       "id": "1358462132",
       "name": "Jingle Bell Rock",
@@ -103,7 +103,7 @@
       "country": "gb",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 26,
+      "rank": 23,
       "artistName": "Bobby Helms",
       "id": "1358462132",
       "name": "Jingle Bell Rock",
@@ -120,6 +120,34 @@
         }
       ],
       "url": "https://music.apple.com/gb/album/jingle-bell-rock/1358462130?i=1358462132"
+    },
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 92,
+      "artistName": "Bobby Helms",
+      "id": "1358462132",
+      "name": "ジングル・ベル・ロック",
+      "releaseDate": "1957-12-02",
+      "kind": "songs",
+      "artistId": "1579400",
+      "artistUrl": "https://music.apple.com/jp/artist/bobby-helms/1579400",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "8",
+          "name": "ホリデー",
+          "url": "https://itunes.apple.com/jp/genre/id8"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%B3%E3%82%B0%E3%83%AB-%E3%83%99%E3%83%AB-%E3%83%AD%E3%83%83%E3%82%AF/1358462130?i=1358462132"
     },
     {
       "month": "202612",

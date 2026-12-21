@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 2,
+      "artistName": "TIF",
+      "id": "6844627709",
+      "name": "2FIK",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1489812168",
+      "artistUrl": "https://music.apple.com/fr/artist/tif/1489812168",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/2fik/6844627709"
+    }
+  ]
+}

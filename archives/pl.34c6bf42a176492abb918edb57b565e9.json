@@ -1,5 +1,5 @@
 {
-  "resultCount": 12,
+  "resultCount": 11,
   "results": [
     {
       "month": "202607",
@@ -133,23 +133,10 @@
     },
     {
       "month": "202612",
-      "country": "de",
-      "mediaType": "music",
-      "feed": "top-playlists",
-      "rank": 87,
-      "id": "pl.34c6bf42a176492abb918edb57b565e9",
-      "name": "Songs of the Summer",
-      "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/54/14/ae/5414aea9-0dd0-a686-a32f-e3e174bddfae/U0MtTVMtV1ctU29uZ3Nfb2ZfdGhlX1N1bW1lci1BREFNX0lEPTEwMzU4MjE1NzIucG5n.png/100x100SC.DN02.jpg?l=de-DE",
-      "genres": [],
-      "url": "https://music.apple.com/de/playlist/songs-of-the-summer/pl.34c6bf42a176492abb918edb57b565e9"
-    },
-    {
-      "month": "202612",
       "country": "gb",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 60,
+      "rank": 76,
       "id": "pl.34c6bf42a176492abb918edb57b565e9",
       "name": "Songs of the Summer",
       "kind": "playlists",

@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -31,10 +31,33 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 75,
+      "artistName": "Donny Hathaway",
+      "id": "281714391",
+      "name": "This Christmas",
+      "releaseDate": "1971-04-02",
+      "kind": "songs",
+      "artistId": "259459",
+      "artistUrl": "https://music.apple.com/de/artist/donny-hathaway/259459",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/this-christmas/281714087?i=281714391"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 46,
+      "rank": 32,
       "artistName": "Donny Hathaway",
       "id": "281714391",
       "name": "This Christmas",

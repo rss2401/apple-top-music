@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 92,
+      "artistName": "Lukas Graham",
+      "id": "1484969945",
+      "name": "HERE (For Christmas)",
+      "releaseDate": "2019-11-08",
+      "kind": "songs",
+      "artistId": "473219952",
+      "artistUrl": "https://music.apple.com/de/artist/lukas-graham/473219952",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e6/e5/fa/e6e5fae2-f20d-0948-d5e7-5f43cce13dbe/19UMGIM96105.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/here-for-christmas/1484969943?i=1484969945"
+    }
+  ]
+}

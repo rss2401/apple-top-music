@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 80,
+      "artistName": "SoulJa×中村舞子",
+      "id": "606191967",
+      "name": "What's your name? collaboration with 壇蜜",
+      "releaseDate": "2013-03-06",
+      "kind": "music-videos",
+      "artistId": "215924347",
+      "artistUrl": "https://music.apple.com/jp/artist/soulja/215924347",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video2/v4/05/70/a4/0570a441-2dbf-de7c-f35d-c58e6e7d01f6/ANTMB-10079749-PU001.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "J-Pop"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/whats-your-name-collaboration-with-%E5%A3%87%E8%9C%9C/606191967"
+    }
+  ]
+}

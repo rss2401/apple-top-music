@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 48,
+      "artistName": "José Feliciano",
+      "id": "255615877",
+      "name": "Feliz Navidad",
+      "releaseDate": "1970-11-01",
+      "kind": "albums",
+      "artistId": "249044",
+      "artistUrl": "https://music.apple.com/de/artist/jos%C3%A9-feliciano/249044",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/de/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/feliz-navidad/255615877"
+    }
+  ]
+}

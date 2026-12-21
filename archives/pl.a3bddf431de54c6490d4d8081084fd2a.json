@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 89,
+      "id": "pl.a3bddf431de54c6490d4d8081084fd2a",
+      "name": "Christmas Jazz 🎄 Instrumental Music 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/pyob8u6RYhDgekyiTrv5YQ/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/christmas-jazz-instrumental-music-2026/pl.a3bddf431de54c6490d4d8081084fd2a"
+    }
+  ]
+}

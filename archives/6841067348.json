@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 42,
+      "artistName": "ISK",
+      "id": "6841067348",
+      "name": "Start in block",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1457919793",
+      "artistUrl": "https://music.apple.com/fr/artist/isk/1457919793",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/4f/d4/404fd4ed-5ddd-5b27-d666-a849f95be52a/711641344506.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/start-in-block/6841067348"
+    }
+  ]
+}

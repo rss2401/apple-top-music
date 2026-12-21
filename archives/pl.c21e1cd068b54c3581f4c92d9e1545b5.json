@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 6,
   "results": [
     {
       "month": "202611",
@@ -32,7 +32,7 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 46,
+      "rank": 16,
       "id": "pl.c21e1cd068b54c3581f4c92d9e1545b5",
       "name": "Weihnachtliche Cocktailparty",
       "kind": "playlists",
@@ -42,10 +42,36 @@
     },
     {
       "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 88,
+      "id": "pl.c21e1cd068b54c3581f4c92d9e1545b5",
+      "name": "Un Noël festif",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/22/86/b7/2286b7a4-1cc1-6c6c-e2d3-b7867907660c/ca0bb0de-37cd-4188-a02f-8062e5655d6e.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/un-no%C3%ABl-festif/pl.c21e1cd068b54c3581f4c92d9e1545b5"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 43,
+      "id": "pl.c21e1cd068b54c3581f4c92d9e1545b5",
+      "name": "Christmas Cocktail Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/22/86/b7/2286b7a4-1cc1-6c6c-e2d3-b7867907660c/ca0bb0de-37cd-4188-a02f-8062e5655d6e.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/christmas-cocktail-party/pl.c21e1cd068b54c3581f4c92d9e1545b5"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 30,
+      "rank": 20,
       "id": "pl.c21e1cd068b54c3581f4c92d9e1545b5",
       "name": "Holiday Cocktail Party",
       "kind": "playlists",

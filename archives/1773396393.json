@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 75,
+      "artistName": "Laufey",
+      "id": "1773396393",
+      "name": "Santa Baby",
+      "releaseDate": "2024-11-01",
+      "kind": "songs",
+      "artistId": "1504424880",
+      "artistUrl": "https://music.apple.com/gb/artist/laufey/1504424880",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/d1/1e/d6d11ee1-0513-a881-5525-2e58346e4712/198846580685.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "11",
+          "name": "Jazz",
+          "url": "https://itunes.apple.com/gb/genre/id11"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/santa-baby/1773396391?i=1773396393"
+    }
+  ]
+}

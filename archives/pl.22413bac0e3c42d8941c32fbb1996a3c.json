@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202611",
@@ -16,10 +16,23 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 95,
+      "id": "pl.22413bac0e3c42d8941c32fbb1996a3c",
+      "name": "Weihnachtliche Klavierklänge",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/90/b9/5f/90b95f16-0981-452c-6e7a-f365c78508eb/9a1a0daf-5e7f-47e7-bc1a-6584e5fd1ef2.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/weihnachtliche-klavierkl%C3%A4nge/pl.22413bac0e3c42d8941c32fbb1996a3c"
+    },
+    {
+      "month": "202612",
       "country": "us",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 26,
+      "rank": 25,
       "id": "pl.22413bac0e3c42d8941c32fbb1996a3c",
       "name": "Holiday Piano",
       "kind": "playlists",

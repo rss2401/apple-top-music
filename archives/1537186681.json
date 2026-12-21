@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 58,
+      "artistName": "Kelly Clarkson",
+      "id": "1537186681",
+      "name": "All I Want For Christmas Is You",
+      "releaseDate": "2021-10-15",
+      "kind": "songs",
+      "artistId": "316265",
+      "artistUrl": "https://music.apple.com/us/artist/kelly-clarkson/316265",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/e4/dd/c0e4dd4f-ce75-071c-5e76-ac3a3096e601/075679800329.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "8",
+          "name": "Holiday",
+          "url": "https://itunes.apple.com/us/genre/id8"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1537186680?i=1537186681"
+    }
+  ]
+}

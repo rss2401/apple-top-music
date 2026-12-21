@@ -1,0 +1,32 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 1,
+      "artistName": "Various Artists",
+      "id": "6842360819",
+      "name": "RAPSTAR 2026 CAMP STAGE",
+      "releaseDate": "2026-12-20",
+      "kind": "albums",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "ヒップホップ／ラップ",
+          "url": "https://itunes.apple.com/jp/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/rapstar-2026-camp-stage/6842360819"
+    }
+  ]
+}

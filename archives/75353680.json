@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 67,
+      "artistName": "B'z",
+      "id": "75353680",
+      "name": "いつかのメリークリスマス",
+      "releaseDate": "1992-12-09",
+      "kind": "songs",
+      "artistId": "74931253",
+      "artistUrl": "https://music.apple.com/jp/artist/bz/74931253",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/68/57/a36857ca-c15d-001e-1fae-a6db10cd2274/BMCR-9015.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "21",
+          "name": "ロック",
+          "url": "https://itunes.apple.com/jp/genre/id21"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        },
+        {
+          "genreId": "27",
+          "name": "J-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id27"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/75354662?i=75353680"
+    }
+  ]
+}

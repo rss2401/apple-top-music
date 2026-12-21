@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 21,
+      "artistName": "Seyi Vibez",
+      "id": "6841713290",
+      "name": "SWAGUU (DELUXE)",
+      "releaseDate": "2026-12-17",
+      "kind": "albums",
+      "artistId": "1466080951",
+      "artistUrl": "https://music.apple.com/gb/artist/seyi-vibez/1466080951",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/0a/25/210a2511-09f3-975f-1757-ce20121fa089/199316866919_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/swaguu-deluxe/6841713290"
+    }
+  ]
+}

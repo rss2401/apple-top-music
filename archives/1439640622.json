@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 69,
+      "artistName": "Dido",
+      "id": "1439640622",
+      "name": "Christmas Day",
+      "releaseDate": "2000-11-14",
+      "kind": "songs",
+      "artistId": "20646",
+      "artistUrl": "https://music.apple.com/de/artist/dido/20646",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/christmas-day/1439640317?i=1439640622"
+    }
+  ]
+}

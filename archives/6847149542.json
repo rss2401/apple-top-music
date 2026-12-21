@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 57,
+      "artistName": "Kontra K",
+      "id": "6847149542",
+      "name": "Porzellan - THE CLASSIC",
+      "releaseDate": "2026-12-17",
+      "kind": "albums",
+      "artistId": "490137239",
+      "artistUrl": "https://music.apple.com/de/artist/kontra-k/490137239",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/e7/73/8ae773d1-d68b-0699-1307-21e1c1a20c81/26UM1IM58386.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/porzellan-the-classic/6847149542"
+    }
+  ]
+}

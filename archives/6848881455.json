@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 63,
+      "artistName": "YoungBoy Never Broke Again",
+      "id": "6848881455",
+      "name": "Exit",
+      "releaseDate": "2026-12-18",
+      "kind": "songs",
+      "artistId": "1168822104",
+      "artistUrl": "https://music.apple.com/us/artist/youngboy-never-broke-again/1168822104",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/da/11/74da1144-3d1a-6b2e-788d-67c7156077e7/196875112617.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/us/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/exit/6848881453?i=6848881455"
+    }
+  ]
+}

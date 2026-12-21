@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 50,
+      "artistName": "MACAN",
+      "id": "6847547122",
+      "name": "I AM 2",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1657206517",
+      "artistUrl": "https://music.apple.com/de/artist/macan/1657206517",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/d0/f5/19d0f5b2-18c5-a134-720b-1c9f4da9f4fd/0.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/de/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/i-am-2/6847547122"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 88,
+      "artistName": "Black Crown Studio",
+      "id": "6836154385",
+      "name": "Mama don't close your eyes",
+      "releaseDate": "2026-11-18",
+      "kind": "music-videos",
+      "artistId": "6781991305",
+      "artistUrl": "https://music.apple.com/fr/artist/black-crown-studio/6781991305",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1f/62/61/1f6261db-4df7-9d19-bb95-8d81cdc347e7/Job318ca968-56b3-4c1d-b2ce-499c641ad728-254406098-PreviewImage_preview_image_46000_video_sdr-Time1794973236269.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/mama-dont-close-your-eyes/6836154385"
+    }
+  ]
+}

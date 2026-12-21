@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -32,13 +32,26 @@
       "country": "cn",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 28,
+      "rank": 31,
       "id": "pl.d398088b5b114e038297c05d152ba1e4",
       "name": "2026 年度最佳歌曲",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2d/b9/0b/2db90b03-db18-b54f-3b81-74b44eb10da3/377bba64-e6d1-4662-a718-5910130f8c88.png/100x100SC.DN02.jpg?l=zh-Hans",
       "genres": [],
       "url": "https://music.apple.com/cn/playlist/2026-%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E6%AD%8C%E6%9B%B2/pl.d398088b5b114e038297c05d152ba1e4"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 91,
+      "id": "pl.d398088b5b114e038297c05d152ba1e4",
+      "name": "Die besten Songs 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/40/e4/52/40e452bb-1e38-dfa4-d2fc-2705fb5691dd/a9f67a89-13f7-479a-a309-59f7c8baffcf.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/die-besten-songs-2026/pl.d398088b5b114e038297c05d152ba1e4"
     }
   ]
 }

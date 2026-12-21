@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 93,
+      "artistName": "Verschiedene Interpret:innen",
+      "id": "1440720298",
+      "name": "Deutsche Weihnachtslieder",
+      "releaseDate": "2018-11-09",
+      "kind": "albums",
+      "artistId": "151566958",
+      "artistUrl": null,
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d9/7c/33/d97c33d6-bd1d-e032-6633-23bb130e40f1/842474198346.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "5",
+          "name": "Klassik",
+          "url": "https://itunes.apple.com/de/genre/id5"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/deutsche-weihnachtslieder/1440720298"
+    }
+  ]
+}

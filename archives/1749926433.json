@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -26,10 +26,33 @@
     },
     {
       "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 59,
+      "artistName": "Stevie Wonder",
+      "id": "1749926433",
+      "name": "What Christmas Means To Me",
+      "releaseDate": "1967-11-27",
+      "kind": "songs",
+      "artistId": "46726",
+      "artistUrl": "https://music.apple.com/de/artist/stevie-wonder/46726",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/what-christmas-means-to-me/1749926249?i=1749926433"
+    },
+    {
+      "month": "202612",
       "country": "gb",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 45,
+      "rank": 35,
       "artistName": "Stevie Wonder",
       "id": "1749926433",
       "name": "What Christmas Means To Me",
@@ -52,7 +75,7 @@
       "country": "us",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 35,
+      "rank": 24,
       "artistName": "Stevie Wonder",
       "id": "1749926433",
       "name": "What Christmas Means To Me",

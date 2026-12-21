@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 92,
+      "id": "pl.e10906de4ac54d82aaef93860b1c7cf7",
+      "name": "Christmas R&B 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/1QY9AkOzgfzFXWZ8vynV0w/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/christmas-r-b-2026/pl.e10906de4ac54d82aaef93860b1c7cf7"
+    }
+  ]
+}

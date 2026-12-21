@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 91,
+      "artistName": "SIENNA SPIRO",
+      "id": "6838484084",
+      "name": "The End Of The World (From “Avengers: Doomsday”)",
+      "releaseDate": "2026-12-04",
+      "kind": "songs",
+      "artistId": "1745678083",
+      "artistUrl": "https://music.apple.com/gb/artist/sienna-spiro/1745678083",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084"
+    }
+  ]
+}

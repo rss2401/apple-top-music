@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 45,
+      "artistName": "DIKKA & DJ Löwe",
+      "id": "6846208296",
+      "name": "DJ Löwe's Dikker Weihnachtsmix (DJ Mix)",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1044990457",
+      "artistUrl": "https://music.apple.com/de/artist/dikka/1044990457",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/6b/cd/0e6bcd17-38cc-8791-4cc9-3f35651e6c30/8990956b-d1e9-4bce-a81f-ee3685087b1f.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "4",
+          "name": "Musik für Kinder",
+          "url": "https://itunes.apple.com/de/genre/id4"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/dj-l%C3%B6wes-dikker-weihnachtsmix-dj-mix/6846208296"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 91,
+      "artistName": "Burna Boy",
+      "id": "6845359044",
+      "name": "On The Low (Apple Music Live)",
+      "releaseDate": "2026-12-16",
+      "kind": "music-videos",
+      "artistId": "591899010",
+      "artistUrl": "https://music.apple.com/fr/artist/burna-boy/591899010",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/d0/f4/93d0f4a9-da1c-cbc7-ea2c-c4dc55847cbb/USATV2611808.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro-fusion"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/on-the-low-apple-music-live/6845359044"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 80,
+      "artistName": "Gwen Stefani",
+      "id": "6825548968",
+      "name": "You Make It Feel Like Christmas (Deluxe Edition – 2025)",
+      "releaseDate": "2026-10-30",
+      "kind": "albums",
+      "artistId": "108717",
+      "artistUrl": "https://music.apple.com/de/artist/gwen-stefani/108717",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/06/a0/6306a053-da26-9695-4922-10b2bddca8f7/25UM1IM70951.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/you-make-it-feel-like-christmas-deluxe-edition-2025/6825548968"
+    }
+  ]
+}

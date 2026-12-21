@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 89,
+      "artistName": "Timothée Chalamet & Hans Zimmer",
+      "id": "6836577280",
+      "name": "Desert Chant (from \"Dune: Part Three\")",
+      "releaseDate": "2026-11-20",
+      "kind": "music-videos",
+      "artistId": "1719822344",
+      "artistUrl": "https://music.apple.com/fr/artist/timoth%C3%A9e-chalamet/1719822344",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/7c/9d/dc/7c9ddcd3-d1d1-420e-a26e-b8dae988612d/USNLI2600354.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Bande originale"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/desert-chant-from-dune-part-three/6836577280"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 98,
+      "artistName": "Gene Autry",
+      "id": "200304082",
+      "name": "Up On The House Top (Ho Ho Ho) [with Carl Cotner and His Orchestra]",
+      "releaseDate": "2004-01-01",
+      "kind": "songs",
+      "artistId": "491366",
+      "artistUrl": "https://music.apple.com/us/artist/gene-autry/491366",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "8",
+          "name": "Holiday",
+          "url": "https://itunes.apple.com/us/genre/id8"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/up-on-the-house-top-ho-ho-ho-with-carl-cotner-and-his-orchestra/200299213?i=200304082"
+    }
+  ]
+}

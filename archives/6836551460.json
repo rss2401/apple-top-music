@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 33,
+      "artistName": "BIG30",
+      "id": "6836551460",
+      "name": "For Entertainment Purposes Only",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1493449801",
+      "artistUrl": "https://music.apple.com/us/artist/big30/1493449801",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/3b/99/3a3b9982-3705-c973-ee0f-f9fecf2dd73f/4085.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/us/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/for-entertainment-purposes-only/6836551460"
+    }
+  ]
+}

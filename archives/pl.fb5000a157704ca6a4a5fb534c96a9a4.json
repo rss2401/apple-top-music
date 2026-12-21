@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 92,
+      "id": "pl.fb5000a157704ca6a4a5fb534c96a9a4",
+      "name": "Kasabian Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/53/64/c8/5364c85e-3d3f-235a-d4df-b6a328ef7a5f/mzl.qgxlysqb.jpg/100x100SC.FPESS05.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/kasabian-essentials/pl.fb5000a157704ca6a4a5fb534c96a9a4"
+    }
+  ]
+}

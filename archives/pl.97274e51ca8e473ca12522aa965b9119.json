@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 85,
+      "id": "pl.97274e51ca8e473ca12522aa965b9119",
+      "name": "Trans-Siberian Orchestra Christmas Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d6/2a/b4/d62ab452-7e25-1886-2261-4b7755bb4210/305ee7a0-7dc2-4160-aba8-c140a69f6a43.png/100x100SC.FPESS05.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/trans-siberian-orchestra-christmas-essentials/pl.97274e51ca8e473ca12522aa965b9119"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 17,
+      "artistName": "Bialystocks",
+      "id": "6837159844",
+      "name": "Savanna",
+      "releaseDate": "2026-12-16",
+      "kind": "albums",
+      "artistId": "1469001881",
+      "artistUrl": "https://music.apple.com/jp/artist/bialystocks/1469001881",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/27/06/ed2706e2-3847-2ac0-bdc9-8729b5f13792/29976.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "27",
+          "name": "J-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id27"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        },
+        {
+          "genreId": "21",
+          "name": "ロック",
+          "url": "https://itunes.apple.com/jp/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/savanna/6837159844"
+    }
+  ]
+}

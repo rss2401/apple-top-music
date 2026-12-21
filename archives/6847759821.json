@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 42,
+      "artistName": "Mariah the Scientist",
+      "id": "6847759821",
+      "name": "HEARTS SOLD SEPARATELY (LIVE)",
+      "releaseDate": "2026-12-18",
+      "kind": "albums",
+      "artistId": "1475275447",
+      "artistUrl": "https://music.apple.com/us/artist/mariah-the-scientist/1475275447",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/d9/78/ddd9786c-12ee-941d-83f2-d43cab837e5f/196874831205.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/us/genre/id15"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/hearts-sold-separately-live/6847759821"
+    }
+  ]
+}
