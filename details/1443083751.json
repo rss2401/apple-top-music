@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 36270,
+      "collectionId": 1443083751,
+      "artistName": "Various Artists",
+      "collectionName": "Christmas Classics",
+      "collectionCensoredName": "Christmas Classics",
+      "collectionViewUrl": "https://music.apple.com/gb/album/christmas-classics/1443083751?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/a0/5d/bba05d96-00ce-f512-2362-0724acdfb99e/06UMGIM58309.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/a0/5d/bba05d96-00ce-f512-2362-0724acdfb99e/06UMGIM58309.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 16,
+      "copyright": "This Compilation ℗ 2003 Universal International Music B.V.",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2003-01-01T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1583908668,
+      "collectionId": 6841149861,
+      "trackId": 6841149864,
+      "artistName": "LISA",
+      "collectionName": "Christmas Came Early - Single",
+      "trackName": "Christmas Came Early",
+      "collectionCensoredName": "Christmas Came Early - Single",
+      "trackCensoredName": "Christmas Came Early",
+      "artistViewUrl": "https://music.apple.com/de/artist/lisa/1583908668?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/christmas-came-early/6841149861?i=6841149864&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/christmas-came-early/6841149861?i=6841149864&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/55/33/6e553394-e115-fe26-5cf3-73fd4e22b017/mzaf_15000209619612718495.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/48/05/2c480553-1818-8fab-5d04-d35a13b8f653/196874980606.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/48/05/2c480553-1818-8fab-5d04-d35a13b8f653/196874980606.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/48/05/2c480553-1818-8fab-5d04-d35a13b8f653/196874980606.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-03T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 175048,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Musik zum Fest",
+      "isStreamable": true
+    }
+  ]
+}

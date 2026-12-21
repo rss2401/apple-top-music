@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 387307,
+      "collectionId": 904024070,
+      "trackId": 904024074,
+      "artistName": "Cliff Richard",
+      "collectionName": "Cliff At Christmas",
+      "trackName": "Mistletoe & Wine",
+      "collectionCensoredName": "Cliff At Christmas",
+      "trackCensoredName": "Mistletoe & Wine",
+      "artistViewUrl": "https://music.apple.com/gb/artist/cliff-richard/387307?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/mistletoe-wine/904024070?i=904024074&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/mistletoe-wine/904024070?i=904024074&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/c3/c9/90c3c93f-b188-d8ae-564d-2feacf4cee4b/mzaf_15132962718747252928.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b2/78/a2/b278a29b-dc86-f4c3-2d79-d98fcbc2e61e/825646248339.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b2/78/a2/b278a29b-dc86-f4c3-2d79-d98fcbc2e61e/825646248339.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b2/78/a2/b278a29b-dc86-f4c3-2d79-d98fcbc2e61e/825646248339.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1988-01-01T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 17,
+      "trackNumber": 2,
+      "trackTimeMillis": 245440,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

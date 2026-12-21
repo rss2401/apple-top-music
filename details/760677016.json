@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 5868409,
+      "collectionId": 760677016,
+      "amgArtistId": 295637,
+      "artistName": "Nikolaus Harnoncourt & Concentus Musicus Wien",
+      "collectionName": "Bach: Weihnachtsoratorium",
+      "collectionCensoredName": "Bach: Weihnachtsoratorium",
+      "artistViewUrl": "https://music.apple.com/de/artist/nikolaus-harnoncourt/5868409?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/bach-weihnachtsoratorium/760677016?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/6c/b6/8a6cb68b-3f4f-4ebc-bb38-46396af3dad5/dj.fnuyxitc.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/6c/b6/8a6cb68b-3f4f-4ebc-bb38-46396af3dad5/dj.fnuyxitc.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 65,
+      "copyright": "℗ 2007 Sony Music Entertainment",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2008-10-13T07:00:00Z",
+      "primaryGenreName": "Klassik"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 182223,
+      "collectionId": 919420075,
+      "trackId": 919420123,
+      "artistName": "Perry Como",
+      "collectionName": "The Classic Christmas Album",
+      "trackName": "(There's No Place Like) Home for the Holidays (1954 Version)",
+      "collectionCensoredName": "The Classic Christmas Album",
+      "trackCensoredName": "(There's No Place Like) Home for the Holidays (1954 Version)",
+      "artistViewUrl": "https://music.apple.com/us/artist/perry-como/182223?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/theres-no-place-like-home-for-the-holidays-1954-version/919420075?i=919420123&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/14/ea/1b14ea09-a4a2-205f-a810-b987f5e54ff4/mzaf_6115736327097902860.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/60/40/70604079-333d-3122-4c15-06acf2d421f9/886444694179.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/60/40/70604079-333d-3122-4c15-06acf2d421f9/886444694179.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/60/40/70604079-333d-3122-4c15-06acf2d421f9/886444694179.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 1.29,
+      "releaseDate": "1954-01-01T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 14,
+      "trackNumber": 6,
+      "trackTimeMillis": 170880,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Christmas: Classic",
+      "isStreamable": true
+    }
+  ]
+}

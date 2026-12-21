@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 6781991305,
+      "trackId": 6836154385,
+      "artistName": "Black Crown Studio",
+      "trackName": "Mama don't close your eyes",
+      "trackCensoredName": "Mama don't close your eyes",
+      "artistViewUrl": "https://music.apple.com/fr/artist/black-crown-studio/6781991305?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/mama-dont-close-your-eyes/6836154385?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/b2/e5/cf/b2e5cfee-fe5a-1815-b7d0-450491d32fd5/mzvf_15896618642931690867.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1f/62/61/1f6261db-4df7-9d19-bb95-8d81cdc347e7/Job318ca968-56b3-4c1d-b2ce-499c641ad728-254406098-PreviewImage_preview_image_46000_video_sdr-Time1794973236269.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1f/62/61/1f6261db-4df7-9d19-bb95-8d81cdc347e7/Job318ca968-56b3-4c1d-b2ce-499c641ad728-254406098-PreviewImage_preview_image_46000_video_sdr-Time1794973236269.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1f/62/61/1f6261db-4df7-9d19-bb95-8d81cdc347e7/Job318ca968-56b3-4c1d-b2ce-499c641ad728-254406098-PreviewImage_preview_image_46000_video_sdr-Time1794973236269.png/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2026-11-18T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackTimeMillis": 177984,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

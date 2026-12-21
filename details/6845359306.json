@@ -1,0 +1,35 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 591899010,
+      "collectionId": 6845358792,
+      "trackId": 6845359306,
+      "artistName": "Burna Boy",
+      "collectionName": "Apple Music Live",
+      "trackName": "Last Last Medley (Apple Music Live)",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "Last Last Medley (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/burna-boy/591899010?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/music-video/last-last-medley-apple-music-live/6845359306?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/last-last-medley-apple-music-live/6845359306?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/a8/df/72a8df9c-0703-80d7-bf01-25d25e4331a1/USATV2611816.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/a8/df/72a8df9c-0703-80d7-bf01-25d25e4331a1/USATV2611816.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/a8/df/72a8df9c-0703-80d7-bf01-25d25e4331a1/USATV2611816.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 30,
+      "trackNumber": 30,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Afro-fusion",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

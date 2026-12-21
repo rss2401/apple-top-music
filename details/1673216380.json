@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1670865729,
+      "trackId": 1673216380,
+      "artistName": "D.N.A, 张艺兴, GALI, 单依纯, 王子异, 弹壳Danko, 万妮达 & 马伯骞",
+      "trackName": "D.N.A Cypher",
+      "trackCensoredName": "D.N.A Cypher",
+      "artistViewUrl": "https://music.apple.com/cn/artist/d-n-a/1670865729?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/d-n-a-cypher/1673216380?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/fa/1a/56/fa1a56f7-ff8d-0161-5b1c-3775cf280d4c/1965899194270101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/fa/1a/56/fa1a56f7-ff8d-0161-5b1c-3775cf280d4c/1965899194270101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/fa/1a/56/fa1a56f7-ff8d-0161-5b1c-3775cf280d4c/1965899194270101.jpg/100x100bb.jpg",
+      "releaseDate": "2023-02-14T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

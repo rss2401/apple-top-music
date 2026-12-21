@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1466080951,
+      "collectionId": 6841713290,
+      "artistName": "Seyi Vibez",
+      "collectionName": "SWAGUU (DELUXE)",
+      "collectionCensoredName": "SWAGUU (DELUXE)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/seyi-vibez/1466080951?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/swaguu-deluxe/6841713290?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/0a/25/210a2511-09f3-975f-1757-ce20121fa089/199316866919_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/0a/25/210a2511-09f3-975f-1757-ce20121fa089/199316866919_cover.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 20,
+      "copyright": "℗ 2026 NSNV INC / EMPIRE",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "primaryGenreName": "African"
+    }
+  ]
+}

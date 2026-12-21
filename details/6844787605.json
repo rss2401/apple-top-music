@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 611137,
+      "collectionId": 6844787605,
+      "amgArtistId": 125299,
+      "artistName": "アラン・シルヴェストリ",
+      "collectionName": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
+      "collectionCensoredName": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
+      "artistViewUrl": "https://music.apple.com/jp/artist/%E3%82%A2%E3%83%A9%E3%83%B3-%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A7%E3%82%B9%E3%83%88%E3%83%AA/611137?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/avengers-doomsday-original-motion-picture-soundtrack/6844787605?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 2546,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 29,
+      "copyright": "℗ 2026 Marvel Music, Inc.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "primaryGenreName": "サウンドトラック"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1304823362,
+      "collectionId": 6847935047,
+      "artistName": "Stray Kids",
+      "collectionName": "SKZ-REPLAY 2026 Pt.2",
+      "collectionCensoredName": "SKZ-REPLAY 2026 Pt.2",
+      "artistViewUrl": "https://music.apple.com/jp/artist/stray-kids/1304823362?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/skz-replay-2026-pt-2/6847935047?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/29/a7/d329a740-46b0-8439-6c12-4406b7ae9c32/8809928959849.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/29/a7/d329a740-46b0-8439-6c12-4406b7ae9c32/8809928959849.jpg/100x100bb.jpg",
+      "collectionPrice": 2139,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 21,
+      "copyright": "℗ 2026 JYP Entertainment",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "primaryGenreName": "K-Pop"
+    }
+  ]
+}

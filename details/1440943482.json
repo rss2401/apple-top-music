@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 12224,
+      "collectionId": 1440943482,
+      "artistName": "Paul McCartney",
+      "collectionName": "McCartney II (2014 Remaster)",
+      "collectionCensoredName": "McCartney II (2014 Remaster)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/paul-mccartney/12224?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/mccartney-ii-2014-remaster/1440943482?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4f/c9/86/4fc98616-919c-e841-8ee8-45d7de940dc8/14CMGIM01192.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4f/c9/86/4fc98616-919c-e841-8ee8-45d7de940dc8/14CMGIM01192.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 12,
+      "copyright": "℗ 2014 MPL Communications Inc/Ltd, under exclusive license to Universal Music Enterprises, a Division of UMG Recordings, Inc.",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "1980-05-16T07:00:00Z",
+      "primaryGenreName": "Rock"
+    }
+  ]
+}

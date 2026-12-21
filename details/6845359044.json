@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 591899010,
+      "collectionId": 6845358792,
+      "trackId": 6845359044,
+      "artistName": "Burna Boy",
+      "collectionName": "Apple Music Live",
+      "trackName": "On The Low (Apple Music Live)",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "On The Low (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/burna-boy/591899010?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/music-video/on-the-low-apple-music-live/6845359044?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/on-the-low-apple-music-live/6845359044?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/d0/f4/93d0f4a9-da1c-cbc7-ea2c-c4dc55847cbb/USATV2611808.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/d0/f4/93d0f4a9-da1c-cbc7-ea2c-c4dc55847cbb/USATV2611808.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/d0/f4/93d0f4a9-da1c-cbc7-ea2c-c4dc55847cbb/USATV2611808.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 30,
+      "trackNumber": 22,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Afro-fusion"
+    }
+  ]
+}

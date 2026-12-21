@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1606213832,
+      "collectionId": 6844526358,
+      "artistName": "Le Crime",
+      "collectionName": "Casus Belli - Post Bellum",
+      "collectionCensoredName": "Casus Belli - Post Bellum",
+      "artistViewUrl": "https://music.apple.com/fr/artist/le-crime/1606213832?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/casus-belli-post-bellum/6844526358?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/67/9b/72679b2a-6096-1a69-b619-8ba9ca73baec/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/67/9b/72679b2a-6096-1a69-b619-8ba9ca73baec/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 32,
+      "copyright": "℗ 2026 Le Crime, distribué par Play Two",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "Hip-hop/Rap"
+    }
+  ]
+}

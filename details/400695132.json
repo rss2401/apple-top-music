@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 300109943,
+      "collectionId": 400694666,
+      "trackId": 400695132,
+      "artistName": "Alexandra Burke",
+      "collectionName": "Overcome (Deluxe Edition)",
+      "trackName": "Hallelujah",
+      "collectionCensoredName": "Overcome (Deluxe Edition)",
+      "trackCensoredName": "Hallelujah",
+      "artistViewUrl": "https://music.apple.com/gb/artist/alexandra-burke/300109943?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/hallelujah/400694666?i=400695132&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/hallelujah/400694666?i=400695132&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/80/c8/7680c840-8cc9-4562-6a78-ed88fafc1c2b/mzaf_17639247398844395243.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/fb/f5/defbf5bd-9884-fc47-70a6-b0ba6badc07b/884977816136.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/fb/f5/defbf5bd-9884-fc47-70a6-b0ba6badc07b/884977816136.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/de/fb/f5/defbf5bd-9884-fc47-70a6-b0ba6badc07b/884977816136.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "trackPrice": 0.99,
+      "releaseDate": "2008-12-14T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 17,
+      "trackNumber": 17,
+      "trackTimeMillis": 217827,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

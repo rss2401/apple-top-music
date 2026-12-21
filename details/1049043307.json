@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 466047278,
+      "collectionId": 1049042966,
+      "trackId": 1049043307,
+      "artistName": "Pentatonix",
+      "collectionName": "That's Christmas To Me (Deluxe Edition)",
+      "trackName": "Mary, Did You Know?",
+      "collectionCensoredName": "That's Christmas To Me (Deluxe Edition)",
+      "trackCensoredName": "Mary, Did You Know?",
+      "artistViewUrl": "https://music.apple.com/us/artist/pentatonix/466047278?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/mary-did-you-know/1049042966?i=1049043307&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/mary-did-you-know/1049042966?i=1049043307&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/50/88/bc5088e6-da47-4161-8088-86056eb30d24/mzaf_13561273978234918118.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2014-10-21T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 16,
+      "trackNumber": 6,
+      "trackTimeMillis": 203018,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Christmas: Pop",
+      "isStreamable": true
+    }
+  ]
+}

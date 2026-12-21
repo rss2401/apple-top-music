@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 249044,
+      "collectionId": 255615877,
+      "amgArtistId": 3099,
+      "artistName": "José Feliciano",
+      "collectionName": "Feliz Navidad",
+      "collectionCensoredName": "Feliz Navidad",
+      "artistViewUrl": "https://music.apple.com/de/artist/jos%C3%A9-feliciano/249044?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/feliz-navidad/255615877?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 15,
+      "copyright": "℗ 2002 BMG Heritage",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "1970-11-01T08:00:00Z",
+      "primaryGenreName": "Weihnachten: Klassiker"
+    }
+  ]
+}

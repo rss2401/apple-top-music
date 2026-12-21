@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 316265,
+      "collectionId": 1537186680,
+      "trackId": 1537186681,
+      "artistName": "Kelly Clarkson",
+      "collectionName": "All I Want For Christmas Is You - Single",
+      "trackName": "All I Want For Christmas Is You",
+      "collectionCensoredName": "All I Want For Christmas Is You - Single",
+      "trackCensoredName": "All I Want For Christmas Is You",
+      "artistViewUrl": "https://music.apple.com/us/artist/kelly-clarkson/316265?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1537186680?i=1537186681&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1537186680?i=1537186681&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/6a/3c/406a3c3f-5d33-83e3-b99c-cb3b9b12fda1/mzaf_9580766832515516384.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/e4/dd/c0e4dd4f-ce75-071c-5e76-ac3a3096e601/075679800329.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/e4/dd/c0e4dd4f-ce75-071c-5e76-ac3a3096e601/075679800329.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/e4/dd/c0e4dd4f-ce75-071c-5e76-ac3a3096e601/075679800329.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2021-10-15T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 226793,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Holiday",
+      "isStreamable": true
+    }
+  ]
+}

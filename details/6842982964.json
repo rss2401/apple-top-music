@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 321946239,
+      "collectionId": 6842982964,
+      "amgArtistId": 2220172,
+      "artistName": "Haftbefehl",
+      "collectionName": "Licht",
+      "collectionCensoredName": "Licht",
+      "artistViewUrl": "https://music.apple.com/de/artist/haftbefehl/321946239?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/licht/6842982964?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c0/dd/adc0dd1f-79c5-a624-5f31-abf07fd78231/26UM1IM53167.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c0/dd/adc0dd1f-79c5-a624-5f31-abf07fd78231/26UM1IM53167.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 14,
+      "copyright": "Distributed by URBAN; ℗ 2026 Azzlackz",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

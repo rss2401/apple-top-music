@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 321946239,
+      "collectionId": 6842982882,
+      "amgArtistId": 2220172,
+      "artistName": "Haftbefehl",
+      "collectionName": "Gottlos",
+      "collectionCensoredName": "Gottlos",
+      "artistViewUrl": "https://music.apple.com/de/artist/haftbefehl/321946239?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/gottlos/6842982882?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/6c/10/456c1069-e5ba-e3d6-448d-6f939703011a/26UM1IM53166.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/6c/10/456c1069-e5ba-e3d6-448d-6f939703011a/26UM1IM53166.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 14,
+      "copyright": "Distributed by URBAN; ℗ 2026 Azzlackz",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

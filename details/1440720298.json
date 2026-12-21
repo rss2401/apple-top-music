@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 151566958,
+      "collectionId": 1440720298,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Deutsche Weihnachtslieder",
+      "collectionCensoredName": "Deutsche Weihnachtslieder",
+      "collectionViewUrl": "https://music.apple.com/de/album/deutsche-weihnachtslieder/1440720298?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d9/7c/33/d97c33d6-bd1d-e032-6633-23bb130e40f1/842474198346.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d9/7c/33/d97c33d6-bd1d-e032-6633-23bb130e40f1/842474198346.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 35,
+      "copyright": "℗ 2018 Warner Music Group - X5 Music Group",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2018-11-09T08:00:00Z",
+      "primaryGenreName": "Klassik"
+    }
+  ]
+}

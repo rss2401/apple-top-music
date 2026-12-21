@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 25687,
+      "collectionId": 1482951936,
+      "trackId": 1482952073,
+      "artistName": "Bing Crosby, David Bowie & London Symphony Orchestra",
+      "collectionName": "Bing at Christmas",
+      "trackName": "Peace On Earth / The Little Drummer Boy",
+      "collectionCensoredName": "Bing at Christmas",
+      "trackCensoredName": "Peace On Earth / The Little Drummer Boy",
+      "collectionArtistName": "Bing Crosby & London Symphony Orchestra",
+      "artistViewUrl": "https://music.apple.com/gb/artist/bing-crosby/25687?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/peace-on-earth-the-little-drummer-boy/1482951936?i=1482952073&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/peace-on-earth-the-little-drummer-boy/1482951936?i=1482952073&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/57/5f/a1575f3a-9d8c-bbed-8908-ffae625c88c7/mzaf_947946810759670945.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/01/7b/02017b4b-0ff6-9207-5e5c-800862c24a05/19UMGIM91545.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/01/7b/02017b4b-0ff6-9207-5e5c-800862c24a05/19UMGIM91545.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/01/7b/02017b4b-0ff6-9207-5e5c-800862c24a05/19UMGIM91545.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "trackPrice": 0.99,
+      "releaseDate": "2019-11-22T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 13,
+      "trackNumber": 10,
+      "trackTimeMillis": 159347,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas",
+      "isStreamable": true
+    }
+  ]
+}

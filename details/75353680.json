@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 74931253,
+      "collectionId": 75354662,
+      "trackId": 75353680,
+      "artistName": "B'z",
+      "collectionName": "FRIENDS",
+      "trackName": "いつかのメリークリスマス",
+      "collectionCensoredName": "FRIENDS",
+      "trackCensoredName": "いつかのメリークリスマス",
+      "artistViewUrl": "https://music.apple.com/jp/artist/bz/74931253?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/75354662?i=75353680&uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/75354662?i=75353680&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d0/b6/f8/d0b6f811-f6fe-5206-321e-500d852fbd3b/mzaf_11589793057081817859.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/68/57/a36857ca-c15d-001e-1fae-a6db10cd2274/BMCR-9015.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/68/57/a36857ca-c15d-001e-1fae-a6db10cd2274/BMCR-9015.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/68/57/a36857ca-c15d-001e-1fae-a6db10cd2274/BMCR-9015.jpg/100x100bb.jpg",
+      "collectionPrice": 1324,
+      "trackPrice": 255,
+      "releaseDate": "1992-12-09T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 8,
+      "trackNumber": 2,
+      "trackTimeMillis": 334319,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "ロック",
+      "isStreamable": true
+    }
+  ]
+}

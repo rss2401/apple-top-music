@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1880631993,
+      "collectionId": 1890501759,
+      "trackId": 1890501765,
+      "artistName": "TeddyBear",
+      "collectionName": "Chaussures Roses - Single",
+      "trackName": "Chaussures Roses",
+      "collectionCensoredName": "Chaussures Roses - Single",
+      "trackCensoredName": "Chaussures Roses",
+      "artistViewUrl": "https://music.apple.com/fr/artist/teddybear/1880631993?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/chaussures-roses/1890501759?i=1890501765&uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/album/chaussures-roses/1890501759?i=1890501765&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/0a/28/510a2858-570a-3460-8e33-a4ab6776f41e/mzaf_2774512251118329559.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/36/83/853683cc-0a8c-599c-cb6e-863feda0abc4/cover.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/36/83/853683cc-0a8c-599c-cb6e-863feda0abc4/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/36/83/853683cc-0a8c-599c-cb6e-863feda0abc4/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 1.49,
+      "trackPrice": 0.99,
+      "releaseDate": "2026-04-24T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 2,
+      "trackNumber": 1,
+      "trackTimeMillis": 201299,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

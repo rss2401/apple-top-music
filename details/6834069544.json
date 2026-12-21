@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1348100662,
+      "collectionId": 6834068848,
+      "trackId": 6834069544,
+      "artistName": "Yungeen Ace",
+      "collectionName": "The Last One",
+      "trackName": "Love You So Bad",
+      "collectionCensoredName": "The Last One",
+      "trackCensoredName": "Love You So Bad",
+      "artistViewUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/music-video/love-you-so-bad/6834069544?uo=4",
+      "trackViewUrl": "https://music.apple.com/us/music-video/love-you-so-bad/6834069544?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/e2/ee/ca/e2eeca00-b170-6e95-f1d3-8eabc2e23e33/mzvf_6238505622889822440.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/ca/d7/8fcad793-df05-922d-b1fa-f70ea947b833/808391415812_1_18.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/ca/d7/8fcad793-df05-922d-b1fa-f70ea947b833/808391415812_1_18.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/ca/d7/8fcad793-df05-922d-b1fa-f70ea947b833/808391415812_1_18.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 1.99,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 20,
+      "trackNumber": 18,
+      "trackTimeMillis": 173611,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Hip-Hop",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

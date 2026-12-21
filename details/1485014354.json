@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 16586443,
+      "collectionId": 1485014022,
+      "trackId": 1485014354,
+      "artistName": "John Legend",
+      "collectionName": "A Legendary Christmas: Deluxe Edition",
+      "trackName": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "collectionCensoredName": "A Legendary Christmas: Deluxe Edition",
+      "trackCensoredName": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "artistViewUrl": "https://music.apple.com/us/artist/john-legend/16586443?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/baby-its-cold-outside-feat-kelly-clarkson/1485014022?i=1485014354&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/a4/9f/e7a49f7e-83c7-0365-697d-b8c2ee2cc822/mzaf_3370531557375128431.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2018-10-26T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 18,
+      "trackNumber": 5,
+      "trackTimeMillis": 218920,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Christmas: Pop",
+      "isStreamable": true
+    }
+  ]
+}

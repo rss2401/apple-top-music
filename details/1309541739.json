@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 771239,
+      "collectionId": 1309541739,
+      "amgArtistId": 5236,
+      "artistName": "Chris Rea",
+      "collectionName": "The Works",
+      "collectionCensoredName": "The Works",
+      "artistViewUrl": "https://music.apple.com/gb/artist/chris-rea/771239?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/the-works/1309541739?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/100x100bb.jpg",
+      "collectionPrice": 14.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 54,
+      "copyright": "℗ 2007 Warner Music UK Ltd",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2007-11-10T08:00:00Z",
+      "primaryGenreName": "Adult Contemporary"
+    }
+  ]
+}

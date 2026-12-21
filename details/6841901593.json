@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1327415610,
+      "collectionId": 6841901593,
+      "artistName": "Matieu White & Maurane Voyer",
+      "collectionName": "LIÉS",
+      "collectionCensoredName": "LIÉS",
+      "artistViewUrl": "https://music.apple.com/fr/artist/matieu-white/1327415610?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/li%C3%A9s/6841901593?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/e2/cd/9ae2cd2f-d68b-f96f-3a9f-91f3297bdf21/3667007283941_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/e2/cd/9ae2cd2f-d68b-f96f-3a9f-91f3297bdf21/3667007283941_cover.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 11,
+      "copyright": "℗ 2026 2R RECORDS, Mauve",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

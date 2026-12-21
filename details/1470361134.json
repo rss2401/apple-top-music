@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 370571621,
+      "trackId": 1470361134,
+      "artistName": "PNL",
+      "trackName": "Deux frères",
+      "trackCensoredName": "Deux frères",
+      "artistViewUrl": "https://music.apple.com/fr/artist/pnl/370571621?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/deux-fr%C3%A8res/1470361134?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video123/v4/70/a0/17/70a01764-22d1-8b3a-4ec0-8fb2a5240be4/mzvf_2938788695954664363.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/be/1d/3f/be1d3fea-0c7f-1cd2-38f8-5927a950ed96/3615939610908_1_01.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/be/1d/3f/be1d3fea-0c7f-1cd2-38f8-5927a950ed96/3615939610908_1_01.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/be/1d/3f/be1d3fea-0c7f-1cd2-38f8-5927a950ed96/3615939610908_1_01.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2019-06-28T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackTimeMillis": 458900,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1168822104,
+      "collectionId": 6848881453,
+      "trackId": 6848881455,
+      "artistName": "YoungBoy Never Broke Again",
+      "collectionName": "Exit - Single",
+      "trackName": "Exit",
+      "collectionCensoredName": "Exit - Single",
+      "trackCensoredName": "Exit",
+      "artistViewUrl": "https://music.apple.com/us/artist/youngboy-never-broke-again/1168822104?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/exit/6848881453?i=6848881455&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/exit/6848881453?i=6848881455&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/db/fb/ccdbfb10-3930-9bff-15b7-a989b9c90a43/mzaf_6284721652898087976.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/da/11/74da1144-3d1a-6b2e-788d-67c7156077e7/196875112617.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/da/11/74da1144-3d1a-6b2e-788d-67c7156077e7/196875112617.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/da/11/74da1144-3d1a-6b2e-788d-67c7156077e7/196875112617.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-18T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 173937,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Hip-Hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

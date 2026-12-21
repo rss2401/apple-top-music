@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 278873078,
+      "trackId": 6846342170,
+      "artistName": "Bruno Mars & Zane Lowe",
+      "trackName": "Bruno Mars: The Zane Lowe Interview",
+      "trackCensoredName": "Bruno Mars: The Zane Lowe Interview",
+      "artistViewUrl": "https://music.apple.com/us/artist/bruno-mars/278873078?uo=4",
+      "trackViewUrl": "https://music.apple.com/us/music-video/bruno-mars-the-zane-lowe-interview/6846342170?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/8b/1f/ee8b1fa4-24f2-2489-8996-f063f353c44d/TN-MS-WW-Zane_BrunoMars_20261202-AUC_Episode.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/8b/1f/ee8b1fa4-24f2-2489-8996-f063f353c44d/TN-MS-WW-Zane_BrunoMars_20261202-AUC_Episode.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/8b/1f/ee8b1fa4-24f2-2489-8996-f063f353c44d/TN-MS-WW-Zane_BrunoMars_20261202-AUC_Episode.png/100x100bb.jpg",
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

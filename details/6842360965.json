@@ -1,0 +1,41 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1773011300,
+      "collectionId": 6842360819,
+      "trackId": 6842360965,
+      "artistName": "MADEINBEN10",
+      "collectionName": "RAPSTAR 2026 CAMP STAGE",
+      "trackName": "Venus -RAPSTAR 2026-",
+      "collectionCensoredName": "RAPSTAR 2026 CAMP STAGE",
+      "trackCensoredName": "Venus -RAPSTAR 2026-",
+      "collectionArtistId": 36270,
+      "collectionArtistName": "Various Artists",
+      "artistViewUrl": "https://music.apple.com/jp/artist/madeinben10/1773011300?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/venus-rapstar-2026/6842360819?i=6842360965&uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/album/venus-rapstar-2026/6842360819?i=6842360965&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/29/83/b32983fd-f43e-cc51-6ca9-b0541a94b142/mzaf_3282337843301706674.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4c/97/c64c9790-7623-90c1-9b93-afee237275e9/4550797230808_cover.png/100x100bb.jpg",
+      "collectionPrice": 2037,
+      "trackPrice": 255,
+      "releaseDate": "2026-12-20T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 8,
+      "trackNumber": 7,
+      "trackTimeMillis": 108706,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "ヒップホップ／ラップ",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

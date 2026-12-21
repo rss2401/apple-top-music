@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1469001881,
+      "collectionId": 6837159844,
+      "artistName": "Bialystocks",
+      "collectionName": "Savanna",
+      "collectionCensoredName": "Savanna",
+      "artistViewUrl": "https://music.apple.com/jp/artist/bialystocks/1469001881?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/savanna/6837159844?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/27/06/ed2706e2-3847-2ac0-bdc9-8729b5f13792/29976.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/27/06/ed2706e2-3847-2ac0-bdc9-8729b5f13792/29976.jpg/100x100bb.jpg",
+      "collectionPrice": 2241,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "℗ 2026 IRORI Records/PONY CANYON INC.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

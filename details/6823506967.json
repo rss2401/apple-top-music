@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1028904635,
+      "collectionId": 6823506967,
+      "artistName": "Cafe Music BGM channel",
+      "collectionName": "Christmas Jazz 2026",
+      "collectionCensoredName": "Christmas Jazz 2026",
+      "artistViewUrl": "https://music.apple.com/jp/artist/cafe-music-bgm-channel/1028904635?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/christmas-jazz-2026/6823506967?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 2444,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 45,
+      "copyright": "℗ 2026 BGMC Records",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-11-01T07:00:00Z",
+      "primaryGenreName": "スムースジャズ"
+    },
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1028904635,
+      "collectionId": 6823506967,
+      "artistName": "Cafe Music BGM Channel",
+      "collectionName": "Christmas Jazz 2026",
+      "collectionCensoredName": "Christmas Jazz 2026",
+      "artistViewUrl": "https://music.apple.com/de/artist/cafe-music-bgm-channel/1028904635?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/christmas-jazz-2026/6823506967?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 45,
+      "copyright": "℗ 2026 BGMC Records",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-11-01T07:00:00Z",
+      "primaryGenreName": "Smooth Jazz"
+    }
+  ]
+}

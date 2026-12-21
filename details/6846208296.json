@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1044990457,
+      "collectionId": 6846208296,
+      "artistName": "DIKKA & DJ Löwe",
+      "collectionName": "DJ Löwe's Dikker Weihnachtsmix (DJ Mix)",
+      "collectionCensoredName": "DJ Löwe's Dikker Weihnachtsmix (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/de/artist/dikka/1044990457?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/dj-l%C3%B6wes-dikker-weihnachtsmix-dj-mix/6846208296?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/6b/cd/0e6bcd17-38cc-8791-4cc9-3f35651e6c30/8990956b-d1e9-4bce-a81f-ee3685087b1f.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/6b/cd/0e6bcd17-38cc-8791-4cc9-3f35651e6c30/8990956b-d1e9-4bce-a81f-ee3685087b1f.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 25,
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "Musik für Kinder"
+    }
+  ]
+}

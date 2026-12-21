@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 194502100,
+      "collectionId": 6847771721,
+      "amgArtistId": 907901,
+      "artistName": "Feid & Álvaro Díaz",
+      "collectionName": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR - EP",
+      "collectionCensoredName": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR - EP",
+      "artistViewUrl": "https://music.apple.com/us/artist/feid/194502100?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/el-green-print-la-saga-disc-3-babyxxita-mor-ep/6847771721?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/d4/64/23d4642a-b0ad-54c0-7787-c10221989781/26UM1IM59696.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 5,
+      "copyright": "Universal Music Latino/ Grabaciones Los Poderosos; ℗ 2026 Grabaciones Los Poderosos, Distributed by UMG Recordings, Inc.",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "Urbano latino"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 215924347,
+      "trackId": 606191967,
+      "artistName": "SoulJa×中村舞子",
+      "trackName": "What's your name? collaboration with 壇蜜",
+      "trackCensoredName": "What's your name? collaboration with 壇蜜",
+      "artistViewUrl": "https://music.apple.com/jp/artist/soulja/215924347?uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/music-video/whats-your-name-collaboration-with-%E5%A3%87%E8%9C%9C/606191967?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video115/v4/8a/ce/4e/8ace4e1d-add5-3341-af9b-419a1a394bc9/mzvf_3799532751994468754.640x360.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video2/v4/05/70/a4/0570a441-2dbf-de7c-f35d-c58e6e7d01f6/ANTMB-10079749-PU001.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video2/v4/05/70/a4/0570a441-2dbf-de7c-f35d-c58e6e7d01f6/ANTMB-10079749-PU001.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video2/v4/05/70/a4/0570a441-2dbf-de7c-f35d-c58e6e7d01f6/ANTMB-10079749-PU001.jpg/100x100bb.jpg",
+      "collectionPrice": 407,
+      "trackPrice": 407,
+      "releaseDate": "2013-03-06T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 293327,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

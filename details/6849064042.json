@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1291892128,
+      "trackId": 6849064042,
+      "artistName": "OG Keemo",
+      "trackName": "Februar",
+      "trackCensoredName": "Februar",
+      "artistViewUrl": "https://music.apple.com/de/artist/og-keemo/1291892128?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/februar/6849064042?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/7d/e8/0e/7de80e15-e0fd-f5f8-74b4-09ed74c606a4/mzvf_13562303498233532822.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/14/de/f8/14def8b2-d822-b83e-7f19-d64ee11937cd/4066004989778_1760.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/14/de/f8/14def8b2-d822-b83e-7f19-d64ee11937cd/4066004989778_1760.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/14/de/f8/14def8b2-d822-b83e-7f19-d64ee11937cd/4066004989778_1760.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackTimeMillis": 170048,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop/Rap",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

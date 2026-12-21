@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1513363205,
+      "collectionId": 269730935,
+      "artistName": "Die Roten Rosen & Die Toten Hosen",
+      "collectionName": "Wir warten auf's Christkind (Deluxe - Edition mit Bonus-Tracks)",
+      "collectionCensoredName": "Wir warten auf's Christkind (Deluxe - Edition mit Bonus-Tracks)",
+      "artistViewUrl": "https://music.apple.com/de/artist/die-roten-rosen-die-toten-hosen/1513363205?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/wir-warten-aufs-christkind-deluxe-edition-mit-bonus-tracks/269730935?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/68/52/mzi.ensfjvxf.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/68/52/mzi.ensfjvxf.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 26,
+      "copyright": "℗ 2007 JKP GmbH & Co. KG",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2007-11-16T08:00:00Z",
+      "primaryGenreName": "Rock"
+    }
+  ]
+}

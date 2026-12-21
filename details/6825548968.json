@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 108717,
+      "collectionId": 6825548968,
+      "amgArtistId": 268784,
+      "artistName": "Gwen Stefani",
+      "collectionName": "You Make It Feel Like Christmas (Deluxe Edition – 2025)",
+      "collectionCensoredName": "You Make It Feel Like Christmas (Deluxe Edition – 2025)",
+      "artistViewUrl": "https://music.apple.com/de/artist/gwen-stefani/108717?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/you-make-it-feel-like-christmas-deluxe-edition-2025/6825548968?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/06/a0/6306a053-da26-9695-4922-10b2bddca8f7/25UM1IM70951.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/06/a0/6306a053-da26-9695-4922-10b2bddca8f7/25UM1IM70951.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 21,
+      "copyright": "℗ 2026 Interscope Records",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-10-30T07:00:00Z",
+      "primaryGenreName": "Musik zum Fest"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 41760704,
+      "collectionId": 6843855160,
+      "artistName": "王菲",
+      "collectionName": "是名王菲 - EP",
+      "collectionCensoredName": "是名王菲 - EP",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-ep/6843855160?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 8,
+      "copyright": "℗ KC Digital Ltd.",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

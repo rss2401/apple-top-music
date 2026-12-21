@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 73568,
+      "collectionId": 1766595012,
+      "amgArtistId": 6503,
+      "artistName": "Ella Fitzgerald",
+      "collectionName": "Ella Wishes You A Swinging Christmas (Deluxe Edition)",
+      "collectionCensoredName": "Ella Wishes You A Swinging Christmas (Deluxe Edition)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/ella-fitzgerald/73568?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/ella-wishes-you-a-swinging-christmas-deluxe-edition/1766595012?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/50/4d/cc504d1c-4865-b873-5206-753ca4af14b9/24UMGIM95932.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/50/4d/cc504d1c-4865-b873-5206-753ca4af14b9/24UMGIM95932.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 24,
+      "copyright": "A VERVE RECORDS / UME RELEASE; ℗ 2024 Verve Label Group, a Division of UMG Recordings, Inc.",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "1960-01-01T08:00:00Z",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

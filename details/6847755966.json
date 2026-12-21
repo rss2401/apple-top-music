@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1275690475,
+      "collectionId": 6847755966,
+      "amgArtistId": 3529771,
+      "artistName": "Fuerza Regida",
+      "collectionName": "Pisteando Con La Regida, Vol. 4",
+      "collectionCensoredName": "Pisteando Con La Regida, Vol. 4",
+      "artistViewUrl": "https://music.apple.com/us/artist/fuerza-regida/1275690475?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/pisteando-con-la-regida-vol-4/6847755966?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/31/c4/0331c42c-8c7b-6322-f652-38a125b66f83/196875106548.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 18,
+      "copyright": "℗ 2026 Street Mob Records",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-03T08:00:00Z",
+      "primaryGenreName": "Música Mexicana"
+    }
+  ]
+}

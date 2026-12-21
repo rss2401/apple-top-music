@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 20646,
+      "collectionId": 1439640317,
+      "trackId": 1439640622,
+      "artistName": "Dido",
+      "collectionName": "Christmas Hits",
+      "trackName": "Christmas Day",
+      "collectionCensoredName": "Christmas Hits",
+      "trackCensoredName": "Christmas Day",
+      "collectionArtistId": 80204262,
+      "collectionArtistName": "Verschiedene Interpret:innen",
+      "artistViewUrl": "https://music.apple.com/de/artist/dido/20646?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/christmas-day/1439640317?i=1439640622&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/christmas-day/1439640317?i=1439640622&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/14/00/621400a5-ad49-5845-0042-7dbafb4e3bae/mzaf_16557904803432796956.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+      "releaseDate": "2000-11-14T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 64,
+      "trackNumber": 27,
+      "trackTimeMillis": 242627,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Weihnachten: Pop",
+      "isStreamable": true
+    }
+  ]
+}

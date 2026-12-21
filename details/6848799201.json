@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 6840085179,
+      "trackId": 6848799201,
+      "artistName": "Staying Relevant & Florrie Bark",
+      "trackName": "Christmassy",
+      "trackCensoredName": "Christmassy",
+      "artistViewUrl": "https://music.apple.com/gb/artist/staying-relevant/6840085179?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/christmassy/6848799201?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/46/ab/e9/46abe99a-6555-0bd0-bc3a-b89d07a92bbb/mzvf_13056386023446171566.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b4/0e/fd/b40efdfe-f849-24ea-8380-54126d2b6a81/131906.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b4/0e/fd/b40efdfe-f849-24ea-8380-54126d2b6a81/131906.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b4/0e/fd/b40efdfe-f849-24ea-8380-54126d2b6a81/131906.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 234902,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

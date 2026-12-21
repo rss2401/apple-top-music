@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 490137239,
+      "collectionId": 6847149542,
+      "amgArtistId": 2800818,
+      "artistName": "Kontra K",
+      "collectionName": "Porzellan - THE CLASSIC",
+      "collectionCensoredName": "Porzellan - THE CLASSIC",
+      "artistViewUrl": "https://music.apple.com/de/artist/kontra-k/490137239?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/porzellan-the-classic/6847149542?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/e7/73/8ae773d1-d68b-0699-1307-21e1c1a20c81/26UM1IM58386.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/e7/73/8ae773d1-d68b-0699-1307-21e1c1a20c81/26UM1IM58386.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 5.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 7,
+      "copyright": "Distributed by Vertigo Berlin; ℗ 2026 Letzte Wölfe",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-17T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 816147,
+      "collectionId": 6835399578,
+      "amgArtistId": 27470,
+      "artistName": "The Choir of King's College, Cambridge",
+      "collectionName": "26 Christmas Carols from King's",
+      "collectionCensoredName": "26 Christmas Carols from King's",
+      "artistViewUrl": "https://music.apple.com/gb/artist/the-choir-of-kings-college-cambridge/816147?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/26-christmas-carols-from-kings/6835399578?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/ef/97/ebef97fb-bc5f-d893-9322-bf5b9c01171d/26UM1IM40848.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/ef/97/ebef97fb-bc5f-d893-9322-bf5b9c01171d/26UM1IM40848.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 26,
+      "copyright": "A Decca Classics Release; This Compilation ℗ 2026 Universal Music Operations Limited",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

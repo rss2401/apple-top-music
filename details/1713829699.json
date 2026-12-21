@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 99320,
+      "trackId": 1713829699,
+      "artistName": "Brenda Lee",
+      "trackName": "Rockin’ Around the Christmas Tree",
+      "trackCensoredName": "Rockin’ Around the Christmas Tree",
+      "artistViewUrl": "https://music.apple.com/gb/artist/brenda-lee/99320?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/rockin-around-the-christmas-tree/1713829699?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/68/13/e3/6813e394-4989-88e4-f1d8-d2c1bd2f65cc/mzvf_11316456949580111808.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/bf/d9/aebfd9ac-21b6-925f-4d0d-66fdb5e25fdf/23UM1IM14797.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/bf/d9/aebfd9ac-21b6-925f-4d0d-66fdb5e25fdf/23UM1IM14797.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/bf/d9/aebfd9ac-21b6-925f-4d0d-66fdb5e25fdf/23UM1IM14797.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2023-11-03T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 128803,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

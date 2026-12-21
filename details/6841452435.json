@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 393482806,
+      "collectionId": 6841452435,
+      "artistName": "二宮和也",
+      "collectionName": "Me Then / Who I am",
+      "collectionCensoredName": "Me Then / Who I am",
+      "artistViewUrl": "https://music.apple.com/jp/artist/%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F/393482806?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/me-then-who-i-am/6841452435?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/0b/35/520b35f9-f2bd-d878-170d-6f1e0b0e2879/4517331102441.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/0b/35/520b35f9-f2bd-d878-170d-6f1e0b0e2879/4517331102441.jpg/100x100bb.jpg",
+      "collectionPrice": 2139,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "℗ 2025(9),2026(1-8) office nino Co., Ltd.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

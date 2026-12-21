@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 137938148,
+      "collectionId": 1490822198,
+      "amgArtistId": 320443,
+      "artistName": "陈奕迅",
+      "collectionName": "H3M (Remastered 2019)",
+      "collectionCensoredName": "H3M (Remastered 2019)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/h3m-remastered-2019/1490822198?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/23/44/45/23444597-a9a1-b288-f6f4-249a454a105f/19UM1IM04341.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/23/44/45/23444597-a9a1-b288-f6f4-249a454a105f/19UM1IM04341.rgb.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 10,
+      "copyright": "℗ 2009 Cinepoly Records Co. Ltd.",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2009-03-23T07:00:00Z",
+      "primaryGenreName": "粤语流行"
+    }
+  ]
+}

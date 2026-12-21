@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 369227516,
+      "collectionId": 6845429731,
+      "artistName": "郁可唯",
+      "collectionName": "平原",
+      "collectionCensoredName": "平原",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E9%83%81%E5%8F%AF%E5%94%AF/369227516?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E5%B9%B3%E5%8E%9F/6845429731?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4a/68/414a68e1-7e7e-28ba-6a43-b082061d6d3e/4711280337286.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4a/68/414a68e1-7e7e-28ba-6a43-b082061d6d3e/4711280337286.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 10,
+      "copyright": "℗ 2026 HIM International Music Inc.",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

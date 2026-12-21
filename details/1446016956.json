@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 137938148,
+      "collectionId": 1446016948,
+      "trackId": 1446016956,
+      "artistName": "陈奕迅",
+      "collectionName": "Time Flies",
+      "trackName": "一丝不挂",
+      "collectionCensoredName": "Time Flies",
+      "trackCensoredName": "一丝不挂",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/%E4%B8%80%E4%B8%9D%E4%B8%8D%E6%8C%82/1446016956?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/%E4%B8%80%E4%B8%9D%E4%B8%8D%E6%8C%82/1446016956?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/61/e6/de/61e6de9b-2c64-b4a2-3a5a-36e572ddf184/dj.jwidvkok.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/61/e6/de/61e6de9b-2c64-b4a2-3a5a-36e572ddf184/dj.jwidvkok.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video6/v4/61/e6/de/61e6de9b-2c64-b4a2-3a5a-36e572ddf184/dj.jwidvkok.jpg/100x100bb.jpg",
+      "releaseDate": "2010-03-22T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 4,
+      "trackNumber": 2,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "国际流行"
+    }
+  ]
+}

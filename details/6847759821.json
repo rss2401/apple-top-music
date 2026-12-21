@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1475275447,
+      "collectionId": 6847759821,
+      "amgArtistId": 3588849,
+      "artistName": "Mariah the Scientist",
+      "collectionName": "HEARTS SOLD SEPARATELY (LIVE)",
+      "collectionCensoredName": "HEARTS SOLD SEPARATELY (LIVE)",
+      "artistViewUrl": "https://music.apple.com/us/artist/mariah-the-scientist/1475275447?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/hearts-sold-separately-live/6847759821?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/d9/78/ddd9786c-12ee-941d-83f2-d43cab837e5f/196874831205.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/d9/78/ddd9786c-12ee-941d-83f2-d43cab837e5f/196874831205.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 20,
+      "copyright": "℗ 2025, 2026 Buckles Laboratories, LLC under exclusive license to Epic Records, a division of Sony Music Entertainment",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "primaryGenreName": "R&B/Soul"
+    }
+  ]
+}

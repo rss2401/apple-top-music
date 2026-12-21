@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 462599,
+      "collectionId": 1445815217,
+      "trackId": 1445815380,
+      "artistName": "Johnny Mathis",
+      "collectionName": "I Only Have Eyes For You",
+      "trackName": "When a Child Is Born",
+      "collectionCensoredName": "I Only Have Eyes For You",
+      "trackCensoredName": "When a Child Is Born",
+      "artistViewUrl": "https://music.apple.com/gb/artist/johnny-mathis/462599?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/when-a-child-is-born/1445815217?i=1445815380&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/when-a-child-is-born/1445815217?i=1445815380&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/03/97/bf0397d5-9bae-a9f9-bd0a-934db3b1639e/mzaf_7519815368607975118.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9b/72/9b/9b729b02-f8d2-ee9e-7332-30fab343c3c1/886446222493.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9b/72/9b/9b729b02-f8d2-ee9e-7332-30fab343c3c1/886446222493.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9b/72/9b/9b729b02-f8d2-ee9e-7332-30fab343c3c1/886446222493.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1976-05-10T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 10,
+      "trackNumber": 10,
+      "trackTimeMillis": 223255,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas: Pop",
+      "isStreamable": true
+    }
+  ]
+}

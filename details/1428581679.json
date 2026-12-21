@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 4416594,
+      "collectionId": 1428571018,
+      "trackId": 1428581679,
+      "artistName": "John Lennon & Yoko Ono",
+      "collectionName": "Imagine (The Ultimate Collection)",
+      "trackName": "Happy Xmas (War Is Over) [feat. The Harlem Community Choir] [Alternate Mix]",
+      "collectionCensoredName": "Imagine (The Ultimate Collection)",
+      "trackCensoredName": "Happy Xmas (War Is Over) [feat. The Harlem Community Choir] [Alternate Mix]",
+      "collectionArtistName": "John Lennon",
+      "artistViewUrl": "https://music.apple.com/gb/artist/john-lennon/4416594?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/happy-xmas-war-is-over-feat-the-harlem-community/1428571018?i=1428581679&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/happy-xmas-war-is-over-feat-the-harlem-community/1428571018?i=1428581679&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/84/5b/60845b48-890e-18c2-f1c3-19aaf755c781/mzaf_5298519644876924778.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/d8/a9/51d8a94b-311b-db29-af0e-44dff1351b48/18UMGIM51037.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/d8/a9/51d8a94b-311b-db29-af0e-44dff1351b48/18UMGIM51037.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/d8/a9/51d8a94b-311b-db29-af0e-44dff1351b48/18UMGIM51037.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 24.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1971-09-09T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 4,
+      "discNumber": 2,
+      "trackCount": 20,
+      "trackNumber": 20,
+      "trackTimeMillis": 203053,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas",
+      "isStreamable": true
+    }
+  ]
+}

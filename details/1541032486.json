@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 567487911,
+      "collectionId": 1541032483,
+      "trackId": 1541032486,
+      "artistName": "Ella Henderson & AJ Mitchell",
+      "collectionName": "Blame It On The Mistletoe - Single",
+      "trackName": "Blame It On The Mistletoe",
+      "collectionCensoredName": "Blame It On The Mistletoe - Single",
+      "trackCensoredName": "Blame It On The Mistletoe",
+      "artistViewUrl": "https://music.apple.com/de/artist/ella-henderson/567487911?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/blame-it-on-the-mistletoe/1541032483?i=1541032486&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/blame-it-on-the-mistletoe/1541032483?i=1541032486&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d5/11/27/d511276f-a880-4ff3-cd6b-d2272b8f502e/mzaf_11599016369737888074.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/06/77/71067765-4920-aece-98de-9a914a72e7f3/190295065676.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/06/77/71067765-4920-aece-98de-9a914a72e7f3/190295065676.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/06/77/71067765-4920-aece-98de-9a914a72e7f3/190295065676.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2020-12-04T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 185739,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}
