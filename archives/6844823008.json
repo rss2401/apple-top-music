@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 69,
+      "artistName": "Patti蔡宥绮",
+      "id": "6844823008",
+      "name": "始终年轻",
+      "releaseDate": "2026-12-25",
+      "kind": "albums",
+      "artistId": "1597714972",
+      "artistUrl": "https://music.apple.com/cn/artist/patti%E8%94%A1%E5%AE%A5%E7%BB%AE/1597714972",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/67/3d/5e673d37-e73e-ecc1-e710-6cf9ef18938a/4710149728548_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "音乐",
+          "url": "https://itunes.apple.com/cn/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "国际流行",
+          "url": "https://itunes.apple.com/cn/genre/id14"
+        }
+      ],
+      "url": "https://music.apple.com/cn/album/%E5%A7%8B%E7%B5%82%E5%B9%B4%E8%BC%95/6844823008"
+    }
+  ]
+}

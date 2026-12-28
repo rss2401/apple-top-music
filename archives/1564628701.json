@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 93,
+      "artistName": "Sons De Pluie",
+      "id": "1564628701",
+      "name": "Pluie et Orage",
+      "releaseDate": "2021-04-15",
+      "kind": "albums",
+      "artistId": "1560435334",
+      "artistUrl": "https://music.apple.com/fr/artist/sons-de-pluie/1560435334",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/41/81/9d4181b3-0acb-8722-db11-af0f7baf5705/195999948522.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/pluie-et-orage/1564628701"
+    }
+  ]
+}

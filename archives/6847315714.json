@@ -1,0 +1,107 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 25,
+      "artistName": "Calvin Harris",
+      "id": "6847315714",
+      "name": "Head Trip (DJ Mix)",
+      "releaseDate": "2026-10-11",
+      "kind": "albums",
+      "artistId": "201955086",
+      "artistUrl": "https://music.apple.com/de/artist/calvin-harris/201955086",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ca/00/a4ca0017-90fc-b06a-1535-af5d862cfe46/44b80510-f512-40b2-a366-4941e8c515e8.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/de/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/head-trip-dj-mix/6847315714"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 85,
+      "artistName": "Calvin Harris",
+      "id": "6847315714",
+      "name": "Head Trip (DJ Mix)",
+      "releaseDate": "2026-10-11",
+      "kind": "albums",
+      "artistId": "201955086",
+      "artistUrl": "https://music.apple.com/fr/artist/calvin-harris/201955086",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ca/00/a4ca0017-90fc-b06a-1535-af5d862cfe46/44b80510-f512-40b2-a366-4941e8c515e8.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/fr/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Électronique",
+          "url": "https://itunes.apple.com/fr/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/head-trip-dj-mix/6847315714"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 15,
+      "artistName": "Calvin Harris",
+      "id": "6847315714",
+      "name": "Head Trip (DJ Mix)",
+      "releaseDate": "2026-10-11",
+      "kind": "albums",
+      "artistId": "201955086",
+      "artistUrl": "https://music.apple.com/gb/artist/calvin-harris/201955086",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ca/00/a4ca0017-90fc-b06a-1535-af5d862cfe46/44b80510-f512-40b2-a366-4941e8c515e8.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/gb/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/head-trip-dj-mix/6847315714"
+    }
+  ]
+}

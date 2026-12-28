@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 63,
+      "artistName": "Gazo & Freeze Corleone",
+      "id": "6850836922",
+      "name": "PALANTIR",
+      "releaseDate": "2026-12-23",
+      "kind": "music-videos",
+      "artistId": "1039356043",
+      "artistUrl": "https://music.apple.com/fr/artist/gazo/1039356043",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/40/7a/28/407a28fd-0994-fb0b-17d5-f2b985d3c958/ticket.oabbmjma.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/palantir/6850836922"
+    }
+  ]
+}

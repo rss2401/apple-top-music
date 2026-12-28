@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 92,
+      "artistName": "Kelly Clarkson",
+      "id": "1587397214",
+      "name": "Christmas Isn't Canceled (Just You) [Lyric Video]",
+      "releaseDate": "2021-09-23",
+      "kind": "music-videos",
+      "artistId": "316265",
+      "artistUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/98/cc/cb/98cccb45-80c9-f913-1446-64e752caf9df/USATV2103380.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/christmas-isnt-canceled-just-you-lyric-video/1587397214"
+    }
+  ]
+}

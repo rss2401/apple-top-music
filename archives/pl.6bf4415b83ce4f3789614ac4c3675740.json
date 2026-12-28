@@ -1,5 +1,5 @@
 {
-  "resultCount": 14,
+  "resultCount": 15,
   "results": [
     {
       "month": "202607",
@@ -149,11 +149,11 @@
       "country": "de",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 45,
+      "rank": 40,
       "id": "pl.6bf4415b83ce4f3789614ac4c3675740",
       "name": "danceXL",
       "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7e/b6/72/7eb6728d-65c1-d97b-246b-2ddc08f4fe11/03f6c02d-4e41-459a-822b-d93162e93b31.png/100x100SC.DN02.jpg?l=de-DE",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/100x100SC.DN02.jpg?l=de-DE",
       "genres": [],
       "url": "https://music.apple.com/de/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740"
     },
@@ -162,11 +162,11 @@
       "country": "fr",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 72,
+      "rank": 94,
       "id": "pl.6bf4415b83ce4f3789614ac4c3675740",
       "name": "danceXL",
       "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7e/b6/72/7eb6728d-65c1-d97b-246b-2ddc08f4fe11/03f6c02d-4e41-459a-822b-d93162e93b31.png/100x100SC.DN02.jpg?l=fr-FR",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/100x100SC.DN02.jpg?l=fr-FR",
       "genres": [],
       "url": "https://music.apple.com/fr/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740"
     },
@@ -175,13 +175,26 @@
       "country": "gb",
       "mediaType": "music",
       "feed": "top-playlists",
-      "rank": 9,
+      "rank": 13,
       "id": "pl.6bf4415b83ce4f3789614ac4c3675740",
       "name": "danceXL",
       "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7e/b6/72/7eb6728d-65c1-d97b-246b-2ddc08f4fe11/03f6c02d-4e41-459a-822b-d93162e93b31.png/100x100SC.DN02.jpg?l=en-GB",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/100x100SC.DN02.jpg?l=en-GB",
       "genres": [],
       "url": "https://music.apple.com/gb/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 100,
+      "id": "pl.6bf4415b83ce4f3789614ac4c3675740",
+      "name": "danceXL",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/b2/89/f3b289b0-211c-277e-73d7-4f6d053ff416/327dbbef-2912-4ec7-ba31-32bc72784c3d.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740"
     }
   ]
 }

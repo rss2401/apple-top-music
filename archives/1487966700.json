@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 89,
+      "artistName": "Bing Crosby",
+      "id": "1487966700",
+      "name": "White Christmas",
+      "releaseDate": "2019-11-15",
+      "kind": "music-videos",
+      "artistId": "25687",
+      "artistUrl": "https://music.apple.com/gb/artist/bing-crosby/25687",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/ed/6d/79/ed6d794b-c175-88d3-8df5-7801dcb9f871/19UMGIM99388.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/white-christmas/1487966700"
+    }
+  ]
+}

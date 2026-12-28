@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 61,
+      "artistName": "Jonas Brothers",
+      "id": "1490641634",
+      "name": "Like It's Christmas (Lyric Video)",
+      "releaseDate": "2019-12-06",
+      "kind": "music-videos",
+      "artistId": "114342891",
+      "artistUrl": "https://music.apple.com/gb/artist/jonas-brothers/114342891",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d1/52/4e/d1524eb1-afe8-d9d7-d3a6-903f107a592a/19UM1IM08750.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/like-its-christmas-lyric-video/1490641634"
+    }
+  ]
+}

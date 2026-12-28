@@ -467,121 +467,121 @@
   {
     "Name": "cn_music_top-albums.json",
     "RelativePath": "rankings/202612/cn_music_top-albums.json",
-    "Length": 91881
+    "Length": 91513
   },
   {
     "Name": "cn_music_top-music-videos.json",
     "RelativePath": "rankings/202612/cn_music_top-music-videos.json",
-    "Length": 67254
+    "Length": 67467
   },
   {
     "Name": "cn_music_top-playlists.json",
     "RelativePath": "rankings/202612/cn_music_top-playlists.json",
-    "Length": 51119
+    "Length": 51318
   },
   {
     "Name": "cn_music_top-songs.json",
     "RelativePath": "rankings/202612/cn_music_top-songs.json",
-    "Length": 90222
+    "Length": 90455
   },
   {
     "Name": "de_music_top-albums.json",
     "RelativePath": "rankings/202612/de_music_top-albums.json",
-    "Length": 90160
+    "Length": 91963
   },
   {
     "Name": "de_music_top-music-videos.json",
     "RelativePath": "rankings/202612/de_music_top-music-videos.json",
-    "Length": 68112
+    "Length": 67996
   },
   {
     "Name": "de_music_top-playlists.json",
     "RelativePath": "rankings/202612/de_music_top-playlists.json",
-    "Length": 47140
+    "Length": 47204
   },
   {
     "Name": "de_music_top-songs.json",
     "RelativePath": "rankings/202612/de_music_top-songs.json",
-    "Length": 82678
+    "Length": 85157
   },
   {
     "Name": "fr_music_top-albums.json",
     "RelativePath": "rankings/202612/fr_music_top-albums.json",
-    "Length": 90967
+    "Length": 90814
   },
   {
     "Name": "fr_music_top-music-videos.json",
     "RelativePath": "rankings/202612/fr_music_top-music-videos.json",
-    "Length": 67576
+    "Length": 67453
   },
   {
     "Name": "fr_music_top-playlists.json",
     "RelativePath": "rankings/202612/fr_music_top-playlists.json",
-    "Length": 48093
+    "Length": 48099
   },
   {
     "Name": "fr_music_top-songs.json",
     "RelativePath": "rankings/202612/fr_music_top-songs.json",
-    "Length": 90191
+    "Length": 89538
   },
   {
     "Name": "gb_music_top-albums.json",
     "RelativePath": "rankings/202612/gb_music_top-albums.json",
-    "Length": 90007
+    "Length": 91968
   },
   {
     "Name": "gb_music_top-music-videos.json",
     "RelativePath": "rankings/202612/gb_music_top-music-videos.json",
-    "Length": 65316
+    "Length": 65716
   },
   {
     "Name": "gb_music_top-playlists.json",
     "RelativePath": "rankings/202612/gb_music_top-playlists.json",
-    "Length": 47863
+    "Length": 48210
   },
   {
     "Name": "gb_music_top-songs.json",
     "RelativePath": "rankings/202612/gb_music_top-songs.json",
-    "Length": 84501
+    "Length": 86312
   },
   {
     "Name": "jp_music_top-albums.json",
     "RelativePath": "rankings/202612/jp_music_top-albums.json",
-    "Length": 93386
+    "Length": 93774
   },
   {
     "Name": "jp_music_top-music-videos.json",
     "RelativePath": "rankings/202612/jp_music_top-music-videos.json",
-    "Length": 69380
+    "Length": 69896
   },
   {
     "Name": "jp_music_top-playlists.json",
     "RelativePath": "rankings/202612/jp_music_top-playlists.json",
-    "Length": 54691
+    "Length": 54715
   },
   {
     "Name": "jp_music_top-songs.json",
     "RelativePath": "rankings/202612/jp_music_top-songs.json",
-    "Length": 92866
+    "Length": 92116
   },
   {
     "Name": "us_music_top-albums.json",
     "RelativePath": "rankings/202612/us_music_top-albums.json",
-    "Length": 92352
+    "Length": 92518
   },
   {
     "Name": "us_music_top-music-videos.json",
     "RelativePath": "rankings/202612/us_music_top-music-videos.json",
-    "Length": 66684
+    "Length": 66502
   },
   {
     "Name": "us_music_top-playlists.json",
     "RelativePath": "rankings/202612/us_music_top-playlists.json",
-    "Length": 47180
+    "Length": 47707
   },
   {
     "Name": "us_music_top-songs.json",
     "RelativePath": "rankings/202612/us_music_top-songs.json",
-    "Length": 90643
+    "Length": 91011
   }
 ]

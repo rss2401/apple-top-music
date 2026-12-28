@@ -1,0 +1,37 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 74,
+      "artistName": "Various Artists",
+      "id": "6849839898",
+      "name": "Tee Shyne presents 裏RAPSTAR 2026",
+      "releaseDate": "2026-12-23",
+      "kind": "albums",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/a6/ad/8da6adcf-b6ee-e8e1-b93f-1dee539c61b0/4550797921928_cover.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "ヒップホップ／ラップ",
+          "url": "https://itunes.apple.com/jp/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        },
+        {
+          "genreId": "27",
+          "name": "J-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id27"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/tee-shyne-presents-ura-rapstar-2026/6849839898"
+    }
+  ]
+}

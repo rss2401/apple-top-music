@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 63,
+      "id": "pl.f04ae0619fdc4976ac9ff91796536841",
+      "name": "はじめての アイナ・ジ・エンド",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/64/2b/28/642b2837-9f91-1a71-c0b0-00784237bcdf/ami-identity-002b79a6d57f03f0f82ef28ae86e3e8b-2026-04-01T11-00-08.620Z_cropped.png/100x100SC.FPESS05.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E3%82%A2%E3%82%A4%E3%83%8A-%E3%82%B8-%E3%82%A8%E3%83%B3%E3%83%89/pl.f04ae0619fdc4976ac9ff91796536841"
+    }
+  ]
+}

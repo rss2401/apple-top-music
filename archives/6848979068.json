@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 71,
+      "artistName": "Baby Keem",
+      "id": "6848979068",
+      "name": "lost souls (Apple Music Live)",
+      "releaseDate": "2026-12-18",
+      "kind": "music-videos",
+      "artistId": "1413572916",
+      "artistUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f9/71/bd/f971bd52-b868-0f29-23fe-26a87895d8ad/1968751155330131.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "嘻哈/说唱"
+        }
+      ],
+      "url": "https://music.apple.com/cn/music-video/lost-souls-apple-music-live/6848979068"
+    }
+  ]
+}

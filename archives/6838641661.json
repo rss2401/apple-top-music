@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 12,
+      "artistName": "BE:FIRST",
+      "id": "6838641661",
+      "name": "BE:FIRST Stadium Live 2026 We are the \"BE:ST\"",
+      "releaseDate": "2026-09-30",
+      "kind": "albums",
+      "artistId": "1579021180",
+      "artistUrl": "https://music.apple.com/jp/artist/be-first/1579021180",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/16/e7/2416e7af-421a-1354-1681-1bc1242055bd/ANTCD-A0000021476.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "27",
+          "name": "J-Pop",
+          "url": "https://itunes.apple.com/jp/genre/id27"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/be-first-stadium-live-2026-we-are-the-be-st/6838641661"
+    }
+  ]
+}

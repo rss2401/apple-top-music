@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 99,
+      "artistName": "Perrie",
+      "id": "1780337319",
+      "name": "Christmas Magic",
+      "releaseDate": "2024-11-18",
+      "kind": "music-videos",
+      "artistId": "1729865272",
+      "artistUrl": "https://music.apple.com/gb/artist/perrie/1729865272",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/83/49/5c/83495cab-a37f-a090-9eea-c5570555f6f7/1968726279920101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/christmas-magic/1780337319"
+    }
+  ]
+}

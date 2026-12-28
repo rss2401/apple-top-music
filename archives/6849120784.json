@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 63,
+      "artistName": "Bonez MC, RAF Camora & Maxwell",
+      "id": "6849120784",
+      "name": "CHAMPIONS",
+      "releaseDate": "2026-12-20",
+      "kind": "songs",
+      "artistId": "445782702",
+      "artistUrl": "https://music.apple.com/de/artist/bonez-mc/445782702",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/02/d4/b502d400-e7bf-e58e-c612-7bf5c9ac7253/26UM1IM60872.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/champions/6849120781?i=6849120784"
+    }
+  ]
+}

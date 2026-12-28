@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 99,
+      "artistName": "Relax α Wave",
+      "id": "1436940101",
+      "name": "ゆったり癒しのサロンBGM",
+      "releaseDate": "2018-09-24",
+      "kind": "albums",
+      "artistId": "923192068",
+      "artistUrl": "https://music.apple.com/jp/artist/relax-%CE%B1-wave/923192068",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/32/9c/df/329cdf4b-cf77-556b-42ec-84359702b849/859754469812_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/%E3%82%86%E3%81%A3%E3%81%9F%E3%82%8A%E7%99%92%E3%81%97%E3%81%AE%E3%82%B5%E3%83%AD%E3%83%B3bgm/1436940101"
+    }
+  ]
+}

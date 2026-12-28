@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 99,
+      "artistName": "North Node",
+      "id": "6817811187",
+      "name": "Moonstone",
+      "releaseDate": "2026-10-26",
+      "kind": "songs",
+      "artistId": "1763234087",
+      "artistUrl": "https://music.apple.com/gb/artist/north-node/1763234087",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/52/f7/b252f739-3ab9-41bd-d579-174d9d79726c/5059449465005.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/gb/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/moonstone/6817811006?i=6817811187"
+    }
+  ]
+}

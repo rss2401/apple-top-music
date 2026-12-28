@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 78,
+      "artistName": "TIF",
+      "id": "6823775832",
+      "name": "PEACE & LOVE",
+      "releaseDate": "2026-10-07",
+      "kind": "music-videos",
+      "artistId": "1489812168",
+      "artistUrl": "https://music.apple.com/fr/artist/tif/1489812168",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/87/de/8087de2f-5298-7168-5fc8-10d36ce6a01e/FREOI2600321.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/peace-love/6823775832"
+    }
+  ]
+}

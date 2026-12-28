@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 75,
+      "artistName": "アイナ・ジ・エンド",
+      "id": "1891292557",
+      "name": "革命道中 - On The Way",
+      "releaseDate": "2025-07-03",
+      "kind": "music-videos",
+      "artistId": "991663287",
+      "artistUrl": "https://music.apple.com/jp/artist/%E3%82%A2%E3%82%A4%E3%83%8A-%E3%82%B8-%E3%82%A8%E3%83%B3%E3%83%89/991663287",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/17/2b/ee172b09-4ada-b2ab-e34d-b72e84f4abc5/Kakumei_retake.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "J-Pop"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/%E9%9D%A9%E5%91%BD%E9%81%93%E4%B8%AD-on-the-way/1891292557"
+    }
+  ]
+}

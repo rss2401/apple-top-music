@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 15,
+      "artistName": "A-Lin",
+      "id": "6842391930",
+      "name": "你",
+      "releaseDate": "2026-12-22",
+      "kind": "albums",
+      "artistId": "370412270",
+      "artistUrl": "https://music.apple.com/cn/artist/a-lin/370412270",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/5d/a3/775da335-6e92-09be-be4a-fdd3321ee341/196875041818.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "音乐",
+          "url": "https://itunes.apple.com/cn/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "国际流行",
+          "url": "https://itunes.apple.com/cn/genre/id14"
+        }
+      ],
+      "url": "https://music.apple.com/cn/album/you/6842391930"
+    }
+  ]
+}

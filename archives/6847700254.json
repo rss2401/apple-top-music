@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 77,
+      "artistName": "l'Allemand",
+      "id": "6847700254",
+      "name": "Le Deutch, Vol. 2",
+      "releaseDate": "2026-12-25",
+      "kind": "albums",
+      "artistId": "1264648076",
+      "artistUrl": "https://music.apple.com/fr/artist/lallemand/1264648076",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/a7/62/c5a762d6-3ca0-8e68-a7c9-bde9e857fa06/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/le-deutch-vol-2/6847700254"
+    }
+  ]
+}

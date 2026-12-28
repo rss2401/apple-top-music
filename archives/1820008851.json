@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 99,
+      "artistName": "KATSEYE",
+      "id": "1820008851",
+      "name": "Gnarly (Choreography Version)",
+      "releaseDate": "2025-06-11",
+      "kind": "music-videos",
+      "artistId": "1754284416",
+      "artistUrl": "https://music.apple.com/de/artist/katseye/1754284416",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/c0/6b/54c06be7-1507-b46f-0faa-72c47ba21171/25UMGIM57650.crop.jpg/100x60mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/gnarly-choreography-version/1820008851"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 58,
+      "artistName": "Mauvais Djo & IDS",
+      "id": "6848075768",
+      "name": "Papa Noël (4 Pt. 2)",
+      "releaseDate": "2026-12-24",
+      "kind": "songs",
+      "artistId": "1590123413",
+      "artistUrl": "https://music.apple.com/fr/artist/mauvais-djo/1590123413",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/10/3a/c7103a59-30bc-b4f3-0bb3-caa84256c83b/26UM1IM08423.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/papa-no%C3%ABl-4-pt-2/6848075766?i=6848075768"
+    }
+  ]
+}

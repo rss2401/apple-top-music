@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 82,
+      "artistName": "Shaggy",
+      "id": "1711894753",
+      "name": "Holiday in Jamaica (feat. Ne-Yo & DING DONG)",
+      "releaseDate": "2020-11-20",
+      "kind": "music-videos",
+      "artistId": "68616",
+      "artistUrl": "https://music.apple.com/gb/artist/shaggy/68616",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/1d/f0/91/1df09192-8c93-062e-486b-e96e27338ab0/4050538660142_1920.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Reggae"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/holiday-in-jamaica-feat-ne-yo-ding-dong/1711894753"
+    }
+  ]
+}

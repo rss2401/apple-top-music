@@ -1,0 +1,89 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 36,
+      "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+      "id": "6846832610",
+      "name": "New Year’s Eve 2027: Soulection (Trailer)",
+      "releaseDate": "2026-12-15",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/de/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/new-years-eve-2027-soulection-trailer/6846832610"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 30,
+      "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+      "id": "6846832610",
+      "name": "New Year’s Eve 2027: Soulection (Trailer)",
+      "releaseDate": "2026-12-15",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/fr/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/new-years-eve-2027-soulection-trailer/6846832610"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 30,
+      "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+      "id": "6846832610",
+      "name": "New Year’s Eve 2027: Soulection (Trailer)",
+      "releaseDate": "2026-12-15",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/gb/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/new-years-eve-2027-soulection-trailer/6846832610"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 81,
+      "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+      "id": "6846832610",
+      "name": "New Year’s Eve 2027: Soulection (Trailer)",
+      "releaseDate": "2026-12-15",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/us/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/new-years-eve-2027-soulection-trailer/6846832610"
+    }
+  ]
+}

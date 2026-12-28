@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 100,
+      "artistName": "Gazo & Freeze Corleone",
+      "id": "6832519406",
+      "name": "PALANTIR",
+      "releaseDate": "2026-12-25",
+      "kind": "songs",
+      "artistId": "1039356043",
+      "artistUrl": "https://music.apple.com/fr/artist/gazo/1039356043",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/palantir/6832519088?i=6832519406"
+    }
+  ]
+}

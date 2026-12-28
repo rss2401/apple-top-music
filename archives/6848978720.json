@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 39,
+      "artistName": "Baby Keem",
+      "id": "6848978720",
+      "name": "STATS (Apple Music Live)",
+      "releaseDate": "2026-12-18",
+      "kind": "music-videos",
+      "artistId": "1413572916",
+      "artistUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2c/de/bc/2cdebcd0-bf5a-788c-4aa6-62eb83b7b0f1/1968751155330123.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "嘻哈/说唱"
+        }
+      ],
+      "url": "https://music.apple.com/cn/music-video/stats-apple-music-live/6848978720"
+    }
+  ]
+}

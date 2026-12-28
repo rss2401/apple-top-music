@@ -1,0 +1,71 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 85,
+      "artistName": "Eartha Kitt",
+      "id": "348906128",
+      "name": "Santa Baby (Remastered 2001)",
+      "releaseDate": "1953-01-01",
+      "kind": "songs",
+      "artistId": "2321181",
+      "artistUrl": "https://music.apple.com/de/artist/eartha-kitt/2321181",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/7b/51/mzi.jlnvlddn.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "11",
+          "name": "Jazz",
+          "url": "https://itunes.apple.com/de/genre/id11"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/de/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/santa-baby-remastered-2001/348905957?i=348906128"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 68,
+      "artistName": "Eartha Kitt",
+      "id": "348906128",
+      "name": "Santa Baby (Remastered 2001)",
+      "releaseDate": "1953-01-01",
+      "kind": "songs",
+      "artistId": "2321181",
+      "artistUrl": "https://music.apple.com/gb/artist/eartha-kitt/2321181",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/7b/51/mzi.jlnvlddn.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "11",
+          "name": "Jazz",
+          "url": "https://itunes.apple.com/gb/genre/id11"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/gb/genre/id21"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/santa-baby-remastered-2001/348905957?i=348906128"
+    }
+  ]
+}

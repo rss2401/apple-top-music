@@ -1,5 +1,5 @@
 {
-  "resultCount": 11,
+  "resultCount": 12,
   "results": [
     {
       "month": "202607",
@@ -140,9 +140,22 @@
       "id": "pl.dc349df19c6f410d874c197db63ecfed",
       "name": "Afrobeats Hits",
       "kind": "playlists",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8b/5e/b6/8b5eb671-e426-ab43-43f4-d946589473c5/a389eadf-fc18-4913-b0b2-1a0274d181e2.png/100x100SC.DN02.jpg?l=en-GB",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ad/9f/ff/ad9fff17-d04a-5011-9138-8868d6a9cd73/537f2885-b44c-4a7e-bcb4-c58e9eac0281.png/100x100SC.DN02.jpg?l=en-GB",
       "genres": [],
       "url": "https://music.apple.com/gb/playlist/afrobeats-hits/pl.dc349df19c6f410d874c197db63ecfed"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 96,
+      "id": "pl.dc349df19c6f410d874c197db63ecfed",
+      "name": "Afrobeats Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ad/9f/ff/ad9fff17-d04a-5011-9138-8868d6a9cd73/537f2885-b44c-4a7e-bcb4-c58e9eac0281.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/afrobeats-hits/pl.dc349df19c6f410d874c197db63ecfed"
     }
   ]
 }

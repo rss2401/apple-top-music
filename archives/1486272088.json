@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 66,
+      "artistName": "Frank Sinatra",
+      "id": "1486272088",
+      "name": "Jingle Bells",
+      "releaseDate": "2019-11-06",
+      "kind": "music-videos",
+      "artistId": "171366",
+      "artistUrl": "https://music.apple.com/gb/artist/frank-sinatra/171366",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7d/74/97/7d7497db-0004-e432-b0a0-ba996214d9df/19UMGIM91145.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/jingle-bells/1486272088"
+    }
+  ]
+}

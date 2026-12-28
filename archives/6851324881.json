@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 68,
+      "artistName": "Edición Especial",
+      "id": "6851324881",
+      "name": "Suerte Para Todos",
+      "releaseDate": "2026-12-24",
+      "kind": "albums",
+      "artistId": "1114396483",
+      "artistUrl": "https://music.apple.com/us/artist/edici%C3%B3n-especial/1114396483",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/4f/e9/684fe9fd-7e96-25c2-4708-da58b87fbfec/196875127529.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "12",
+          "name": "Latin",
+          "url": "https://itunes.apple.com/us/genre/id12"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/suerte-para-todos/6851324881"
+    }
+  ]
+}

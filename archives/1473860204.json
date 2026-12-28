@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 46,
+      "artistName": "Nat \"King\" Cole",
+      "id": "1473860204",
+      "name": "The Christmas Song (Merry Christmas To You) [Lyric Video]",
+      "releaseDate": "2018-11-30",
+      "kind": "music-videos",
+      "artistId": "42616562",
+      "artistUrl": "https://music.apple.com/gb/artist/nat-king-cole/42616562",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/f4/ca/7e/f4ca7ead-db22-3e66-6191-38de9cf79406/18UMGIM73665.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/the-christmas-song-merry-christmas-to-you-lyric-video/1473860204"
+    }
+  ]
+}

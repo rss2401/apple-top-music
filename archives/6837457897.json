@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 97,
+      "artistName": "Forms & Surfaces",
+      "id": "6837457897",
+      "name": "Orellion (Rain)",
+      "releaseDate": "2026-11-25",
+      "kind": "songs",
+      "artistId": "6802890660",
+      "artistUrl": "https://music.apple.com/gb/artist/forms-surfaces/6802890660",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/f5/1c/adf51c1c-edb4-093b-78d5-772c50957d74/5059449490281.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/gb/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/orellion-rain/6837457892?i=6837457897"
+    }
+  ]
+}

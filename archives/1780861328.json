@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 80,
+      "artistName": "Bleachers",
+      "id": "1780861328",
+      "name": "Merry Christmas, Please Don't Call",
+      "releaseDate": "2024-11-28",
+      "kind": "music-videos",
+      "artistId": "824434533",
+      "artistUrl": "https://music.apple.com/gb/artist/bleachers/824434533",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/df/b1/38dfb1fa-f40d-3838-ac33-f31d289f6c84/Job575ee11e-27af-4884-ab47-ef6ffa9e85b4-180121271-PreviewImage_preview_image_1500_video_sdr-Time1732134625411.png/100x61mv.jpg",
+      "genres": [
+        {
+          "name": "Alternative"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/merry-christmas-please-dont-call/1780861328"
+    }
+  ]
+}

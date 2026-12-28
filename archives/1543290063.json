@@ -1,0 +1,68 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 98,
+      "artistName": "Perry Como & The Fontane Sisters",
+      "id": "1543290063",
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+      "releaseDate": "2020-12-04",
+      "kind": "music-videos",
+      "artistId": "182223",
+      "artistUrl": "https://music.apple.com/de/artist/perry-como/182223",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/3e/9d/06/3e9d0654-b22f-fc45-e6ec-01ed702b976f/8864487403530101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Weihnachten: Klassiker"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/its-beginning-to-look-a-lot-like-christmas-with/1543290063"
+    },
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 93,
+      "artistName": "Perry Como & The Fontane Sisters",
+      "id": "1543290063",
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+      "releaseDate": "2020-12-04",
+      "kind": "music-videos",
+      "artistId": "182223",
+      "artistUrl": "https://music.apple.com/fr/artist/perry-como/182223",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/3e/9d/06/3e9d0654-b22f-fc45-e6ec-01ed702b976f/8864487403530101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Noël : les classiques"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/its-beginning-to-look-a-lot-like-christmas-with/1543290063"
+    },
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 36,
+      "artistName": "Perry Como & The Fontane Sisters",
+      "id": "1543290063",
+      "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+      "releaseDate": "2020-12-04",
+      "kind": "music-videos",
+      "artistId": "182223",
+      "artistUrl": "https://music.apple.com/gb/artist/perry-como/182223",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/3e/9d/06/3e9d0654-b22f-fc45-e6ec-01ed702b976f/8864487403530101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas: Classic"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/its-beginning-to-look-a-lot-like-christmas-with/1543290063"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 92,
+      "artistName": "THEE MICHELLE GUN ELEPHANT",
+      "id": "6844431673",
+      "name": "THEE MICHELLE GUN ELEPHANT WORLD PSYCHO BLUES TOUR 〜 ALL STANDING! MAXIMUM!! 〜 YOKOHAMA ARENA 99.01.17〈4K-revive 爆音 experience〉 (Live)",
+      "releaseDate": "2026-12-24",
+      "kind": "albums",
+      "artistId": "7033938",
+      "artistUrl": "https://music.apple.com/jp/artist/thee-michelle-gun-elephant/7033938",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/f7/b0/e7f7b04a-6448-bb50-ff2b-099db74c5bd0/COKM-47068.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "20",
+          "name": "オルタナティブ",
+          "url": "https://itunes.apple.com/jp/genre/id20"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/thee-michelle-gun-elephant-world-psycho-blues-tour/6844431673"
+    }
+  ]
+}

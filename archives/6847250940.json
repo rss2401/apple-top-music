@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 100,
+      "artistName": "KUMMER",
+      "id": "6847250940",
+      "name": "DER LETZTE SONG (feat. Nina Chuba) [ALLES WIRD GUT]",
+      "releaseDate": "2026-12-11",
+      "kind": "music-videos",
+      "artistId": "1470990708",
+      "artistUrl": "https://music.apple.com/de/artist/kummer/1470990708",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a2/d9/e3/a2d9e317-3f44-cb54-c4d2-adb209fa5527/Joba5296976-2fbb-447c-88fa-5319f2ca131c-259140020-PreviewImage_preview_image_10000_video_sdr-Time1797276173610.png/100x42mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-Hop"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/der-letzte-song-feat-nina-chuba-alles-wird-gut/6847250940"
+    }
+  ]
+}

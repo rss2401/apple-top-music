@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -7,6 +7,27 @@
       "mediaType": "music",
       "feed": "top-music-videos",
       "rank": 86,
+      "artistName": "Olivia Dean",
+      "id": "6831736567",
+      "name": "Artist of the Year 2026: Olivia Dean",
+      "releaseDate": "2026-11-09",
+      "kind": "music-videos",
+      "artistId": "1487253329",
+      "artistUrl": "https://music.apple.com/us/artist/olivia-dean/1487253329",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/37/e0/49/37e0499d-e8ac-00db-b91c-fd095d60463f/TN-MS-WW-AOTY_OliviaDean_20261006-00_00_26_05.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Alternative"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/artist-of-the-year-2026-olivia-dean/6831736567"
+    },
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 78,
       "artistName": "Olivia Dean",
       "id": "6831736567",
       "name": "Artist of the Year 2026: Olivia Dean",

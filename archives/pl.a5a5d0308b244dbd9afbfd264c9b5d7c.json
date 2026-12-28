@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 73,
+      "id": "pl.a5a5d0308b244dbd9afbfd264c9b5d7c",
+      "name": "De Fiesta",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f4/9c/be/f49cbee1-e46d-6b50-b598-12283eb35f9c/f4265051-8a23-4477-b2fc-588a6355c1b7.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/de-fiesta/pl.a5a5d0308b244dbd9afbfd264c9b5d7c"
+    }
+  ]
+}

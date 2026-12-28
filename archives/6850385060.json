@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 71,
+      "artistName": "Sub Focus",
+      "id": "6850385060",
+      "name": "Sub Culture 2026 (DJ Mix)",
+      "releaseDate": "2026-12-25",
+      "kind": "albums",
+      "artistId": "152742627",
+      "artistUrl": "https://music.apple.com/gb/artist/sub-focus/152742627",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/b6/67/3fb66725-0de4-bb65-04df-34833450449c/841c5a3f-df75-4fe2-b828-086e2cfb4214.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/sub-culture-2026-dj-mix/6850385060"
+    }
+  ]
+}

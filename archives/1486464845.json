@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 83,
+      "artistName": "Bobby Helms",
+      "id": "1486464845",
+      "name": "Jingle Bell Rock",
+      "releaseDate": "2019-11-11",
+      "kind": "music-videos",
+      "artistId": "1579400",
+      "artistUrl": "https://music.apple.com/gb/artist/bobby-helms/1579400",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/52/e7/ab/52e7ab43-f7c9-9fc7-b07d-5d5f29d80f43/19UMGIM91112.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Christmas"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/jingle-bell-rock/1486464845"
+    }
+  ]
+}

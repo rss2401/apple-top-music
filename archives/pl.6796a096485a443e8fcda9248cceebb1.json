@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 62,
+      "id": "pl.6796a096485a443e8fcda9248cceebb1",
+      "name": "Tribute to Khaos",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/swCE8ItkUhLPOR6NAyARtg/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/tribute-to-khaos/pl.6796a096485a443e8fcda9248cceebb1"
+    }
+  ]
+}

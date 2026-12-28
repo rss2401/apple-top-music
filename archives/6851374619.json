@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 56,
+      "artistName": "Travis Scott",
+      "id": "6851374619",
+      "name": "Burn This Shit Down (from GTAVI: The Album)",
+      "releaseDate": "2026-12-23",
+      "kind": "music-videos",
+      "artistId": "549236696",
+      "artistUrl": "https://music.apple.com/fr/artist/travis-scott/549236696",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/94/d6/4f/94d64f54-2e66-bb97-adcd-eeedac3b5c31/USATV2614067.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/burn-this-shit-down-from-gtavi-the-album/6851374619"
+    }
+  ]
+}

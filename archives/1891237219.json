@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 96,
+      "artistName": "BTS",
+      "id": "1891237219",
+      "name": "Hooligan",
+      "releaseDate": "2026-04-07",
+      "kind": "music-videos",
+      "artistId": "883131348",
+      "artistUrl": "https://music.apple.com/de/artist/bts/883131348",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/d9/c8/ffd9c8b8-66c5-70dd-749a-20696523527e/Job34056cd3-a207-4009-8558-29c13c62e75d-224097816-PreviewImage_preview_image_209933_video_sdr-Time1775535019004.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/hooligan/1891237219"
+    }
+  ]
+}

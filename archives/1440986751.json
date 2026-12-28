@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 9,
+      "artistName": "Elton John",
+      "id": "1440986751",
+      "name": "Hey Ahab (Live)",
+      "releaseDate": "2013-11-22",
+      "kind": "music-videos",
+      "artistId": "54657",
+      "artistUrl": "https://music.apple.com/cn/artist/elton-john/54657",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/1f/1c/f6/1f1cf66a-b0dd-1a30-fce5-7ab677bc51d5/dj.rxcjzcjd.jpg/100x75mv.jpg",
+      "genres": [
+        {
+          "name": "摇滚"
+        }
+      ],
+      "url": "https://music.apple.com/cn/music-video/hey-ahab-live/1440986751"
+    }
+  ]
+}
