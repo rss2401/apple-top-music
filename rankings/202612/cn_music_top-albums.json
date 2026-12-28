@@ -14,31 +14,8 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "cn",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 21 Dec 2026 12:00:05 +0000",
+    "updated": "Mon, 28 Dec 2026 13:25:32 +0000",
     "results": [
-      {
-        "artistName": "王菲",
-        "id": "6843855160",
-        "name": "是名王菲 - EP",
-        "releaseDate": "2026-12-15",
-        "kind": "albums",
-        "artistId": "41760704",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-ep/6843855160"
-      },
       {
         "artistName": "徐佳莹",
         "id": "6835775124",
@@ -63,6 +40,53 @@
         "url": "https://music.apple.com/cn/album/%E8%81%B2%E9%9F%B3%E7%9A%84%E9%9A%B1%E5%96%BB/6835775124"
       },
       {
+        "artistName": "Doja Cat",
+        "id": "6851317781",
+        "name": "GIRLJUNK MIXTAPE",
+        "releaseDate": "2026-12-26",
+        "kind": "albums",
+        "artistId": "830588310",
+        "artistUrl": "https://music.apple.com/cn/artist/doja-cat/830588310",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/girljunk-mixtape/6851317781"
+      },
+      {
+        "artistName": "王菲",
+        "id": "6843855160",
+        "name": "是名王菲 - EP",
+        "releaseDate": "2026-12-15",
+        "kind": "albums",
+        "artistId": "41760704",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/fc/89/a0fc891e-df66-64e1-31ec-cda7b746e295/602772345213.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E6%98%AF%E5%90%8D%E7%8E%8B%E8%8F%B2-ep/6843855160"
+      },
+      {
         "artistName": "周杰伦",
         "id": "536009641",
         "name": "11月的萧邦",
@@ -84,29 +108,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/11%E6%9C%88%E7%9A%84%E8%95%AD%E9%82%A6/536009641"
-      },
-      {
-        "artistName": "郁可唯",
-        "id": "6845429731",
-        "name": "平原",
-        "releaseDate": "2026-12-18",
-        "kind": "albums",
-        "artistId": "369227516",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%83%81%E5%8F%AF%E5%94%AF/369227516",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4a/68/414a68e1-7e7e-28ba-6a43-b082061d6d3e/4711280337286.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%B9%B3%E5%8E%9F/6845429731"
       },
       {
         "artistName": "周杰伦",
@@ -133,6 +134,29 @@
       },
       {
         "artistName": "周杰伦",
+        "id": "536114662",
+        "name": "七里香",
+        "releaseDate": "2004-08-03",
+        "kind": "albums",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662"
+      },
+      {
+        "artistName": "周杰伦",
         "id": "6771326786",
         "name": "太阳之子",
         "releaseDate": "2026-05-25",
@@ -155,38 +179,37 @@
         "url": "https://music.apple.com/cn/album/%E5%A4%AA%E9%98%B3%E4%B9%8B%E5%AD%90/6771326786"
       },
       {
-        "artistName": "Ariana Grande",
-        "id": "6839351321",
-        "name": "the eternal sunshine tour live",
-        "releaseDate": "2026-12-12",
+        "artistName": "单依纯",
+        "id": "6847556894",
+        "name": "纯妹妹2.0巡回演唱会LIVE专辑",
+        "releaseDate": "2026-12-20",
         "kind": "albums",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/100x100bb.jpg",
+        "artistId": "1546181214",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/51/6c/c7516c10-4ae3-3cdf-c7cc-c139df4e73ba/196875105145.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/the-eternal-sunshine-tour-live/6839351321"
+        "url": "https://music.apple.com/cn/album/%E7%BA%AF%E5%A6%B9%E5%A6%B92-0%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E4%BC%9Alive%E4%B8%93%E8%BE%91/6847556894"
       },
       {
-        "artistName": "周杰伦",
-        "id": "536114662",
-        "name": "七里香",
-        "releaseDate": "2004-08-03",
+        "artistName": "单依纯",
+        "id": "6850182010",
+        "name": "独白 - EP",
+        "releaseDate": "2026-12-20",
         "kind": "albums",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/c1/2d/29c12de6-54b4-f549-9d9f-07d8a04221ea/JAY.jpg/100x111bb.jpg",
+        "artistId": "1546181214",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/53/08a453a8-ffd6-266e-2531-0414b22e853c/196875121268.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -199,7 +222,7 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662"
+        "url": "https://music.apple.com/cn/album/%E7%8B%AC%E7%99%BD-ep/6850182010"
       },
       {
         "artistName": "周杰伦",
@@ -271,29 +294,6 @@
         "url": "https://music.apple.com/cn/album/%E5%85%AB%E5%BA%A6%E7%A9%BA%E9%96%93/536161722"
       },
       {
-        "artistName": "王菲",
-        "id": "965771664",
-        "name": "唱游",
-        "releaseDate": "1998-10-02",
-        "kind": "albums",
-        "artistId": "41760704",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/0e/51/580e517e-69a0-decc-96a4-b39fee54945c/Untitled.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%94%B1%E9%81%8A/965771664"
-      },
-      {
         "artistName": "Ariana Grande",
         "id": "1895420989",
         "name": "petal",
@@ -318,6 +318,53 @@
         "url": "https://music.apple.com/cn/album/petal/1895420989"
       },
       {
+        "artistName": "Ariana Grande",
+        "id": "6839351321",
+        "name": "the eternal sunshine tour live",
+        "releaseDate": "2026-12-12",
+        "kind": "albums",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/the-eternal-sunshine-tour-live/6839351321"
+      },
+      {
+        "artistName": "A-Lin",
+        "id": "6842391930",
+        "name": "你",
+        "releaseDate": "2026-12-22",
+        "kind": "albums",
+        "artistId": "370412270",
+        "artistUrl": "https://music.apple.com/cn/artist/a-lin/370412270",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/5d/a3/775da335-6e92-09be-be4a-fdd3321ee341/196875041818.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/you/6842391930"
+      },
+      {
         "artistName": "周杰伦",
         "id": "536030690",
         "name": "我很忙",
@@ -339,6 +386,30 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/%E6%88%91%E5%BE%88%E5%BF%99/536030690"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1889992111",
+        "name": "you seem pretty sad for a girl so in love",
+        "releaseDate": "2026-06-12",
+        "kind": "albums",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/you-seem-pretty-sad-for-a-girl-so-in-love/1889992111"
       },
       {
         "artistName": "周杰伦",
@@ -387,39 +458,15 @@
         "url": "https://music.apple.com/cn/album/%E5%8D%81%E4%BA%8C%E6%96%B0%E4%BD%9C/587743633"
       },
       {
-        "artistName": "Don Toliver",
-        "id": "6842594048",
-        "name": "NITROUS",
-        "releaseDate": "2026-12-04",
+        "artistName": "Frank Ocean",
+        "id": "1146195596",
+        "name": "Blonde",
+        "releaseDate": "2016-08-20",
         "kind": "albums",
-        "artistId": "1237012992",
-        "artistUrl": "https://music.apple.com/cn/artist/don-toliver/1237012992",
+        "artistId": "442122051",
+        "artistUrl": "https://music.apple.com/cn/artist/frank-ocean/442122051",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "嘻哈/说唱",
-            "url": "https://itunes.apple.com/cn/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/nitrous/6842594048"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1889992111",
-        "name": "you seem pretty sad for a girl so in love",
-        "releaseDate": "2026-06-12",
-        "kind": "albums",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "14",
@@ -430,9 +477,14 @@
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
           }
         ],
-        "url": "https://music.apple.com/cn/album/you-seem-pretty-sad-for-a-girl-so-in-love/1889992111"
+        "url": "https://music.apple.com/cn/album/blonde/1146195596"
       },
       {
         "artistName": "周杰伦",
@@ -481,30 +533,6 @@
         "url": "https://music.apple.com/cn/album/%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/535790918"
       },
       {
-        "artistName": "儿歌多多",
-        "id": "1737737079",
-        "name": "儿歌多多经典儿歌大全1",
-        "releaseDate": "2019",
-        "kind": "albums",
-        "artistId": "1717540826",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%84%BF%E6%AD%8C%E5%A4%9A%E5%A4%9A/1717540826",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ae/50/e2ae508c-78a4-1045-d232-2a31204267f7/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "4",
-            "name": "儿童音乐",
-            "url": "https://itunes.apple.com/cn/genre/id4"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%84%BF%E6%AD%8C%E5%A4%9A%E5%A4%9A%E7%BB%8F%E5%85%B8%E5%84%BF%E6%AD%8C%E5%A4%A7%E5%85%A81/1737737079"
-      },
-      {
         "artistName": "Taylor Swift",
         "id": "6814997249",
         "name": "The Life of a Showgirl: The Encore",
@@ -527,6 +555,30 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/the-life-of-a-showgirl-the-encore/6814997249"
+      },
+      {
+        "artistName": "儿歌多多",
+        "id": "1737737079",
+        "name": "儿歌多多经典儿歌大全1",
+        "releaseDate": "2019",
+        "kind": "albums",
+        "artistId": "1717540826",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%84%BF%E6%AD%8C%E5%A4%9A%E5%A4%9A/1717540826",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ae/50/e2ae508c-78a4-1045-d232-2a31204267f7/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "4",
+            "name": "儿童音乐",
+            "url": "https://itunes.apple.com/cn/genre/id4"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%84%BF%E6%AD%8C%E5%A4%9A%E5%A4%9A%E7%BB%8F%E5%85%B8%E5%84%BF%E6%AD%8C%E5%A4%A7%E5%85%A81/1737737079"
       },
       {
         "artistName": "周杰伦",
@@ -557,20 +609,20 @@
         "url": "https://music.apple.com/cn/album/%E5%91%A8%E6%9D%B0%E5%80%AB%E7%9A%84%E5%BA%8A%E9%82%8A%E6%95%85%E4%BA%8B/1118757859"
       },
       {
-        "artistName": "群星",
-        "id": "6839091071",
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "releaseDate": "2026-11-30",
+        "artistName": "Don Toliver",
+        "id": "6842594048",
+        "name": "NITROUS",
+        "releaseDate": "2026-12-04",
         "kind": "albums",
-        "artistId": "36270",
-        "artistUrl": null,
+        "artistId": "1237012992",
+        "artistUrl": "https://music.apple.com/cn/artist/don-toliver/1237012992",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "16",
-            "name": "原声音乐",
-            "url": "https://itunes.apple.com/cn/genre/id16"
+            "genreId": "18",
+            "name": "嘻哈/说唱",
+            "url": "https://itunes.apple.com/cn/genre/id18"
           },
           {
             "genreId": "34",
@@ -578,7 +630,99 @@
             "url": "https://itunes.apple.com/cn/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/cn/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071"
+        "url": "https://music.apple.com/cn/album/nitrous/6842594048"
+      },
+      {
+        "artistName": "陈奕迅",
+        "id": "1443352354",
+        "name": "认了吧 (台湾版)",
+        "releaseDate": "2007-04-24",
+        "kind": "albums",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E8%AA%8D%E4%BA%86%E5%90%A7-%E5%8F%B0%E7%81%A3%E7%89%88/1443352354"
+      },
+      {
+        "artistName": "孙燕姿",
+        "id": "255920420",
+        "name": "未完成",
+        "releaseDate": "2003",
+        "kind": "albums",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E6%9C%AA%E5%AE%8C%E6%88%90/255920420"
+      },
+      {
+        "artistName": "郁可唯",
+        "id": "6845429731",
+        "name": "平原",
+        "releaseDate": "2026-12-18",
+        "kind": "albums",
+        "artistId": "369227516",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%83%81%E5%8F%AF%E5%94%AF/369227516",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/4a/68/414a68e1-7e7e-28ba-6a43-b082061d6d3e/4711280337286.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%B9%B3%E5%8E%9F/6845429731"
+      },
+      {
+        "artistName": "孙燕姿",
+        "id": "905226289",
+        "name": "逆光",
+        "releaseDate": "2007-05-02",
+        "kind": "albums",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E9%80%86%E5%85%89/905226289"
       },
       {
         "artistName": "Ariana Grande",
@@ -605,52 +749,6 @@
         "url": "https://music.apple.com/cn/album/eternal-sunshine-deluxe-brighter-days-ahead/1800579610"
       },
       {
-        "artistName": "孙燕姿",
-        "id": "255920420",
-        "name": "未完成",
-        "releaseDate": "2003",
-        "kind": "albums",
-        "artistId": "83405200",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/fc/1d/24fc1d3e-b37f-968f-3d21-880edc8f8d79/mzi.ybwydvjn.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E6%9C%AA%E5%AE%8C%E6%88%90/255920420"
-      },
-      {
-        "artistName": "陈奕迅",
-        "id": "1443352354",
-        "name": "认了吧 (台湾版)",
-        "releaseDate": "2007-04-24",
-        "kind": "albums",
-        "artistId": "137938148",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/cb/d6/27cbd6b4-c991-cd95-49e3-b6019462ff97/00602517338845.rgb.jpg/100x91bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E8%AA%8D%E4%BA%86%E5%90%A7-%E5%8F%B0%E7%81%A3%E7%89%88/1443352354"
-      },
-      {
         "artistName": "林俊杰",
         "id": "1071506928",
         "name": "她说",
@@ -672,58 +770,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/%E5%A5%B9%E8%AA%AA/1071506928"
-      },
-      {
-        "artistName": "孙燕姿",
-        "id": "905226289",
-        "name": "逆光",
-        "releaseDate": "2007-05-02",
-        "kind": "albums",
-        "artistId": "83405200",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/8e/7d/398e7d64-1877-03ab-17cb-460943429bc0/825646246939.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E9%80%86%E5%85%89/905226289"
-      },
-      {
-        "artistName": "防弹少年团",
-        "id": "1868862375",
-        "name": "ARIRANG",
-        "releaseDate": "2026-03-20",
-        "kind": "albums",
-        "artistId": "883131348",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%98%B2%E5%BC%B9%E5%B0%91%E5%B9%B4%E5%9B%A2/883131348",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "51",
-            "name": "K-Pop",
-            "url": "https://itunes.apple.com/cn/genre/id51"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/arirang/1868862375"
       },
       {
         "artistName": "林俊杰",
@@ -749,86 +795,6 @@
         "url": "https://music.apple.com/cn/album/%E6%96%B0%E5%9C%B0%E7%90%83/1788007687"
       },
       {
-        "artistName": "单依纯",
-        "id": "1864543075",
-        "name": "纯妹妹",
-        "releaseDate": "2025-12-28",
-        "kind": "albums",
-        "artistId": "1546181214",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/a5/ad/66a5ad30-4106-a2e5-3400-54983e51bfdf/4896004765894.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E7%BA%AF%E5%A6%B9%E5%A6%B9/1864543075"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1440871397",
-        "name": "Starboy",
-        "releaseDate": "2016-11-25",
-        "kind": "albums",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "17",
-            "name": "舞曲",
-            "url": "https://itunes.apple.com/cn/genre/id17"
-          },
-          {
-            "genreId": "7",
-            "name": "电子音乐",
-            "url": "https://itunes.apple.com/cn/genre/id7"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/starboy/1440871397"
-      },
-      {
-        "artistName": "陶喆",
-        "id": "1416149926",
-        "name": "陶喆同名专辑",
-        "releaseDate": "1997-12-06",
-        "kind": "albums",
-        "artistId": "16789930",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/bb/bd/ddbbbda1-9408-72b2-4c0b-943e648be6c1/190295574086.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E9%99%B6%E5%96%86%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/1416149926"
-      },
-      {
         "artistName": "邓紫棋",
         "id": "1053567923",
         "name": "新的心跳",
@@ -850,52 +816,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/%E6%96%B0%E7%9A%84%E5%BF%83%E8%B7%B3/1053567923"
-      },
-      {
-        "artistName": "田馥甄",
-        "id": "6812635395",
-        "name": "要去什么地方",
-        "releaseDate": "2026-09-24",
-        "kind": "albums",
-        "artistId": "417691809",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%94%B0%E9%A6%A5%E7%94%84/417691809",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395"
-      },
-      {
-        "artistName": "王力宏",
-        "id": "1134344345",
-        "name": "心中的日月",
-        "releaseDate": "2004-12-31",
-        "kind": "albums",
-        "artistId": "117741179",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/4a/77/be4a7730-c144-a39e-c7b6-9d26ea0ebff3/1400X1400.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%BF%83%E4%B8%AD%E7%9A%84%E6%97%A5%E6%9C%88/1134344345"
       },
       {
         "artistName": "陶喆",
@@ -944,6 +864,92 @@
         "url": "https://music.apple.com/cn/album/%E6%A9%99%E6%9C%88/313404785"
       },
       {
+        "artistName": "陶喆",
+        "id": "1416149926",
+        "name": "陶喆同名专辑",
+        "releaseDate": "1997-12-06",
+        "kind": "albums",
+        "artistId": "16789930",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/bb/bd/ddbbbda1-9408-72b2-4c0b-943e648be6c1/190295574086.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E9%99%B6%E5%96%86%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/1416149926"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1440871397",
+        "name": "Starboy",
+        "releaseDate": "2016-11-25",
+        "kind": "albums",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "舞曲",
+            "url": "https://itunes.apple.com/cn/genre/id17"
+          },
+          {
+            "genreId": "7",
+            "name": "电子音乐",
+            "url": "https://itunes.apple.com/cn/genre/id7"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/starboy/1440871397"
+      },
+      {
+        "artistName": "防弹少年团",
+        "id": "1868862375",
+        "name": "ARIRANG",
+        "releaseDate": "2026-03-20",
+        "kind": "albums",
+        "artistId": "883131348",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%98%B2%E5%BC%B9%E5%B0%91%E5%B9%B4%E5%9B%A2/883131348",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/cb/bc/83cbbc49-cfad-aeaf-3292-0dd428290d81/198704942365_Cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "51",
+            "name": "K-Pop",
+            "url": "https://itunes.apple.com/cn/genre/id51"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/arirang/1868862375"
+      },
+      {
         "artistName": "Taylor Swift",
         "id": "1742057774",
         "name": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
@@ -968,21 +974,15 @@
         "url": "https://music.apple.com/cn/album/the-tortured-poets-department-the-anthology/1742057774"
       },
       {
-        "artistName": "CODE KUNST",
-        "id": "6841269747",
-        "name": "Prankstar",
-        "releaseDate": "2026-12-03",
+        "artistName": "王力宏",
+        "id": "1134344345",
+        "name": "心中的日月",
+        "releaseDate": "2004-12-31",
         "kind": "albums",
-        "artistId": "808626855",
-        "artistUrl": "https://music.apple.com/cn/artist/code-kunst/808626855",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/100x100bb.jpg",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/4a/77/be4a7730-c144-a39e-c7b6-9d26ea0ebff3/1400X1400.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "51",
-            "name": "K-Pop",
-            "url": "https://itunes.apple.com/cn/genre/id51"
-          },
           {
             "genreId": "34",
             "name": "音乐",
@@ -992,14 +992,38 @@
             "genreId": "14",
             "name": "国际流行",
             "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
           }
         ],
-        "url": "https://music.apple.com/cn/album/prankstar/6841269747"
+        "url": "https://music.apple.com/cn/album/%E5%BF%83%E4%B8%AD%E7%9A%84%E6%97%A5%E6%9C%88/1134344345"
+      },
+      {
+        "artistName": "Tinashe",
+        "id": "6789739137",
+        "name": "Popstar",
+        "releaseDate": "2026-09-25",
+        "kind": "albums",
+        "artistId": "464835513",
+        "artistUrl": "https://music.apple.com/cn/artist/tinashe/464835513",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/26/5a/33265a39-a36e-9455-716c-0e63a9173b29/075679570758.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "7",
+            "name": "电子音乐",
+            "url": "https://itunes.apple.com/cn/genre/id7"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/popstar/6789739137"
       },
       {
         "artistName": "薛之谦",
@@ -1048,51 +1072,51 @@
         "url": "https://music.apple.com/cn/album/u-87/1443374875"
       },
       {
-        "artistName": "ADÉLA",
-        "id": "6792883860",
-        "name": "PRIMA",
-        "releaseDate": "2026-09-04",
+        "artistName": "田馥甄",
+        "id": "6812635395",
+        "name": "要去什么地方",
+        "releaseDate": "2026-09-24",
         "kind": "albums",
-        "artistId": "1765924916",
-        "artistUrl": "https://music.apple.com/cn/artist/ad%C3%A9la/1765924916",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
+        "artistId": "417691809",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%94%B0%E9%A6%A5%E7%94%84/417691809",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/49/4c/64494cca-8338-c4d2-7225-951b8d183cd3/cover.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/prima/6792883860"
+        "url": "https://music.apple.com/cn/album/%E8%A6%81%E5%8E%BB%E4%BB%80%E9%BA%BC%E5%9C%B0%E6%96%B9/6812635395"
       },
       {
-        "artistName": "林俊杰",
-        "id": "1871400633",
-        "name": "和自己对话",
-        "releaseDate": "2015-12-25",
+        "artistName": "群星",
+        "id": "6839091071",
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "releaseDate": "2026-11-30",
         "kind": "albums",
-        "artistId": "216635866",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/100x100bb.jpg",
+        "artistId": "36270",
+        "artistUrl": null,
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/100x100bb.jpg",
         "genres": [
+          {
+            "genreId": "16",
+            "name": "原声音乐",
+            "url": "https://itunes.apple.com/cn/genre/id16"
+          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%92%8C%E8%87%AA%E5%B7%B1%E5%B0%8D%E8%A9%B1/1871400633"
+        "url": "https://music.apple.com/cn/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071"
       },
       {
         "artistName": "周杰伦",
@@ -1118,141 +1142,14 @@
         "url": "https://music.apple.com/cn/album/%E6%9C%80%E4%BC%9F%E5%A4%A7%E7%9A%84%E4%BD%9C%E5%93%81/1633408719"
       },
       {
-        "artistName": "薛之谦",
-        "id": "1788255148",
-        "name": "意外",
-        "releaseDate": "2013-11-11",
-        "kind": "albums",
-        "artistId": "160809474",
-        "artistUrl": "https://music.apple.com/cn/artist/%E8%96%9B%E4%B9%8B%E8%B0%A6/160809474",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148"
-      },
-      {
-        "artistName": "Tinashe",
-        "id": "6789739137",
-        "name": "Popstar",
-        "releaseDate": "2026-09-25",
-        "kind": "albums",
-        "artistId": "464835513",
-        "artistUrl": "https://music.apple.com/cn/artist/tinashe/464835513",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/26/5a/33265a39-a36e-9455-716c-0e63a9173b29/075679570758.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "7",
-            "name": "电子音乐",
-            "url": "https://itunes.apple.com/cn/genre/id7"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/popstar/6789739137"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1499378108",
-        "name": "After Hours",
-        "releaseDate": "2020-03-20",
-        "kind": "albums",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/bc/e6/6fbce6c4-c38c-72d8-4fd0-66cfff32f679/20UMGIM12176.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/after-hours/1499378108"
-      },
-      {
-        "artistName": "A2O & A2O SOUL",
-        "id": "6830057356",
-        "name": "SUPERSTAR - EP",
-        "releaseDate": "2026-11-09",
-        "kind": "albums",
-        "artistId": "1794043761",
-        "artistUrl": "https://music.apple.com/cn/artist/a2o/1794043761",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/18/ab/3b18ab34-7d32-d62c-a1d5-c15352e3d6ab/888272192056_Cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "51",
-            "name": "K-Pop",
-            "url": "https://itunes.apple.com/cn/genre/id51"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/superstar-ep/6830057356"
-      },
-      {
-        "artistName": "周杰伦",
-        "id": "944321428",
-        "name": "哎呦, 不错哦",
-        "releaseDate": "2014-12-26",
-        "kind": "albums",
-        "artistId": "300117743",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%93%8E%E5%91%A6-%E4%B8%8D%E9%8C%AF%E5%93%A6/944321428"
-      },
-      {
         "artistName": "林俊杰",
-        "id": "1071752047",
-        "name": "JJ陆",
-        "releaseDate": "2008-10-18",
+        "id": "1871400633",
+        "name": "和自己对话",
+        "releaseDate": "2015-12-25",
         "kind": "albums",
         "artistId": "216635866",
         "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/e8/4f/99e84f72-3c26-0617-86a7-8e3f250f8c98/fengmain.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d8/71/3dd8711e-41ec-29ee-72b6-0a2a480031d0/4711720281483.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -1265,30 +1162,49 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/jj%E9%99%B8/1071752047"
+        "url": "https://music.apple.com/cn/album/%E5%92%8C%E8%87%AA%E5%B7%B1%E5%B0%8D%E8%A9%B1/1871400633"
       },
       {
-        "artistName": "王力宏",
-        "id": "1134353291",
-        "name": "盖世英雄",
-        "releaseDate": "2005-12-30",
+        "artistName": "ADÉLA",
+        "id": "6792883860",
+        "name": "PRIMA",
+        "releaseDate": "2026-09-04",
         "kind": "albums",
-        "artistId": "117741179",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/82/88/f98288eb-ea32-6c8c-7919-357c31a4b437/1400X1400.jpg/100x100bb.jpg",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/cn/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/prima/6792883860"
+      },
+      {
+        "artistName": "赵雷",
+        "id": "1722409787",
+        "name": "署前街少年",
+        "releaseDate": "2022-08-29",
+        "kind": "albums",
+        "artistId": "937112027",
+        "artistUrl": "https://music.apple.com/cn/artist/%E8%B5%B5%E9%9B%B7/937112027",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/fc/be/3efcbe87-236a-ad35-98c0-b075cd95a1b4/6976364784976.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E8%93%8B%E4%B8%96%E8%8B%B1%E9%9B%84/1134353291"
+        "url": "https://music.apple.com/cn/album/%E7%BD%B2%E5%89%8D%E8%A1%97%E5%B0%91%E5%B9%B4/1722409787"
       },
       {
         "artistName": "Taylor Swift",
@@ -1314,14 +1230,14 @@
         "url": "https://music.apple.com/cn/album/lover/1468058165"
       },
       {
-        "artistName": "陶喆",
-        "id": "905206649",
-        "name": "太平盛世",
-        "releaseDate": "2005-01-21",
+        "artistName": "孙燕姿",
+        "id": "298837646",
+        "name": "我要的幸福",
+        "releaseDate": "2000-12-07",
         "kind": "albums",
-        "artistId": "16789930",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/ad/e7/feade7c8-826b-0379-fbf4-e59606db8e4c/825646245406.jpg/100x115bb.jpg",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/0f/99/a7/mzi.zsimusvk.jpg/100x89bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -1334,7 +1250,30 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%A4%AA%E5%B9%B3%E7%9B%9B%E4%B8%96/905206649"
+        "url": "https://music.apple.com/cn/album/%E6%88%91%E8%A6%81%E7%9A%84%E5%B9%B8%E7%A6%8F/298837646"
+      },
+      {
+        "artistName": "周杰伦",
+        "id": "944321428",
+        "name": "哎呦, 不错哦",
+        "releaseDate": "2014-12-26",
+        "kind": "albums",
+        "artistId": "300117743",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/db/ff/16dbff09-0750-29b0-07b7-3fa44f8a556e/dj.nzqvfsza.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%93%8E%E5%91%A6-%E4%B8%8D%E9%8C%AF%E5%93%A6/944321428"
       },
       {
         "artistName": "Taylor Swift",
@@ -1361,37 +1300,38 @@
         "url": "https://music.apple.com/cn/album/midnights-the-til-dawn-edition/1689131527"
       },
       {
-        "artistName": "王菲",
-        "id": "1443363496",
-        "name": "天空",
-        "releaseDate": "1994-11-10",
+        "artistName": "The Weeknd",
+        "id": "1499378108",
+        "name": "After Hours",
+        "releaseDate": "2020-03-20",
         "kind": "albums",
-        "artistId": "41760704",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/32/27/4e3227be-806c-6609-e43c-c08899368a2d/06UMGIM45206.rgb.jpg/100x100bb.jpg",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/bc/e6/6fbce6c4-c38c-72d8-4fd0-66cfff32f679/20UMGIM12176.rgb.jpg/100x100bb.jpg",
         "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
+          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%A4%A9%E7%A9%BA/1443363496"
+        "url": "https://music.apple.com/cn/album/after-hours/1499378108"
       },
       {
-        "artistName": "孙燕姿",
-        "id": "298837646",
-        "name": "我要的幸福",
-        "releaseDate": "2000-12-07",
+        "artistName": "陈绮贞",
+        "id": "152197399",
+        "name": "吉他手",
+        "releaseDate": "2002-08-02",
         "kind": "albums",
-        "artistId": "83405200",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/0f/99/a7/mzi.zsimusvk.jpg/100x89bb.jpg",
+        "artistId": "462564117",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E7%BB%AE%E8%B4%9E/462564117",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/a2/21/3ca22123-14d6-57f4-9e52-aa4573a05b07/mzm.clkcarof.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -1404,7 +1344,31 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E6%88%91%E8%A6%81%E7%9A%84%E5%B9%B8%E7%A6%8F/298837646"
+        "url": "https://music.apple.com/cn/album/%E5%90%89%E4%BB%96%E6%89%8B/152197399"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1603171516",
+        "name": "Dawn FM",
+        "releaseDate": "2022-01-07",
+        "kind": "albums",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/22/a9/2f22a9a6-5af1-5846-a44e-ba016724ed69/21UM1IM58860.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/dawn-fm/1603171516"
       },
       {
         "artistName": "Lin-Manuel Miranda, Leslie Odom, Jr., Phillipa Soo, Daveed Diggs & Christopher Jackson",
@@ -1434,6 +1398,261 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/hamilton-an-american-musical-original-broadway-cast/1025210938"
+      },
+      {
+        "artistName": "薛之谦",
+        "id": "1788255148",
+        "name": "意外",
+        "releaseDate": "2013-11-11",
+        "kind": "albums",
+        "artistId": "160809474",
+        "artistUrl": "https://music.apple.com/cn/artist/%E8%96%9B%E4%B9%8B%E8%B0%A6/160809474",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148"
+      },
+      {
+        "artistName": "陶喆",
+        "id": "905206649",
+        "name": "太平盛世",
+        "releaseDate": "2005-01-21",
+        "kind": "albums",
+        "artistId": "16789930",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/ad/e7/feade7c8-826b-0379-fbf4-e59606db8e4c/825646245406.jpg/100x115bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%A4%AA%E5%B9%B3%E7%9B%9B%E4%B8%96/905206649"
+      },
+      {
+        "artistName": "林俊杰",
+        "id": "1071752047",
+        "name": "JJ陆",
+        "releaseDate": "2008-10-18",
+        "kind": "albums",
+        "artistId": "216635866",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/e8/4f/99e84f72-3c26-0617-86a7-8e3f250f8c98/fengmain.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/jj%E9%99%B8/1071752047"
+      },
+      {
+        "artistName": "陶喆",
+        "id": "905206471",
+        "name": "I'm O.K.",
+        "releaseDate": "1999",
+        "kind": "albums",
+        "artistId": "16789930",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/77/fc/d077fcf8-6a17-e7ea-6c91-6cf40ad39d81/825646245383.jpg/100x98bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/im-o-k/905206471"
+      },
+      {
+        "artistName": "Billie Eilish",
+        "id": "1739659134",
+        "name": "HIT ME HARD AND SOFT",
+        "releaseDate": "2024-05-17",
+        "kind": "albums",
+        "artistId": "1065981054",
+        "artistUrl": "https://music.apple.com/cn/artist/billie-eilish/1065981054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "另类音乐",
+            "url": "https://itunes.apple.com/cn/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/hit-me-hard-and-soft/1739659134"
+      },
+      {
+        "artistName": "王力宏",
+        "id": "1134353291",
+        "name": "盖世英雄",
+        "releaseDate": "2005-12-30",
+        "kind": "albums",
+        "artistId": "117741179",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/82/88/f98288eb-ea32-6c8c-7919-357c31a4b437/1400X1400.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E8%93%8B%E4%B8%96%E8%8B%B1%E9%9B%84/1134353291"
+      },
+      {
+        "artistName": "Daniel Caesar",
+        "id": "1839352404",
+        "name": "Son Of Spergy",
+        "releaseDate": "2025-10-24",
+        "kind": "albums",
+        "artistId": "1019899019",
+        "artistUrl": "https://music.apple.com/cn/artist/daniel-caesar/1019899019",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/c0/c5/3bc0c51d-33f2-ee19-e148-6d8f2c50df24/25UMGIM90843.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/son-of-spergy/1839352404"
+      },
+      {
+        "artistName": "陈奕迅",
+        "id": "667921627",
+        "name": "2013 陈奕迅 Music Life 精选",
+        "releaseDate": "2013-06-29",
+        "kind": "albums",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/1b/fd/52/1bfd52f1-8fe8-9407-d459-0ec38092dca8/eason_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/2013-%E9%99%B3%E5%A5%95%E8%BF%85-music-life-%E7%B2%BE%E9%81%B8/667921627"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1528112358",
+        "name": "folklore (deluxe version)",
+        "releaseDate": "2020-07-24",
+        "kind": "albums",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/80/dc/b580dca0-349d-036b-e09b-bd849f6affd8/20UMGIM64216.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "另类音乐",
+            "url": "https://itunes.apple.com/cn/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/folklore-deluxe-version/1528112358"
+      },
+      {
+        "artistName": "Olivia Dean",
+        "id": "1817609404",
+        "name": "The Art of Loving",
+        "releaseDate": "2025-09-26",
+        "kind": "albums",
+        "artistId": "1487253329",
+        "artistUrl": "https://music.apple.com/cn/artist/olivia-dean/1487253329",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/the-art-of-loving/1817609404"
+      },
+      {
+        "artistName": "Patti蔡宥绮",
+        "id": "6844823008",
+        "name": "始终年轻",
+        "releaseDate": "2026-12-25",
+        "kind": "albums",
+        "artistId": "1597714972",
+        "artistUrl": "https://music.apple.com/cn/artist/patti%E8%94%A1%E5%AE%A5%E7%BB%AE/1597714972",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/67/3d/5e673d37-e73e-ecc1-e710-6cf9ef18938a/4710149728548_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%A7%8B%E7%B5%82%E5%B9%B4%E8%BC%95/6844823008"
       },
       {
         "artistName": "BESTie",
@@ -1469,37 +1688,42 @@
         "url": "https://music.apple.com/cn/album/hot-baby/903770025"
       },
       {
-        "artistName": "Billie Eilish",
-        "id": "1739659134",
-        "name": "HIT ME HARD AND SOFT",
-        "releaseDate": "2024-05-17",
+        "artistName": "A2O & A2O SOUL",
+        "id": "6830057356",
+        "name": "SUPERSTAR - EP",
+        "releaseDate": "2026-11-09",
         "kind": "albums",
-        "artistId": "1065981054",
-        "artistUrl": "https://music.apple.com/cn/artist/billie-eilish/1065981054",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg",
+        "artistId": "1794043761",
+        "artistUrl": "https://music.apple.com/cn/artist/a2o/1794043761",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/18/ab/3b18ab34-7d32-d62c-a1d5-c15352e3d6ab/888272192056_Cover.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "20",
-            "name": "另类音乐",
-            "url": "https://itunes.apple.com/cn/genre/id20"
+            "genreId": "51",
+            "name": "K-Pop",
+            "url": "https://itunes.apple.com/cn/genre/id51"
           },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/hit-me-hard-and-soft/1739659134"
+        "url": "https://music.apple.com/cn/album/superstar-ep/6830057356"
       },
       {
-        "artistName": "陈绮贞",
-        "id": "152197399",
-        "name": "吉他手",
-        "releaseDate": "2002-08-02",
+        "artistName": "方大同",
+        "id": "220365864",
+        "name": "爱爱爱",
+        "releaseDate": "2006-12-31",
         "kind": "albums",
-        "artistId": "462564117",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E7%BB%AE%E8%B4%9E/462564117",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/a2/21/3ca22123-14d6-57f4-9e52-aa4573a05b07/mzm.clkcarof.jpg/100x100bb.jpg",
+        "artistId": "201549024",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/d0/e5/mzi.kdgffvqb.jpg/100x110bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -1512,17 +1736,17 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%90%89%E4%BB%96%E6%89%8B/152197399"
+        "url": "https://music.apple.com/cn/album/%E6%84%9B%E6%84%9B%E6%84%9B/220365864"
       },
       {
-        "artistName": "陶喆",
-        "id": "905206471",
-        "name": "I'm O.K.",
-        "releaseDate": "1999",
+        "artistName": "王菲",
+        "id": "965771664",
+        "name": "唱游",
+        "releaseDate": "1998-10-02",
         "kind": "albums",
-        "artistId": "16789930",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%B6%E5%96%86/16789930",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/77/fc/d077fcf8-6a17-e7ea-6c91-6cf40ad39d81/825646245383.jpg/100x98bb.jpg",
+        "artistId": "41760704",
+        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/0e/51/580e517e-69a0-decc-96a4-b39fee54945c/Untitled.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -1535,18 +1759,64 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/im-o-k/905206471"
+        "url": "https://music.apple.com/cn/album/%E5%94%B1%E9%81%8A/965771664"
+      },
+      {
+        "artistName": "方大同",
+        "id": "1579903639",
+        "name": "危險世界",
+        "releaseDate": "2014-04-11",
+        "kind": "albums",
+        "artistId": "201549024",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/d7/2a/35d72a0a-7e0c-fc2d-b2da-4bd030219997/190296501159.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E5%8D%B1%E9%9A%AA%E4%B8%96%E7%95%8C/1579903639"
+      },
+      {
+        "artistName": "林俊杰",
+        "id": "1071753622",
+        "name": "第二天堂(江南)",
+        "releaseDate": "2004-06-04",
+        "kind": "albums",
+        "artistId": "216635866",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/9b/98/eb/9b98ebae-69b1-8009-678c-65e94124e0a8/dj.cqtiyqmo.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E5%A0%82-%E6%B1%9F%E5%8D%97/1071753622"
       },
       {
         "artistName": "The Weeknd",
-        "id": "1603171516",
-        "name": "Dawn FM",
-        "releaseDate": "2022-01-07",
+        "id": "1795692220",
+        "name": "Hurry Up Tomorrow (Video Album)",
+        "releaseDate": "2025-02-11",
         "kind": "albums",
         "artistId": "479756766",
         "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/22/a9/2f22a9a6-5af1-5846-a44e-ba016724ed69/21UM1IM58860.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/f2/54/25f254a4-fb47-4149-0410-75ed463a77d1/ticket.qbamtedn.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "15",
@@ -1559,78 +1829,53 @@
             "url": "https://itunes.apple.com/cn/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/cn/album/dawn-fm/1603171516"
+        "url": "https://music.apple.com/cn/album/hurry-up-tomorrow-video-album/1795692220"
       },
       {
-        "artistName": "Olivia Dean",
-        "id": "1817609404",
-        "name": "The Art of Loving",
-        "releaseDate": "2025-09-26",
+        "artistName": "方大同",
+        "id": "577983280",
+        "name": "回到未来",
+        "releaseDate": "2012-12-12",
         "kind": "albums",
-        "artistId": "1487253329",
-        "artistUrl": "https://music.apple.com/cn/artist/olivia-dean/1487253329",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+        "artistId": "201549024",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/41/8c/91418cce-4b5b-a7a7-cf54-858af87966e3/dj.munrszcb.jpg/100x93bb.jpg",
         "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
           {
             "genreId": "14",
             "name": "国际流行",
             "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/cn/album/the-art-of-loving/1817609404"
+        "url": "https://music.apple.com/cn/album/%E5%9B%9E%E5%88%B0%E6%9C%AA%E4%BE%86/577983280"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "1547315522",
-        "name": "evermore (deluxe version)",
-        "releaseDate": "2020-12-11",
+        "artistName": "徐佳莹",
+        "id": "672648486",
+        "name": "LaLa首张创作专辑",
+        "releaseDate": "2009-05-29",
         "kind": "albums",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/e3/94/44e3945f-d613-09f8-538a-aba063d59358/20UM1IM14847.rgb.jpg/100x100bb.jpg",
+        "artistId": "387317532",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%BE%90%E4%BD%B3%E8%8E%B9/387317532",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/43/52/5e/43525e86-9c47-cb57-5ca5-a374aa7afa40/LaLa.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "20",
-            "name": "另类音乐",
-            "url": "https://itunes.apple.com/cn/genre/id20"
-          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/evermore-deluxe-version/1547315522"
-      },
-      {
-        "artistName": "Taylor Swift",
-        "id": "1528112358",
-        "name": "folklore (deluxe version)",
-        "releaseDate": "2020-07-24",
-        "kind": "albums",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/80/dc/b580dca0-349d-036b-e09b-bd849f6affd8/20UMGIM64216.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "20",
-            "name": "另类音乐",
-            "url": "https://itunes.apple.com/cn/genre/id20"
           },
           {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/folklore-deluxe-version/1528112358"
+        "url": "https://music.apple.com/cn/album/%E5%BE%90%E4%BD%B3%E7%91%A9lala%E9%A6%96%E5%BC%B5%E5%89%B5%E4%BD%9C%E5%B0%88%E8%BC%AF/672648486"
       },
       {
         "artistName": "JENNIE",
@@ -1662,93 +1907,6 @@
         "url": "https://music.apple.com/cn/album/ruby/1795979743"
       },
       {
-        "artistName": "陈奕迅",
-        "id": "1490822198",
-        "name": "H3M (Remastered 2019)",
-        "releaseDate": "2009-03-23",
-        "kind": "albums",
-        "artistId": "137938148",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/23/44/45/23444597-a9a1-b288-f6f4-249a454a105f/19UM1IM04341.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/h3m-remastered-2019/1490822198"
-      },
-      {
-        "artistName": "赵雷",
-        "id": "1722409787",
-        "name": "署前街少年",
-        "releaseDate": "2022-08-29",
-        "kind": "albums",
-        "artistId": "937112027",
-        "artistUrl": "https://music.apple.com/cn/artist/%E8%B5%B5%E9%9B%B7/937112027",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3e/fc/be/3efcbe87-236a-ad35-98c0-b075cd95a1b4/6976364784976.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E7%BD%B2%E5%89%8D%E8%A1%97%E5%B0%91%E5%B9%B4/1722409787"
-      },
-      {
-        "artistName": "林俊杰",
-        "id": "1071753622",
-        "name": "第二天堂(江南)",
-        "releaseDate": "2004-06-04",
-        "kind": "albums",
-        "artistId": "216635866",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/9b/98/eb/9b98ebae-69b1-8009-678c-65e94124e0a8/dj.cqtiyqmo.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E5%A0%82-%E6%B1%9F%E5%8D%97/1071753622"
-      },
-      {
-        "artistName": "方大同",
-        "id": "1579903639",
-        "name": "危險世界",
-        "releaseDate": "2014-04-11",
-        "kind": "albums",
-        "artistId": "201549024",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/d7/2a/35d72a0a-7e0c-fc2d-b2da-4bd030219997/190296501159.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%8D%B1%E9%9A%AA%E4%B8%96%E7%95%8C/1579903639"
-      },
-      {
         "artistName": "Taylor Swift",
         "id": "1445888258",
         "name": "1989",
@@ -1777,89 +1935,20 @@
         "url": "https://music.apple.com/cn/album/1989/1445888258"
       },
       {
-        "artistName": "陈奕迅",
-        "id": "667921627",
-        "name": "2013 陈奕迅 Music Life 精选",
-        "releaseDate": "2013-06-29",
+        "artistName": "Drake",
+        "id": "6769568449",
+        "name": "ICEMAN",
+        "releaseDate": "2026-05-15",
         "kind": "albums",
-        "artistId": "137938148",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/1b/fd/52/1bfd52f1-8fe8-9407-d459-0ec38092dca8/eason_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/2013-%E9%99%B3%E5%A5%95%E8%BF%85-music-life-%E7%B2%BE%E9%81%B8/667921627"
-      },
-      {
-        "artistName": "王菲",
-        "id": "966481932",
-        "name": "只爱陌生人",
-        "releaseDate": "1999-10-14",
-        "kind": "albums",
-        "artistId": "41760704",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E8%8F%B2/41760704",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/4c/c4/ac4cc4fd-be41-f478-9b4e-32199fd5878c/Untitled.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%8F%AA%E6%84%9B%E9%99%8C%E7%94%9F%E4%BA%BA/966481932"
-      },
-      {
-        "artistName": "方大同",
-        "id": "220365864",
-        "name": "爱爱爱",
-        "releaseDate": "2006-12-31",
-        "kind": "albums",
-        "artistId": "201549024",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/d0/e5/mzi.kdgffvqb.jpg/100x110bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E6%84%9B%E6%84%9B%E6%84%9B/220365864"
-      },
-      {
-        "artistName": "The Weeknd",
-        "id": "1795692220",
-        "name": "Hurry Up Tomorrow (Video Album)",
-        "releaseDate": "2025-02-11",
-        "kind": "albums",
-        "artistId": "479756766",
-        "artistUrl": "https://music.apple.com/cn/artist/the-weeknd/479756766",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/cn/artist/drake/271256",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/f2/54/25f254a4-fb47-4149-0410-75ed463a77d1/ticket.qbamtedn.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
+            "genreId": "18",
+            "name": "嘻哈/说唱",
+            "url": "https://itunes.apple.com/cn/genre/id18"
           },
           {
             "genreId": "34",
@@ -1867,7 +1956,54 @@
             "url": "https://itunes.apple.com/cn/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/cn/album/hurry-up-tomorrow-video-album/1795692220"
+        "url": "https://music.apple.com/cn/album/iceman/6769568449"
+      },
+      {
+        "artistName": "郑秀文",
+        "id": "6839147878",
+        "name": "Power of Love",
+        "releaseDate": "2026-12-28",
+        "kind": "albums",
+        "artistId": "68360813",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%83%91%E7%A7%80%E6%96%87/68360813",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/70/6e/3e706eb5-1ef6-e723-5450-c717e8e60110/1200220547524.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/power-of-love/6839147878"
+      },
+      {
+        "artistName": "Ariana Grande",
+        "id": "1771037153",
+        "name": "eternal sunshine (slightly deluxe and also live)",
+        "releaseDate": "2024-03-08",
+        "kind": "albums",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/30/c0/6b30c0b0-2379-be7c-2bd4-897104419efd/24UM1IM04184.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/eternal-sunshine-slightly-deluxe-and-also-live/1771037153"
       },
       {
         "artistName": "Taylor Swift",
@@ -1893,27 +2029,28 @@
         "url": "https://music.apple.com/cn/album/reputation/1440933849"
       },
       {
-        "artistName": "方大同",
-        "id": "577983280",
-        "name": "回到未来",
-        "releaseDate": "2012-12-12",
+        "artistName": "Taylor Swift",
+        "id": "1547315522",
+        "name": "evermore (deluxe version)",
+        "releaseDate": "2020-12-11",
         "kind": "albums",
-        "artistId": "201549024",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/41/8c/91418cce-4b5b-a7a7-cf54-858af87966e3/dj.munrszcb.jpg/100x93bb.jpg",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/e3/94/44e3945f-d613-09f8-538a-aba063d59358/20UM1IM14847.rgb.jpg/100x100bb.jpg",
         "genres": [
+          {
+            "genreId": "20",
+            "name": "另类音乐",
+            "url": "https://itunes.apple.com/cn/genre/id20"
+          },
           {
             "genreId": "34",
             "name": "音乐",
             "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%9B%9E%E5%88%B0%E6%9C%AA%E4%BE%86/577983280"
+        "url": "https://music.apple.com/cn/album/evermore-deluxe-version/1547315522"
       },
       {
         "artistName": "Ariana Grande",
@@ -1940,14 +2077,84 @@
         "url": "https://music.apple.com/cn/album/thank-u-next-bonus-videos/1544323604"
       },
       {
-        "artistName": "NCT DREAM",
-        "id": "6827483714",
-        "name": "DREAM AFTER DREAM",
-        "releaseDate": "2026-11-09",
+        "artistName": "杨丞琳",
+        "id": "352569300",
+        "name": "雨爱 (缤纷庆功版)",
+        "releaseDate": "2010-02-02",
         "kind": "albums",
-        "artistId": "1208839599",
-        "artistUrl": "https://music.apple.com/cn/artist/nct-dream/1208839599",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/12/b9/9a12b999-8abc-b0c2-ba6e-7729562eaab6/888735957383.png/100x100bb.jpg",
+        "artistId": "299846702",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%A8%E4%B8%9E%E7%90%B3/299846702",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/51/39/075139cf-7910-68c9-7c91-c6c000718794/mzi.vmzravef.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E9%9B%A8%E6%84%9B-%E7%B9%BD%E7%B4%9B%E6%85%B6%E5%8A%9F%E7%89%88/352569300"
+      },
+      {
+        "artistName": "方大同",
+        "id": "272875165",
+        "name": "未来",
+        "releaseDate": "2007-12-28",
+        "kind": "albums",
+        "artistId": "201549024",
+        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/35/6c/mzi.slgaieio.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E6%9C%AA%E4%BE%86/272875165"
+      },
+      {
+        "artistName": "单依纯",
+        "id": "1864543075",
+        "name": "纯妹妹",
+        "releaseDate": "2025-12-28",
+        "kind": "albums",
+        "artistId": "1546181214",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/a5/ad/66a5ad30-4106-a2e5-3400-54983e51bfdf/4896004765894.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E7%BA%AF%E5%A6%B9%E5%A6%B9/1864543075"
+      },
+      {
+        "artistName": "CODE KUNST",
+        "id": "6841269747",
+        "name": "Prankstar",
+        "releaseDate": "2026-12-03",
+        "kind": "albums",
+        "artistId": "808626855",
+        "artistUrl": "https://music.apple.com/cn/artist/code-kunst/808626855",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "51",
@@ -1963,32 +2170,14 @@
             "genreId": "14",
             "name": "国际流行",
             "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/dream-after-dream/6827483714"
-      },
-      {
-        "artistName": "徐佳莹",
-        "id": "672648486",
-        "name": "LaLa首张创作专辑",
-        "releaseDate": "2009-05-29",
-        "kind": "albums",
-        "artistId": "387317532",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%BE%90%E4%BD%B3%E8%8E%B9/387317532",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/43/52/5e/43525e86-9c47-cb57-5ca5-a374aa7afa40/LaLa.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
           },
           {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%BE%90%E4%BD%B3%E7%91%A9lala%E9%A6%96%E5%BC%B5%E5%89%B5%E4%BD%9C%E5%B0%88%E8%BC%AF/672648486"
+        "url": "https://music.apple.com/cn/album/prankstar/6841269747"
       },
       {
         "artistName": "梁静茹",
@@ -2012,6 +2201,30 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/%E5%88%AB%E5%86%8D%E4%B8%BA%E4%BB%96%E6%B5%81%E6%B3%AA/1095630068"
+      },
+      {
+        "artistName": "Daniel Caesar",
+        "id": "1681322859",
+        "name": "NEVER ENOUGH (Bonus Version)",
+        "releaseDate": "2023-04-07",
+        "kind": "albums",
+        "artistId": "1019899019",
+        "artistUrl": "https://music.apple.com/cn/artist/daniel-caesar/1019899019",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/e3/8e/36e38e7e-94ec-dbcd-f23c-0890e1a9518f/22UM1IM44821.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/灵魂乐",
+            "url": "https://itunes.apple.com/cn/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/never-enough-bonus-version/1681322859"
       },
       {
         "artistName": "NewJeans",
@@ -2065,246 +2278,6 @@
         "url": "https://music.apple.com/cn/album/%E6%9C%89%E7%90%86%E6%83%B3/1072339647"
       },
       {
-        "artistName": "Frank Ocean",
-        "id": "1146195596",
-        "name": "Blonde",
-        "releaseDate": "2016-08-20",
-        "kind": "albums",
-        "artistId": "442122051",
-        "artistUrl": "https://music.apple.com/cn/artist/frank-ocean/442122051",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/blonde/1146195596"
-      },
-      {
-        "artistName": "杨丞琳",
-        "id": "352569300",
-        "name": "雨爱 (缤纷庆功版)",
-        "releaseDate": "2010-02-02",
-        "kind": "albums",
-        "artistId": "299846702",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%9D%A8%E4%B8%9E%E7%90%B3/299846702",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/51/39/075139cf-7910-68c9-7c91-c6c000718794/mzi.vmzravef.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E9%9B%A8%E6%84%9B-%E7%B9%BD%E7%B4%9B%E6%85%B6%E5%8A%9F%E7%89%88/352569300"
-      },
-      {
-        "artistName": "方大同",
-        "id": "272875165",
-        "name": "未来",
-        "releaseDate": "2007-12-28",
-        "kind": "albums",
-        "artistId": "201549024",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%96%B9%E5%A4%A7%E5%90%8C/201549024",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/35/6c/mzi.slgaieio.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E6%9C%AA%E4%BE%86/272875165"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1771037153",
-        "name": "eternal sunshine (slightly deluxe and also live)",
-        "releaseDate": "2024-03-08",
-        "kind": "albums",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/cn/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/30/c0/6b30c0b0-2379-be7c-2bd4-897104419efd/24UM1IM04184.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/eternal-sunshine-slightly-deluxe-and-also-live/1771037153"
-      },
-      {
-        "artistName": "王力宏",
-        "id": "1528146376",
-        "name": "十八般武艺",
-        "releaseDate": "2010-08-12",
-        "kind": "albums",
-        "artistId": "117741179",
-        "artistUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/94/01/3e94013b-17f0-09e9-69ce-4ab94e1507da/18_Material_arts.png/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%8D%81%E5%85%AB%E8%88%AC%E6%AD%A6%E8%97%9D/1528146376"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1560274125",
-        "name": "Justice (Triple Chucks Deluxe)",
-        "releaseDate": "2021-03-26",
-        "kind": "albums",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fa/f6/73/faf67312-2b15-87a8-36e3-5968f5e9324d/21UMGIM20642.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/justice-triple-chucks-deluxe/1560274125"
-      },
-      {
-        "artistName": "Drake",
-        "id": "6769568449",
-        "name": "ICEMAN",
-        "releaseDate": "2026-05-15",
-        "kind": "albums",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/cn/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "嘻哈/说唱",
-            "url": "https://itunes.apple.com/cn/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/iceman/6769568449"
-      },
-      {
-        "artistName": "孙燕姿",
-        "id": "541856819",
-        "name": "这一刻",
-        "releaseDate": "2003-08-19",
-        "kind": "albums",
-        "artistId": "83405200",
-        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/91/d7/8a91d731-cdb1-01b5-17a9-c88cf66d6e01/5050466855725.jpg/100x90bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/the-moment/541856819"
-      },
-      {
-        "artistName": "梁静茹",
-        "id": "1097016060",
-        "name": "崇拜",
-        "releaseDate": "2007-11-09",
-        "kind": "albums",
-        "artistId": "531134701",
-        "artistUrl": "https://music.apple.com/cn/artist/%E6%A2%81%E9%9D%99%E8%8C%B9/531134701",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/6c/9f/c46c9ffa-dffd-37d9-8bd7-129b24f880ba/BD0009-_-_J_ADORE.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/%E5%B4%87%E6%8B%9C/1097016060"
-      },
-      {
-        "artistName": "Daniel Caesar",
-        "id": "1681322859",
-        "name": "NEVER ENOUGH (Bonus Version)",
-        "releaseDate": "2023-04-07",
-        "kind": "albums",
-        "artistId": "1019899019",
-        "artistUrl": "https://music.apple.com/cn/artist/daniel-caesar/1019899019",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/e3/8e/36e38e7e-94ec-dbcd-f23c-0890e1a9518f/22UM1IM44821.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/灵魂乐",
-            "url": "https://itunes.apple.com/cn/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/never-enough-bonus-version/1681322859"
-      },
-      {
         "artistName": "卢广仲",
         "id": "1839368226",
         "name": "HeartBreakFast 伤心早餐店",
@@ -2326,62 +2299,6 @@
           }
         ],
         "url": "https://music.apple.com/cn/album/heartbreakfast-%E5%82%B7%E5%BF%83%E6%97%A9%E9%A4%90%E5%BA%97/1839368226"
-      },
-      {
-        "artistName": "陈奕迅",
-        "id": "1720091272",
-        "name": "What's Going On...? (2nd Edition)",
-        "releaseDate": "2007-01-25",
-        "kind": "albums",
-        "artistId": "137938148",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/11/bf/0311bf1b-3b72-6b4f-6f24-499a0ad14419/23UM1IM63624.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/whats-going-on-2nd-edition/1720091272"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1440650852",
-        "name": "Believe (Deluxe Edition)",
-        "releaseDate": "2012-06-15",
-        "kind": "albums",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/cn/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "国际流行",
-            "url": "https://itunes.apple.com/cn/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "音乐",
-            "url": "https://itunes.apple.com/cn/genre/id34"
-          },
-          {
-            "genreId": "21",
-            "name": "摇滚",
-            "url": "https://itunes.apple.com/cn/genre/id21"
-          },
-          {
-            "genreId": "17",
-            "name": "舞曲",
-            "url": "https://itunes.apple.com/cn/genre/id17"
-          }
-        ],
-        "url": "https://music.apple.com/cn/album/believe-deluxe-edition/1440650852"
       },
       {
         "artistName": "ROSÉ",
@@ -2413,14 +2330,37 @@
         "url": "https://music.apple.com/cn/album/rosie/1771105914"
       },
       {
-        "artistName": "陈粒",
-        "id": "1421692907",
-        "name": "小梦大半",
-        "releaseDate": "2016-07-26",
+        "artistName": "Taylor Swift",
+        "id": "1713845538",
+        "name": "1989 (Taylor's Version) [Deluxe]",
+        "releaseDate": "2023-10-27",
         "kind": "albums",
-        "artistId": "1138469250",
-        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E7%B2%92/1138469250",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/f8/ab/aff8abed-e8f5-1c4b-67a7-860eceb15c59/cover.jpg/100x100bb.jpg",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/cn/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/35/6c/8e356cc2-0be4-b83b-d29e-b578623df2ac/23UM1IM34052.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/1989-taylors-version-deluxe/1713845538"
+      },
+      {
+        "artistName": "陈奕迅",
+        "id": "1720091272",
+        "name": "What's Going On...? (2nd Edition)",
+        "releaseDate": "2007-01-25",
+        "kind": "albums",
+        "artistId": "137938148",
+        "artistUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/11/bf/0311bf1b-3b72-6b4f-6f24-499a0ad14419/23UM1IM63624.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -2433,7 +2373,53 @@
             "url": "https://itunes.apple.com/cn/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/cn/album/%E5%B0%8F%E6%A2%A6%E5%A4%A7%E5%8D%8A/1421692907"
+        "url": "https://music.apple.com/cn/album/whats-going-on-2nd-edition/1720091272"
+      },
+      {
+        "artistName": "孙燕姿",
+        "id": "541856819",
+        "name": "这一刻",
+        "releaseDate": "2003-08-19",
+        "kind": "albums",
+        "artistId": "83405200",
+        "artistUrl": "https://music.apple.com/cn/artist/%E5%AD%99%E7%87%95%E5%A7%BF/83405200",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/91/d7/8a91d731-cdb1-01b5-17a9-c88cf66d6e01/5050466855725.jpg/100x90bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/the-moment/541856819"
+      },
+      {
+        "artistName": "五月天",
+        "id": "1158763922",
+        "name": "自传",
+        "releaseDate": "2016-07-21",
+        "kind": "albums",
+        "artistId": "369211611",
+        "artistUrl": "https://music.apple.com/cn/artist/%E4%BA%94%E6%9C%88%E5%A4%A9/369211611",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/a0/f1/64a0f1b8-a36b-ff10-509a-9a8f5fef53ff/dj.zfoqlnar.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "音乐",
+            "url": "https://itunes.apple.com/cn/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "国际流行",
+            "url": "https://itunes.apple.com/cn/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/cn/album/%E8%87%AA%E5%82%B3/1158763922"
       }
     ]
   }

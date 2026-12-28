@@ -14,7 +14,7 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "us",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 21 Dec 2026 12:00:05 +0000",
+    "updated": "Mon, 28 Dec 2026 13:25:32 +0000",
     "results": [
       {
         "artistName": "Drake & Qendresa",
@@ -85,20 +85,21 @@
         "url": "https://music.apple.com/us/music-video/high-fives/6818210116"
       },
       {
-        "artistName": "Justin Bieber",
-        "id": "1440641437",
-        "name": "Mistletoe",
-        "releaseDate": "2011-11-01",
+        "artistName": "Rod Wave",
+        "id": "6781873415",
+        "name": "Hustle",
+        "releaseDate": "2026-08-28",
         "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/us/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cc/a6/e1/cca6e1be-f5c2-44cf-1aca-04e687931a38/11UMGIM34853.crop.jpg/100x56mv.jpg",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c5/bd/ab/c5bdab48-ee3c-9baa-5c42-c485644dea49/1968745413570126.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Holiday"
+            "name": "Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/mistletoe/1440641437"
+        "url": "https://music.apple.com/us/music-video/hustle/6781873415"
       },
       {
         "artistName": "Drake",
@@ -118,6 +119,22 @@
         "url": "https://music.apple.com/us/music-video/quebec/6818210126"
       },
       {
+        "artistName": "Rod Wave",
+        "id": "6781873417",
+        "name": "Feed The Streets",
+        "releaseDate": "2026-08-28",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ce/84/c2/ce84c2e0-2109-9dd8-9c2a-e442b7d57517/1968745413570127.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/feed-the-streets/6781873417"
+      },
+      {
         "artistName": "Drake",
         "id": "6818210117",
         "name": "I’m Spent",
@@ -133,39 +150,6 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/im-spent/6818210117"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "6781873415",
-        "name": "Hustle",
-        "releaseDate": "2026-08-28",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c5/bd/ab/c5bdab48-ee3c-9baa-5c42-c485644dea49/1968745413570126.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/hustle/6781873415"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "6781873417",
-        "name": "Feed The Streets",
-        "releaseDate": "2026-08-28",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ce/84/c2/ce84c2e0-2109-9dd8-9c2a-e442b7d57517/1968745413570127.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/feed-the-streets/6781873417"
       },
       {
         "artistName": "Drake",
@@ -251,23 +235,6 @@
         "url": "https://music.apple.com/us/music-video/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6837352006"
       },
       {
-        "artistName": "Yungeen Ace",
-        "id": "6834069544",
-        "name": "Love You So Bad",
-        "releaseDate": "2026-12-18",
-        "kind": "music-videos",
-        "artistId": "1348100662",
-        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/ca/d7/8fcad793-df05-922d-b1fa-f70ea947b833/808391415812_1_18.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/love-you-so-bad/6834069544"
-      },
-      {
         "artistName": "Drake",
         "id": "6818210132",
         "name": "Classic",
@@ -283,40 +250,6 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/classic/6818210132"
-      },
-      {
-        "artistName": "Yungeen Ace",
-        "id": "6834069550",
-        "name": "30 Days 30 Nights",
-        "releaseDate": "2026-12-18",
-        "kind": "music-videos",
-        "artistId": "1348100662",
-        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/81/1a/2b/811a2bbf-ed01-51a1-97f7-b09040e9c85e/ticket.hbngfpxc.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/30-days-30-nights/6834069550"
-      },
-      {
-        "artistName": "Yungeen Ace",
-        "id": "6834069552",
-        "name": "Bounce Out",
-        "releaseDate": "2026-12-18",
-        "kind": "music-videos",
-        "artistId": "1348100662",
-        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/29/b3/2929b338-587f-9de5-2fa3-bcc16ed1419d/ticket.tbqdngpf.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/bounce-out/6834069552"
       },
       {
         "artistName": "Rich Gang",
@@ -336,21 +269,21 @@
         "url": "https://music.apple.com/us/music-video/tell-em-feat-young-thug-rich-homie-quan/1445059104"
       },
       {
-        "artistName": "NoCap",
-        "id": "6776432326",
-        "name": "Leverage",
-        "releaseDate": "2026-10-01",
+        "artistName": "Frank Ocean",
+        "id": "1143705097",
+        "name": "Endless",
+        "releaseDate": "2016-08-19",
         "kind": "music-videos",
-        "artistId": "1237732480",
-        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
+        "artistId": "442122051",
+        "artistUrl": "https://music.apple.com/us/artist/frank-ocean/442122051",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/19/fe/8d19fe64-5314-46b2-c6db-89b9fcc74dd2/USATV2605301.sca1.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/9f/b5/5b/9fb55bdc-bb94-846c-569a-372d9eba8575/USUV71602259.jpg/100x38mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop/Rap"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/leverage/6776432326"
+        "url": "https://music.apple.com/us/music-video/endless/1143705097"
       },
       {
         "artistName": "Rod Wave",
@@ -370,20 +303,20 @@
         "url": "https://music.apple.com/us/music-video/fall-fast-in-love/1772368704"
       },
       {
-        "artistName": "Beyoncé & Walter Williams",
-        "id": "1437689281",
-        "name": "He Still Loves Me",
-        "releaseDate": "2003-01-01",
+        "artistName": "Justin Bieber",
+        "id": "1440641437",
+        "name": "Mistletoe",
+        "releaseDate": "2011-11-01",
         "kind": "music-videos",
-        "artistId": "1419227",
-        "artistUrl": "https://music.apple.com/us/artist/beyonc%C3%A9/1419227",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ba/2c/b9/ba2cb905-4e97-f74c-848d-0ba975a2f0e7/dj.asmzthiu.jpg/100x75mv.jpg",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/us/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/cc/a6/e1/cca6e1be-f5c2-44cf-1aca-04e687931a38/11UMGIM34853.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "Holiday"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/he-still-loves-me/1437689281"
+        "url": "https://music.apple.com/us/music-video/mistletoe/1440641437"
       },
       {
         "artistName": "Rod Wave",
@@ -404,37 +337,20 @@
       },
       {
         "artistName": "NoCap",
-        "id": "6776432328",
-        "name": "Basic Burner",
+        "id": "6776432326",
+        "name": "Leverage",
         "releaseDate": "2026-10-01",
         "kind": "music-videos",
         "artistId": "1237732480",
         "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/24/12/c4/2412c4b3-c710-a07e-d573-2a803e9e0503/USATV2605219.sca1.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/19/fe/8d19fe64-5314-46b2-c6db-89b9fcc74dd2/USATV2605301.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/basic-burner/6776432328"
-      },
-      {
-        "artistName": "NoCap",
-        "id": "6776432329",
-        "name": "Angels Smile",
-        "releaseDate": "2026-10-01",
-        "kind": "music-videos",
-        "artistId": "1237732480",
-        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/64/76/d5647620-8137-3754-ea9d-ef769e7fa22e/USATV2605218.sca1.jpg/100x101mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/angels-smile/6776432329"
+        "url": "https://music.apple.com/us/music-video/leverage/6776432326"
       },
       {
         "artistName": "Rod Wave",
@@ -471,21 +387,55 @@
         "url": "https://music.apple.com/us/music-video/come-see-me/1705142470"
       },
       {
-        "artistName": "Rod Wave",
-        "id": "1705142664",
-        "name": "Fight The Feeling",
-        "releaseDate": "2023-03-31",
+        "artistName": "NoCap",
+        "id": "6776432328",
+        "name": "Basic Burner",
+        "releaseDate": "2026-10-01",
         "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artistId": "1237732480",
+        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/7c/3b/ac/7c3bacf2-6688-e5ef-2e20-7ffc02c07e31/1968714364340121.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/24/12/c4/2412c4b3-c710-a07e-d573-2a803e9e0503/USATV2605219.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Rap"
+            "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/fight-the-feeling/1705142664"
+        "url": "https://music.apple.com/us/music-video/basic-burner/6776432328"
+      },
+      {
+        "artistName": "NoCap",
+        "id": "6776432329",
+        "name": "Angels Smile",
+        "releaseDate": "2026-10-01",
+        "kind": "music-videos",
+        "artistId": "1237732480",
+        "artistUrl": "https://music.apple.com/us/artist/nocap/1237732480",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/64/76/d5647620-8137-3754-ea9d-ef769e7fa22e/USATV2605218.sca1.jpg/100x101mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/angels-smile/6776432329"
+      },
+      {
+        "artistName": "Yungeen Ace",
+        "id": "6834069544",
+        "name": "Love You So Bad",
+        "releaseDate": "2026-12-18",
+        "kind": "music-videos",
+        "artistId": "1348100662",
+        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8f/ca/d7/8fcad793-df05-922d-b1fa-f70ea947b833/808391415812_1_18.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/love-you-so-bad/6834069544"
       },
       {
         "artistName": "Cosculluela",
@@ -503,6 +453,39 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/dm-feat-mueka/1154273199"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1705142664",
+        "name": "Fight The Feeling",
+        "releaseDate": "2023-03-31",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/7c/3b/ac/7c3bacf2-6688-e5ef-2e20-7ffc02c07e31/1968714364340121.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/fight-the-feeling/1705142664"
+      },
+      {
+        "artistName": "Beyoncé & Walter Williams",
+        "id": "1437689281",
+        "name": "He Still Loves Me",
+        "releaseDate": "2003-01-01",
+        "kind": "music-videos",
+        "artistId": "1419227",
+        "artistUrl": "https://music.apple.com/us/artist/beyonc%C3%A9/1419227",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ba/2c/b9/ba2cb905-4e97-f74c-848d-0ba975a2f0e7/dj.asmzthiu.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/he-still-loves-me/1437689281"
       },
       {
         "artistName": "Lil Durk",
@@ -572,6 +555,40 @@
         "url": "https://music.apple.com/us/music-video/superhuman-feat-keri-hilson/293390968"
       },
       {
+        "artistName": "Yungeen Ace",
+        "id": "6834069550",
+        "name": "30 Days 30 Nights",
+        "releaseDate": "2026-12-18",
+        "kind": "music-videos",
+        "artistId": "1348100662",
+        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/81/1a/2b/811a2bbf-ed01-51a1-97f7-b09040e9c85e/ticket.hbngfpxc.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/30-days-30-nights/6834069550"
+      },
+      {
+        "artistName": "Yungeen Ace",
+        "id": "6834069552",
+        "name": "Bounce Out",
+        "releaseDate": "2026-12-18",
+        "kind": "music-videos",
+        "artistId": "1348100662",
+        "artistUrl": "https://music.apple.com/us/artist/yungeen-ace/1348100662",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/29/b3/2929b338-587f-9de5-2fa3-bcc16ed1419d/ticket.tbqdngpf.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/bounce-out/6834069552"
+      },
+      {
         "artistName": "Dru Hill",
         "id": "1535279731",
         "name": "We're Not Making Love No More",
@@ -605,37 +622,20 @@
         "url": "https://music.apple.com/us/music-video/fdo/6798347081"
       },
       {
-        "artistName": "Tate McRae",
-        "id": "6823265158",
-        "name": "Housewife",
-        "releaseDate": "2026-10-15",
+        "artistName": "Fleetwood Mac",
+        "id": "1491535434",
+        "name": "Silver Springs (Live at Warner Brothers Studios, Burbank, CA, 5/23/1997)",
+        "releaseDate": "1997-05-23",
         "kind": "music-videos",
-        "artistId": "1446365464",
-        "artistUrl": "https://music.apple.com/us/artist/tate-mcrae/1446365464",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/62/87/94/62879474-c631-1382-da11-1f174bc5cd05/1968748401600101.jpg/100x56mv.jpg",
+        "artistId": "158038",
+        "artistUrl": "https://music.apple.com/us/artist/fleetwood-mac/158038",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/9c/4c/fe/9c4cfed9-94c3-915a-37f3-572e961a76b4/USWBV1901519.sca1.jpg/100x75mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/housewife/6823265158"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1581532231",
-        "name": "SoulFly",
-        "releaseDate": "2021-08-19",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/72/e1/8b/72e18b81-09ad-d86a-a5b3-94fb0ef669dd/dj.avxbitwd.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/soulfly/1581532231"
+        "url": "https://music.apple.com/us/music-video/silver-springs-live-at-warner-brothers-studios-burbank/1491535434"
       },
       {
         "artistName": "Rod Wave",
@@ -656,23 +656,6 @@
       },
       {
         "artistName": "Olivia Rodrigo",
-        "id": "1582275119",
-        "name": "drivers license",
-        "releaseDate": "2021-06-02",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/47/ff/65/47ff65b6-82bf-6a0a-4ecd-942ad4b45e17/20UM1IM17122.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/drivers-license/1582275119"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
         "id": "1582275120",
         "name": "deja vu",
         "releaseDate": "2021-06-02",
@@ -689,36 +672,20 @@
         "url": "https://music.apple.com/us/music-video/deja-vu/1582275120"
       },
       {
-        "artistName": "Bruno Mars & Zane Lowe",
-        "id": "6846342170",
-        "name": "Bruno Mars: The Zane Lowe Interview",
-        "releaseDate": "2026-12-14",
+        "artistName": "Tate McRae",
+        "id": "6823265158",
+        "name": "Housewife",
+        "releaseDate": "2026-10-15",
         "kind": "music-videos",
-        "artistId": "278873078",
-        "artistUrl": "https://music.apple.com/us/artist/bruno-mars/278873078",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/8b/1f/ee8b1fa4-24f2-2489-8996-f063f353c44d/TN-MS-WW-Zane_BrunoMars_20261202-AUC_Episode.png/100x56mv.jpg",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/us/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/62/87/94/62879474-c631-1382-da11-1f174bc5cd05/1968748401600101.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/bruno-mars-the-zane-lowe-interview/6846342170"
-      },
-      {
-        "artistName": "Fleetwood Mac",
-        "id": "1491535434",
-        "name": "Silver Springs (Live at Warner Brothers Studios, Burbank, CA, 5/23/1997)",
-        "releaseDate": "1997-05-23",
-        "kind": "music-videos",
-        "artistId": "158038",
-        "artistUrl": "https://music.apple.com/us/artist/fleetwood-mac/158038",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/9c/4c/fe/9c4cfed9-94c3-915a-37f3-572e961a76b4/USWBV1901519.sca1.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/silver-springs-live-at-warner-brothers-studios-burbank/1491535434"
+        "url": "https://music.apple.com/us/music-video/housewife/6823265158"
       },
       {
         "artistName": "Tate McRae",
@@ -738,36 +705,37 @@
       },
       {
         "artistName": "Olivia Rodrigo",
-        "id": "6831325047",
-        "name": "take me home (4 christmas)",
-        "releaseDate": "2026-11-05",
+        "id": "1582275119",
+        "name": "drivers license",
+        "releaseDate": "2021-06-02",
         "kind": "music-videos",
         "artistId": "979458609",
         "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/45/2e/e3/452ee35c-b5a6-fea6-d573-8b4117d5dbbd/26UM1IM42961.crop.jpg/100x75mv.jpg",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/47/ff/65/47ff65b6-82bf-6a0a-4ecd-942ad4b45e17/20UM1IM17122.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/take-me-home-4-christmas/6831325047"
+        "url": "https://music.apple.com/us/music-video/drivers-license/1582275119"
       },
       {
-        "artistName": "Hunxho",
-        "id": "6811157129",
-        "name": "Change My Ways",
-        "releaseDate": "2026-09-18",
+        "artistName": "Rod Wave",
+        "id": "1581532231",
+        "name": "SoulFly",
+        "releaseDate": "2021-08-19",
         "kind": "music-videos",
-        "artistId": "1266800437",
-        "artistUrl": "https://music.apple.com/us/artist/hunxho/1266800437",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/cc/75/47/cc75477d-530d-68df-4170-d5e08e9be8b1/USATV2604408.sca1.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/72/e1/8b/72e18b81-09ad-d86a-a5b3-94fb0ef669dd/dj.avxbitwd.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/change-my-ways/6811157129"
+        "url": "https://music.apple.com/us/music-video/soulfly/1581532231"
       },
       {
         "artistName": "Shakira & Burna Boy",
@@ -784,141 +752,6 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/dai-dai/1896817434"
-      },
-      {
-        "artistName": "Loe Shimmy",
-        "id": "6790948598",
-        "name": "Body Dangerous",
-        "releaseDate": "2026-05-23",
-        "kind": "music-videos",
-        "artistId": "1506815992",
-        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/a1/74/6aa1744b-fba2-8e59-1cd2-7142e550e967/BodyDangerous.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/body-dangerous/6790948598"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1581532232",
-        "name": "Tombstone",
-        "releaseDate": "2021-08-19",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/ed/8c/47/ed8c4754-d88c-7df9-5a41-7f72577722a8/dj.ktyzusbb.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/tombstone/1581532232"
-      },
-      {
-        "artistName": "Loe Shimmy",
-        "id": "6790948595",
-        "name": "No Mileage",
-        "releaseDate": "2026-02-25",
-        "kind": "music-videos",
-        "artistId": "1506815992",
-        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/98/c6/77/98c67742-81d6-8e50-ed67-9b4bc6d68bd5/NoMileage.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/no-mileage/6790948595"
-      },
-      {
-        "artistName": "Loe Shimmy",
-        "id": "6790948599",
-        "name": "Bag Rite",
-        "releaseDate": "2026-07-15",
-        "kind": "music-videos",
-        "artistId": "1506815992",
-        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/2c/a7/572ca771-6da6-4f26-7d9c-f294d8bd420d/BagRite.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/bag-rite/6790948599"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1581532353",
-        "name": "Street Runner (Live From NPR's Tiny Desk Home Concert)",
-        "releaseDate": "2021-08-19",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c8/ea/eb/c8eaebef-e7b0-4c44-e7f8-f6959a4f62e2/8864494969830135.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/street-runner-live-from-nprs-tiny-desk-home-concert/1581532353"
-      },
-      {
-        "artistName": "EST Gee",
-        "id": "6810900370",
-        "name": "CALL SPITTA",
-        "releaseDate": "2026-01-05",
-        "kind": "music-videos",
-        "artistId": "1387365020",
-        "artistUrl": "https://music.apple.com/us/artist/est-gee/1387365020",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ce/ba/48/ceba4872-00e3-3f4c-a6ba-979c57e75e2f/26UMGIM90055.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/call-spitta/6810900370"
-      },
-      {
-        "artistName": "Salt-N-Pepa",
-        "id": "1615620088",
-        "name": "Shoop",
-        "releaseDate": "2008-01-01",
-        "kind": "music-videos",
-        "artistId": "80680",
-        "artistUrl": "https://music.apple.com/us/artist/salt-n-pepa/80680",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/05/2b/22/052b224f-11fd-6bb9-4c42-ceae4520d779/19UMGIM22232.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/shoop/1615620088"
-      },
-      {
-        "artistName": "Frank Ocean",
-        "id": "1143705097",
-        "name": "Endless",
-        "releaseDate": "2016-08-19",
-        "kind": "music-videos",
-        "artistId": "442122051",
-        "artistUrl": "https://music.apple.com/us/artist/frank-ocean/442122051",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/9f/b5/5b/9fb55bdc-bb94-846c-569a-372d9eba8575/USUV71602259.jpg/100x38mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/endless/1143705097"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -938,23 +771,6 @@
         "url": "https://music.apple.com/us/music-video/vampire/1736996227"
       },
       {
-        "artistName": "Hurricane Wisdom & Gunna",
-        "id": "6794421589",
-        "name": "YK Where It's Goin",
-        "releaseDate": "2026-08-07",
-        "kind": "music-videos",
-        "artistId": "1527844433",
-        "artistUrl": "https://music.apple.com/us/artist/hurricane-wisdom/1527844433",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/d5/9d/e0d59da9-845a-7478-f413-fd219d04bdc8/YK.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/yk-where-its-goin/6794421589"
-      },
-      {
         "artistName": "PARTYNEXTDOOR",
         "id": "1738703505",
         "name": "F o r  C e r t a i n",
@@ -969,6 +785,90 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/f-o-r-c-e-r-t-a-i-n/1738703505"
+      },
+      {
+        "artistName": "JYT",
+        "id": "6842687255",
+        "name": "Which One",
+        "releaseDate": "2026-12-10",
+        "kind": "music-videos",
+        "artistId": "1058722413",
+        "artistUrl": "https://music.apple.com/us/artist/jyt/1058722413",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/43/bf/8743bf07-2675-3db9-8d93-5fb3a4223466/26UM1IM53991.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/which-one/6842687255"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1581532232",
+        "name": "Tombstone",
+        "releaseDate": "2021-08-19",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/ed/8c/47/ed8c4754-d88c-7df9-5a41-7f72577722a8/dj.ktyzusbb.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/tombstone/1581532232"
+      },
+      {
+        "artistName": "EST Gee",
+        "id": "6810900370",
+        "name": "CALL SPITTA",
+        "releaseDate": "2026-01-05",
+        "kind": "music-videos",
+        "artistId": "1387365020",
+        "artistUrl": "https://music.apple.com/us/artist/est-gee/1387365020",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ce/ba/48/ceba4872-00e3-3f4c-a6ba-979c57e75e2f/26UMGIM90055.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/call-spitta/6810900370"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1736996573",
+        "name": "get him back!",
+        "releaseDate": "2023-09-12",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/22/84/d322840a-f6ec-9873-f9a1-1ae7c558b1ea/23UM1IM03853.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/get-him-back/1736996573"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1581532353",
+        "name": "Street Runner (Live From NPR's Tiny Desk Home Concert)",
+        "releaseDate": "2021-08-19",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c8/ea/eb/c8eaebef-e7b0-4c44-e7f8-f6959a4f62e2/8864494969830135.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/street-runner-live-from-nprs-tiny-desk-home-concert/1581532353"
       },
       {
         "artistName": "Ella Langley",
@@ -987,37 +887,21 @@
         "url": "https://music.apple.com/us/music-video/choosin-texas/1890296972"
       },
       {
-        "artistName": "Rod Wave",
-        "id": "1575642319",
-        "name": "Freestyle",
-        "releaseDate": "2020-08-07",
+        "artistName": "Hurricane Wisdom & Gunna",
+        "id": "6794421589",
+        "name": "YK Where It's Goin",
+        "releaseDate": "2026-08-07",
         "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artistId": "1527844433",
+        "artistUrl": "https://music.apple.com/us/artist/hurricane-wisdom/1527844433",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/b6/18/3a/b6183ac1-183f-428d-1ca1-85fd95b8c6a8/8083910920060134.jpg/100x44mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e0/d5/9d/e0d59da9-845a-7478-f413-fd219d04bdc8/YK.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/freestyle/1575642319"
-      },
-      {
-        "artistName": "Kehlani",
-        "id": "1885055435",
-        "name": "Folded",
-        "releaseDate": "2026-03-17",
-        "kind": "music-videos",
-        "artistId": "690126399",
-        "artistUrl": "https://music.apple.com/us/artist/kehlani/690126399",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/70/59/c0/7059c05e-95f5-69b2-4a03-d4072424c97e/USATV2502437.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/Soul"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/folded/1885055435"
+        "url": "https://music.apple.com/us/music-video/yk-where-its-goin/6794421589"
       },
       {
         "artistName": "Rod Wave",
@@ -1054,223 +938,105 @@
         "url": "https://music.apple.com/us/music-video/r-e-a-l-w-o-m-a-n/1738703506"
       },
       {
-        "artistName": "ADÉLA",
-        "id": "6808781322",
-        "name": "Nicole Kidman",
-        "releaseDate": "2026-09-04",
+        "artistName": "Salt-N-Pepa",
+        "id": "1615620088",
+        "name": "Shoop",
+        "releaseDate": "2008-01-01",
         "kind": "music-videos",
-        "artistId": "1765924916",
-        "artistUrl": "https://music.apple.com/us/artist/ad%C3%A9la/1765924916",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3e/75/e0/3e75e09e-1afc-4b81-3547-f45afc9db3d3/26UM1IM12551.crop.jpg/100x60mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/nicole-kidman/6808781322"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1575642317",
-        "name": "Letter From Houston",
-        "releaseDate": "2020-08-07",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/31/93/d5/3193d5f7-82ed-b21d-195b-fdf0a08c0699/8083910920060133.jpg/100x44mv.jpg",
+        "artistId": "80680",
+        "artistUrl": "https://music.apple.com/us/artist/salt-n-pepa/80680",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/05/2b/22/052b224f-11fd-6bb9-4c42-ceae4520d779/19UMGIM22232.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/letter-from-houston/1575642317"
+        "url": "https://music.apple.com/us/music-video/shoop/1615620088"
       },
       {
-        "artistName": "Rod Wave",
-        "id": "1575642123",
-        "name": "The Greatest",
-        "releaseDate": "2020-08-07",
+        "artistName": "Loe Shimmy",
+        "id": "6790948598",
+        "name": "Body Dangerous",
+        "releaseDate": "2026-05-23",
         "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artistId": "1506815992",
+        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/e1/47/0f/e1470f91-a007-6c6f-de4c-3971711b1d4a/8083910920060129.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6a/a1/74/6aa1744b-fba2-8e59-1cd2-7142e550e967/BodyDangerous.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/the-greatest/1575642123"
+        "url": "https://music.apple.com/us/music-video/body-dangerous/6790948598"
       },
       {
-        "artistName": "Justin Bieber",
-        "id": "1440661565",
-        "name": "Baby (feat. Ludacris)",
-        "releaseDate": "2010-02-19",
+        "artistName": "Loe Shimmy",
+        "id": "6790948599",
+        "name": "Bag Rite",
+        "releaseDate": "2026-07-15",
         "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/us/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/d9/dc/a5d9dc64-855f-ee5b-4f3d-80622f62e715/10UMGIM03781.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/baby-feat-ludacris/1440661565"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1575642118",
-        "name": "F**k the World",
-        "releaseDate": "2020-08-07",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artistId": "1506815992",
+        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/13/42/4c/13424c30-1e79-f7ac-794b-ef23ad16cdff/8083910920060127.jpg/100x42mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/2c/a7/572ca771-6da6-4f26-7d9c-f294d8bd420d/BagRite.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/f-k-the-world/1575642118"
-      },
-      {
-        "artistName": "Rod Wave",
-        "id": "1575642116",
-        "name": "Pray 4 Love",
-        "releaseDate": "2020-08-07",
-        "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/37/20/92/37209265-6d21-9cc4-34eb-572d99742e4c/8083910920060126.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/pray-4-love/1575642116"
-      },
-      {
-        "artistName": "Kehlani",
-        "id": "1885055558",
-        "name": "Out The Window",
-        "releaseDate": "2025-11-26",
-        "kind": "music-videos",
-        "artistId": "690126399",
-        "artistUrl": "https://music.apple.com/us/artist/kehlani/690126399",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ab/8e/83/ab8e83a2-4cda-c826-f36c-99a536b18d3c/USATV2505073.sca1.jpg/100x69mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/Soul"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/out-the-window/1885055558"
-      },
-      {
-        "artistName": "EST Gee",
-        "id": "6810900372",
-        "name": "THUG CLUB",
-        "releaseDate": "2026-01-05",
-        "kind": "music-videos",
-        "artistId": "1387365020",
-        "artistUrl": "https://music.apple.com/us/artist/est-gee/1387365020",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0c/b5/87/0cb587df-e0a7-6a9d-3b21-4b91a6226f7a/25UM1IM75441.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/thug-club/6810900372"
-      },
-      {
-        "artistName": "Lil Durk",
-        "id": "1631420329",
-        "name": "AHHH HA",
-        "releaseDate": "2022-02-21",
-        "kind": "music-videos",
-        "artistId": "541282483",
-        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/12/14/b4/1214b471-00f4-d440-77bf-3c4b24aab069/1965892677190133.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/ahhh-ha/1631420329"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736996573",
-        "name": "get him back!",
-        "releaseDate": "2023-09-12",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d3/22/84/d322840a-f6ec-9873-f9a1-1ae7c558b1ea/23UM1IM03853.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/get-him-back/1736996573"
-      },
-      {
-        "artistName": "Lil Durk",
-        "id": "1575636211",
-        "name": "All Love",
-        "releaseDate": "2020-06-26",
-        "kind": "music-videos",
-        "artistId": "541282483",
-        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/e7/e2/67/e7e26793-82cb-ebdc-1e20-1a70b8290ee3/6025073708480123.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/all-love/1575636211"
-      },
-      {
-        "artistName": "Taylor Swift",
-        "id": "6816241368",
-        "name": "Patient Zero",
-        "releaseDate": "2026-09-28",
-        "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/patient-zero/6816241368"
+        "url": "https://music.apple.com/us/music-video/bag-rite/6790948599"
       },
       {
         "artistName": "Hunxho",
-        "id": "6811157134",
-        "name": "I Love My Hoe",
+        "id": "6811157129",
+        "name": "Change My Ways",
         "releaseDate": "2026-09-18",
         "kind": "music-videos",
         "artistId": "1266800437",
         "artistUrl": "https://music.apple.com/us/artist/hunxho/1266800437",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ae/07/68/ae0768cf-d20d-a073-ea68-3dcf42ecfc89/USATV2608070.sca1.jpg/100x42mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/cc/75/47/cc75477d-530d-68df-4170-d5e08e9be8b1/USATV2604408.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/i-love-my-hoe/6811157134"
+        "url": "https://music.apple.com/us/music-video/change-my-ways/6811157129"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1736996236",
+        "name": "bad idea right?",
+        "releaseDate": "2023-08-10",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d3/54/4cd35423-2d9a-dc27-548b-290a41054c3a/23UMGIM91248.crop.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/bad-idea-right/1736996236"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642319",
+        "name": "Freestyle",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/b6/18/3a/b6183ac1-183f-428d-1ca1-85fd95b8c6a8/8083910920060134.jpg/100x44mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/freestyle/1575642319"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -1290,37 +1056,172 @@
         "url": "https://music.apple.com/us/music-video/good-4-u/1582275121"
       },
       {
-        "artistName": "JYT",
-        "id": "6842687255",
-        "name": "Which One",
-        "releaseDate": "2026-12-10",
+        "artistName": "Kehlani",
+        "id": "1885055435",
+        "name": "Folded",
+        "releaseDate": "2026-03-17",
         "kind": "music-videos",
-        "artistId": "1058722413",
-        "artistUrl": "https://music.apple.com/us/artist/jyt/1058722413",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/43/bf/8743bf07-2675-3db9-8d93-5fb3a4223466/26UM1IM53991.crop.jpg/100x56mv.jpg",
+        "artistId": "690126399",
+        "artistUrl": "https://music.apple.com/us/artist/kehlani/690126399",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/70/59/c0/7059c05e-95f5-69b2-4a03-d4072424c97e/USATV2502437.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "R&B/Soul"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/which-one/6842687255"
+        "url": "https://music.apple.com/us/music-video/folded/1885055435"
       },
       {
-        "artistName": "Don Toliver",
-        "id": "6844315058",
-        "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-        "releaseDate": "2026-12-07",
+        "artistName": "Loe Shimmy",
+        "id": "6790948595",
+        "name": "No Mileage",
+        "releaseDate": "2026-02-25",
         "kind": "music-videos",
-        "artistId": "1237012992",
-        "artistUrl": "https://music.apple.com/us/artist/don-toliver/1237012992",
+        "artistId": "1506815992",
+        "artistUrl": "https://music.apple.com/us/artist/loe-shimmy/1506815992",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/98/c6/77/98c67742-81d6-8e50-ed67-9b4bc6d68bd5/NoMileage.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+        "url": "https://music.apple.com/us/music-video/no-mileage/6790948595"
+      },
+      {
+        "artistName": "ADÉLA",
+        "id": "6808781322",
+        "name": "Nicole Kidman",
+        "releaseDate": "2026-09-04",
+        "kind": "music-videos",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/us/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3e/75/e0/3e75e09e-1afc-4b81-3547-f45afc9db3d3/26UM1IM12551.crop.jpg/100x60mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/nicole-kidman/6808781322"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642118",
+        "name": "F**k the World",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/13/42/4c/13424c30-1e79-f7ac-794b-ef23ad16cdff/8083910920060127.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/f-k-the-world/1575642118"
+      },
+      {
+        "artistName": "Justin Bieber",
+        "id": "1440661565",
+        "name": "Baby (feat. Ludacris)",
+        "releaseDate": "2010-02-19",
+        "kind": "music-videos",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/us/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/d9/dc/a5d9dc64-855f-ee5b-4f3d-80622f62e715/10UMGIM03781.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/baby-feat-ludacris/1440661565"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642116",
+        "name": "Pray 4 Love",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/37/20/92/37209265-6d21-9cc4-34eb-572d99742e4c/8083910920060126.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/pray-4-love/1575642116"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642123",
+        "name": "The Greatest",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/e1/47/0f/e1470f91-a007-6c6f-de4c-3971711b1d4a/8083910920060129.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/the-greatest/1575642123"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642317",
+        "name": "Letter From Houston",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/31/93/d5/3193d5f7-82ed-b21d-195b-fdf0a08c0699/8083910920060133.jpg/100x44mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/letter-from-houston/1575642317"
+      },
+      {
+        "artistName": "Lil Durk",
+        "id": "1575636211",
+        "name": "All Love",
+        "releaseDate": "2020-06-26",
+        "kind": "music-videos",
+        "artistId": "541282483",
+        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/e7/e2/67/e7e26793-82cb-ebdc-1e20-1a70b8290ee3/6025073708480123.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/all-love/1575636211"
+      },
+      {
+        "artistName": "EST Gee",
+        "id": "6810900372",
+        "name": "THUG CLUB",
+        "releaseDate": "2026-01-05",
+        "kind": "music-videos",
+        "artistId": "1387365020",
+        "artistUrl": "https://music.apple.com/us/artist/est-gee/1387365020",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0c/b5/87/0cb587df-e0a7-6a9d-3b21-4b91a6226f7a/25UM1IM75441.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/thug-club/6810900372"
       },
       {
         "artistName": "Rod Wave",
@@ -1340,6 +1241,55 @@
         "url": "https://music.apple.com/us/music-video/thief-in-the-night/1575642119"
       },
       {
+        "artistName": "Taylor Swift",
+        "id": "6816241368",
+        "name": "Patient Zero",
+        "releaseDate": "2026-09-28",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/us/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/patient-zero/6816241368"
+      },
+      {
+        "artistName": "Rod Wave",
+        "id": "1575642324",
+        "name": "Through the Wire",
+        "releaseDate": "2020-08-07",
+        "kind": "music-videos",
+        "artistId": "1140623439",
+        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/fb/9f/85/fb9f858a-8bc0-7899-3a1a-2862af3739ee/8083910920060135.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/through-the-wire/1575642324"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "6817987915",
+        "name": "Hootie Frutti",
+        "releaseDate": "2026-10-14",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ac/22/54/ac225409-4ece-b366-f5ee-de81fdb171a2/26UM1IM03933.crop.jpg/100x76mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/hootie-frutti/6817987915"
+      },
+      {
         "artistName": "Rod Wave",
         "id": "1575642310",
         "name": "Girl of My Dreams",
@@ -1355,6 +1305,71 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/girl-of-my-dreams/1575642310"
+      },
+      {
+        "artistName": "Olivia Dean",
+        "id": "6831736567",
+        "name": "Artist of the Year 2026: Olivia Dean",
+        "releaseDate": "2026-11-09",
+        "kind": "music-videos",
+        "artistId": "1487253329",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-dean/1487253329",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/37/e0/49/37e0499d-e8ac-00db-b91c-fd095d60463f/TN-MS-WW-AOTY_OliviaDean_20261006-00_00_26_05.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Alternative"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/artist-of-the-year-2026-olivia-dean/6831736567"
+      },
+      {
+        "artistName": "Lil Durk",
+        "id": "1631420329",
+        "name": "AHHH HA",
+        "releaseDate": "2022-02-21",
+        "kind": "music-videos",
+        "artistId": "541282483",
+        "artistUrl": "https://music.apple.com/us/artist/lil-durk/541282483",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/12/14/b4/1214b471-00f4-d440-77bf-3c4b24aab069/1965892677190133.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/ahhh-ha/1631420329"
+      },
+      {
+        "artistName": "Gummy Bear",
+        "id": "318168657",
+        "name": "I Am a Gummy Bear (The Gummy Bear Song)",
+        "releaseDate": "2007-10-09",
+        "kind": "music-videos",
+        "artistId": "284083516",
+        "artistUrl": "https://music.apple.com/us/artist/gummy-bear/284083516",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/e1/61/fb/mzi.cayxouiz.tif/100x80mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/i-am-a-gummy-bear-the-gummy-bear-song/318168657"
+      },
+      {
+        "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+        "id": "6846832610",
+        "name": "New Year’s Eve 2027: Soulection (Trailer)",
+        "releaseDate": "2026-12-15",
+        "kind": "music-videos",
+        "artistId": "1561857659",
+        "artistUrl": "https://music.apple.com/us/artist/joe-kay/1561857659",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/new-years-eve-2027-soulection-trailer/6846832610"
       },
       {
         "artistName": "EST Gee",
@@ -1391,70 +1406,21 @@
         "url": "https://music.apple.com/us/music-video/thug-motivation/1575642314"
       },
       {
-        "artistName": "Rod Wave",
-        "id": "1575642324",
-        "name": "Through the Wire",
-        "releaseDate": "2020-08-07",
+        "artistName": "Kehlani",
+        "id": "1885055558",
+        "name": "Out The Window",
+        "releaseDate": "2025-11-26",
         "kind": "music-videos",
-        "artistId": "1140623439",
-        "artistUrl": "https://music.apple.com/us/artist/rod-wave/1140623439",
+        "artistId": "690126399",
+        "artistUrl": "https://music.apple.com/us/artist/kehlani/690126399",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/fb/9f/85/fb9f858a-8bc0-7899-3a1a-2862af3739ee/8083910920060135.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ab/8e/83/ab8e83a2-4cda-c826-f36c-99a536b18d3c/USATV2505073.sca1.jpg/100x69mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop/Rap"
+            "name": "R&B/Soul"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/through-the-wire/1575642324"
-      },
-      {
-        "artistName": "Banda MS de Sergio Lizárraga",
-        "id": "1557735851",
-        "name": "Mi Razón de Ser",
-        "releaseDate": "2018-08-25",
-        "kind": "music-videos",
-        "artistId": "413048014",
-        "artistUrl": "https://music.apple.com/us/artist/banda-ms-de-sergio-liz%C3%A1rraga/413048014",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/67/38/4e/67384e5c-a772-88cb-df30-33b167b46168/194.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Música Mexicana"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/mi-raz%C3%B3n-de-ser/1557735851"
-      },
-      {
-        "artistName": "A Few Good Men",
-        "id": "1538665751",
-        "name": "Silver Bells",
-        "releaseDate": "2016-03-04",
-        "kind": "music-videos",
-        "artistId": "400522",
-        "artistUrl": "https://music.apple.com/us/artist/a-few-good-men/400522",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f9/1c/13/f91c137c-649c-79c2-e541-992b4e426642/8864456482940101.jpg/100x73mv.jpg",
-        "genres": [
-          {
-            "name": "Christmas: R&B"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/silver-bells/1538665751"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736996236",
-        "name": "bad idea right?",
-        "releaseDate": "2023-08-10",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d3/54/4cd35423-2d9a-dc27-548b-290a41054c3a/23UMGIM91248.crop.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/bad-idea-right/1736996236"
+        "url": "https://music.apple.com/us/music-video/out-the-window/1885055558"
       },
       {
         "artistName": "EST Gee",
@@ -1474,20 +1440,20 @@
         "url": "https://music.apple.com/us/music-video/birth-of-a-royal-child/6810900657"
       },
       {
-        "artistName": "Gummy Bear",
-        "id": "318168657",
-        "name": "I Am a Gummy Bear (The Gummy Bear Song)",
-        "releaseDate": "2007-10-09",
+        "artistName": "Banda MS de Sergio Lizárraga",
+        "id": "1557735851",
+        "name": "Mi Razón de Ser",
+        "releaseDate": "2018-08-25",
         "kind": "music-videos",
-        "artistId": "284083516",
-        "artistUrl": "https://music.apple.com/us/artist/gummy-bear/284083516",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/e1/61/fb/mzi.cayxouiz.tif/100x80mv.jpg",
+        "artistId": "413048014",
+        "artistUrl": "https://music.apple.com/us/artist/banda-ms-de-sergio-liz%C3%A1rraga/413048014",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/67/38/4e/67384e5c-a772-88cb-df30-33b167b46168/194.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "Música Mexicana"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/i-am-a-gummy-bear-the-gummy-bear-song/318168657"
+        "url": "https://music.apple.com/us/music-video/mi-raz%C3%B3n-de-ser/1557735851"
       },
       {
         "artistName": "EST Gee",
@@ -1507,37 +1473,69 @@
         "url": "https://music.apple.com/us/music-video/sometimes/6810900374"
       },
       {
-        "artistName": "Sia",
-        "id": "1538153436",
-        "name": "Snowman",
-        "releaseDate": "2020-10-30",
+        "artistName": "Olivia Rodrigo",
+        "id": "1582275124",
+        "name": "brutal",
+        "releaseDate": "2021-08-22",
         "kind": "music-videos",
-        "artistId": "28721078",
-        "artistUrl": "https://music.apple.com/us/artist/sia/28721078",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/25/f1/6c/25f16cee-f527-4cdc-61e5-ff46323de194/USATV2003671.sca1.jpg/100x56mv.jpg",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c7/1b/29/c71b29bd-bedb-21c6-9c9e-585712340757/21UMGIM82699.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Holiday"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/snowman/1538153436"
+        "url": "https://music.apple.com/us/music-video/brutal/1582275124"
       },
       {
-        "artistName": "Hurricane Wisdom",
-        "id": "6794421591",
-        "name": "Over Now",
-        "releaseDate": "2026-02-06",
+        "artistName": "KATSEYE",
+        "id": "1806216168",
+        "name": "Debut",
+        "releaseDate": "2024-07-26",
         "kind": "music-videos",
-        "artistId": "1527844433",
-        "artistUrl": "https://music.apple.com/us/artist/hurricane-wisdom/1527844433",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f1/55/b6/f155b61a-4203-2eac-a0f6-ceb014f552f7/OverNow.jpg/100x56mv.jpg",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/32/80/72328036-9c40-74f9-fe6f-c2f746fc377b/24UMGIM69800.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop/Rap"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/over-now/6794421591"
+        "url": "https://music.apple.com/us/music-video/debut/1806216168"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "1827348082",
+        "name": "Gameboy",
+        "releaseDate": "2025-07-17",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/c1/2a/d7c12a80-7b2c-dbba-9429-2c7dec9f614b/25UMGIM85578.crop.jpg/100x67mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/gameboy/1827348082"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "1825138051",
+        "name": "Gabriela",
+        "releaseDate": "2025-07-01",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/74/e2/b374e2d4-24e0-57dd-564d-f19e782ec8a3/25UMGIM78137.crop.jpg/100x72mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/gabriela/1825138051"
       },
       {
         "artistName": "Hurricane Wisdom & Chance the Rapper",
@@ -1557,71 +1555,20 @@
         "url": "https://music.apple.com/us/music-video/barbie-doll/6794421590"
       },
       {
-        "artistName": "Hurricane Wisdom",
-        "id": "6794421592",
-        "name": "Dangerous",
-        "releaseDate": "2026-02-27",
+        "artistName": "Sia",
+        "id": "1538153436",
+        "name": "Snowman",
+        "releaseDate": "2020-10-30",
         "kind": "music-videos",
-        "artistId": "1527844433",
-        "artistUrl": "https://music.apple.com/us/artist/hurricane-wisdom/1527844433",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/33/9a/93/339a930d-39c1-8c98-ae43-86e83232e9e5/Dangerous.jpg/100x56mv.jpg",
+        "artistId": "28721078",
+        "artistUrl": "https://music.apple.com/us/artist/sia/28721078",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/25/f1/6c/25f16cee-f527-4cdc-61e5-ff46323de194/USATV2003671.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop/Rap"
+            "name": "Holiday"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/dangerous/6794421592"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1582275124",
-        "name": "brutal",
-        "releaseDate": "2021-08-22",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/us/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c7/1b/29/c71b29bd-bedb-21c6-9c9e-585712340757/21UMGIM82699.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/brutal/1582275124"
-      },
-      {
-        "artistName": "Playboi Carti",
-        "id": "1804427995",
-        "name": "EVIL J0RDAN",
-        "releaseDate": "2025-03-25",
-        "kind": "music-videos",
-        "artistId": "982372505",
-        "artistUrl": "https://music.apple.com/us/artist/playboi-carti/982372505",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/43/88/51/438851b8-379b-56df-d598-02bb8da4d35e/25UMGIM46881.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop/Rap"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/evil-j0rdan/1804427995"
-      },
-      {
-        "artistName": "Post Malone & Swae Lee",
-        "id": "1468538206",
-        "name": "Sunflower (Spider-Man: Into the Spider-Verse)",
-        "releaseDate": "2018-10-18",
-        "kind": "music-videos",
-        "artistId": "966309175",
-        "artistUrl": "https://music.apple.com/us/artist/post-malone/966309175",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/5d/86/415d869b-1dca-cfaa-6c8e-634934223e9b/18UMGIM70286.crop.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "Soundtrack"
-          }
-        ],
-        "url": "https://music.apple.com/us/music-video/sunflower-spider-man-into-the-spider-verse/1468538206"
+        "url": "https://music.apple.com/us/music-video/snowman/1538153436"
       },
       {
         "artistName": "Los del Río",
@@ -1638,6 +1585,55 @@
           }
         ],
         "url": "https://music.apple.com/us/music-video/macarena-bayside-boys-remix/1516523066"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "1759627021",
+        "name": "Touch",
+        "releaseDate": "2024-07-26",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4a/24/9d/4a249dde-e60d-d952-1fe5-473fcfa77429/24UMGIM77641.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/touch/1759627021"
+      },
+      {
+        "artistName": "Hurricane Wisdom",
+        "id": "6794421591",
+        "name": "Over Now",
+        "releaseDate": "2026-02-06",
+        "kind": "music-videos",
+        "artistId": "1527844433",
+        "artistUrl": "https://music.apple.com/us/artist/hurricane-wisdom/1527844433",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f1/55/b6/f155b61a-4203-2eac-a0f6-ceb014f552f7/OverNow.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/over-now/6794421591"
+      },
+      {
+        "artistName": "Post Malone & Swae Lee",
+        "id": "1468538206",
+        "name": "Sunflower (Spider-Man: Into the Spider-Verse)",
+        "releaseDate": "2018-10-18",
+        "kind": "music-videos",
+        "artistId": "966309175",
+        "artistUrl": "https://music.apple.com/us/artist/post-malone/966309175",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/5d/86/415d869b-1dca-cfaa-6c8e-634934223e9b/18UMGIM70286.crop.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Soundtrack"
+          }
+        ],
+        "url": "https://music.apple.com/us/music-video/sunflower-spider-man-into-the-spider-verse/1468538206"
       },
       {
         "artistName": "EST Gee",
@@ -1657,37 +1653,38 @@
         "url": "https://music.apple.com/us/music-video/skrrt/6810900658"
       },
       {
-        "artistName": "Bally Baby",
-        "id": "6839032919",
-        "name": "Swagger Back",
-        "releaseDate": "2026-12-08",
+        "artistName": "Hunxho",
+        "id": "6811157134",
+        "name": "I Love My Hoe",
+        "releaseDate": "2026-09-18",
         "kind": "music-videos",
-        "artistId": "1242484684",
-        "artistUrl": "https://music.apple.com/us/artist/bally-baby/1242484684",
+        "artistId": "1266800437",
+        "artistUrl": "https://music.apple.com/us/artist/hunxho/1266800437",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7e/1c/8b/7e1c8b08-9c32-46ab-3a27-2662077f1568/808391418066_2_17.jpg/100x56mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ae/07/68/ae0768cf-d20d-a073-ea68-3dcf42ecfc89/USATV2608070.sca1.jpg/100x42mv.jpg",
         "genres": [
           {
-            "name": "Rap"
+            "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/swagger-back/6839032919"
+        "url": "https://music.apple.com/us/music-video/i-love-my-hoe/6811157134"
       },
       {
-        "artistName": "KATSEYE",
-        "id": "6817987915",
-        "name": "Hootie Frutti",
-        "releaseDate": "2026-10-14",
+        "artistName": "Playboi Carti",
+        "id": "1804427995",
+        "name": "EVIL J0RDAN",
+        "releaseDate": "2025-03-25",
         "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/us/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ac/22/54/ac225409-4ece-b366-f5ee-de81fdb171a2/26UM1IM03933.crop.jpg/100x76mv.jpg",
+        "artistId": "982372505",
+        "artistUrl": "https://music.apple.com/us/artist/playboi-carti/982372505",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/43/88/51/438851b8-379b-56df-d598-02bb8da4d35e/25UMGIM46881.crop.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "Hip-Hop/Rap"
           }
         ],
-        "url": "https://music.apple.com/us/music-video/hootie-frutti/6817987915"
+        "url": "https://music.apple.com/us/music-video/evil-j0rdan/1804427995"
       }
     ]
   }

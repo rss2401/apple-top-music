@@ -14,7 +14,7 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "fr",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 21 Dec 2026 12:00:14 +0000",
+    "updated": "Mon, 28 Dec 2026 13:25:32 +0000",
     "results": [
       {
         "artistName": "Bouss",
@@ -41,14 +41,15 @@
         "url": "https://music.apple.com/fr/album/jpeux-pas-reculer/6841193527"
       },
       {
-        "artistName": "TIF",
-        "id": "6844627709",
-        "name": "2FIK",
-        "releaseDate": "2026-12-18",
+        "artistName": "Gazo & Freeze Corleone",
+        "id": "6832519088",
+        "name": "CODE NOIR",
+        "releaseDate": "2026-12-25",
         "kind": "albums",
-        "artistId": "1489812168",
-        "artistUrl": "https://music.apple.com/fr/artist/tif/1489812168",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
+        "artistId": "1039356043",
+        "artistUrl": "https://music.apple.com/fr/artist/gazo/1039356043",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -61,7 +62,7 @@
             "url": "https://itunes.apple.com/fr/genre/id18"
           }
         ],
-        "url": "https://music.apple.com/fr/album/2fik/6844627709"
+        "url": "https://music.apple.com/fr/album/code-noir/6832519088"
       },
       {
         "artistName": "Jul",
@@ -88,30 +89,6 @@
         "url": "https://music.apple.com/fr/album/rien-%C3%A0-prouver/6838294898"
       },
       {
-        "artistName": "Mous-K",
-        "id": "6830218956",
-        "name": "Mode de vie",
-        "releaseDate": "2026-12-04",
-        "kind": "albums",
-        "artistId": "1367223441",
-        "artistUrl": "https://music.apple.com/fr/artist/mous-k/1367223441",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/mode-de-vie/6830218956"
-      },
-      {
         "artistName": "SDM",
         "id": "6816215989",
         "name": "IN INFINITUM",
@@ -136,15 +113,15 @@
         "url": "https://music.apple.com/fr/album/in-infinitum/6816215989"
       },
       {
-        "artistName": "JKSN",
-        "id": "6844690871",
-        "name": "MANNSCHAFT",
-        "releaseDate": "2026-12-18",
+        "artistName": "Mous-K",
+        "id": "6830218956",
+        "name": "Mode de vie",
+        "releaseDate": "2026-12-04",
         "kind": "albums",
-        "artistId": "1076802631",
-        "artistUrl": "https://music.apple.com/fr/artist/jksn/1076802631",
+        "artistId": "1367223441",
+        "artistUrl": "https://music.apple.com/fr/artist/mous-k/1367223441",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/4b/10/ae4b10ca-161c-4cd1-7ac4-3c58d0995f00/cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -157,7 +134,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/mannschaft/6844690871"
+        "url": "https://music.apple.com/fr/album/mode-de-vie/6830218956"
       },
       {
         "artistName": "Tiakola",
@@ -184,15 +161,14 @@
         "url": "https://music.apple.com/fr/album/wpointm/6809754889"
       },
       {
-        "artistName": "Laylow",
-        "id": "6842044292",
-        "name": "Intense",
-        "releaseDate": "2026-12-04",
+        "artistName": "TIF",
+        "id": "6844627709",
+        "name": "2FIK",
+        "releaseDate": "2026-12-18",
         "kind": "albums",
-        "artistId": "1252679128",
-        "artistUrl": "https://music.apple.com/fr/artist/laylow/1252679128",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/75/37/697537f1-0084-4cb3-8322-8e815b4e958b/196875048374.jpg/100x100bb.jpg",
+        "artistId": "1489812168",
+        "artistUrl": "https://music.apple.com/fr/artist/tif/1489812168",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -205,7 +181,31 @@
             "url": "https://itunes.apple.com/fr/genre/id18"
           }
         ],
-        "url": "https://music.apple.com/fr/album/intense/6842044292"
+        "url": "https://music.apple.com/fr/album/2fik/6844627709"
+      },
+      {
+        "artistName": "JKSN",
+        "id": "6844690871",
+        "name": "MANNSCHAFT",
+        "releaseDate": "2026-12-18",
+        "kind": "albums",
+        "artistId": "1076802631",
+        "artistUrl": "https://music.apple.com/fr/artist/jksn/1076802631",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/4b/10/ae4b10ca-161c-4cd1-7ac4-3c58d0995f00/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/mannschaft/6844690871"
       },
       {
         "artistName": "L2B",
@@ -232,15 +232,15 @@
         "url": "https://music.apple.com/fr/album/fast-life/6829004154"
       },
       {
-        "artistName": "Josman",
-        "id": "6841008494",
-        "name": "MEMENTO MORI",
-        "releaseDate": "2026-12-12",
+        "artistName": "Laylow",
+        "id": "6842044292",
+        "name": "Intense",
+        "releaseDate": "2026-12-04",
         "kind": "albums",
-        "artistId": "869303457",
-        "artistUrl": "https://music.apple.com/fr/artist/josman/869303457",
+        "artistId": "1252679128",
+        "artistUrl": "https://music.apple.com/fr/artist/laylow/1252679128",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/1d/ca/d71dcad5-8be2-d8f5-d1b1-a562bc292612/196875043904.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/75/37/697537f1-0084-4cb3-8322-8e815b4e958b/196875048374.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "34",
@@ -253,7 +253,55 @@
             "url": "https://itunes.apple.com/fr/genre/id18"
           }
         ],
-        "url": "https://music.apple.com/fr/album/memento-mori/6841008494"
+        "url": "https://music.apple.com/fr/album/intense/6842044292"
+      },
+      {
+        "artistName": "Doja Cat",
+        "id": "6851317781",
+        "name": "GIRLJUNK MIXTAPE",
+        "releaseDate": "2026-12-26",
+        "kind": "albums",
+        "artistId": "830588310",
+        "artistUrl": "https://music.apple.com/fr/artist/doja-cat/830588310",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/girljunk-mixtape/6851317781"
+      },
+      {
+        "artistName": "Multi-interprètes",
+        "id": "6839091071",
+        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+        "releaseDate": "2026-11-30",
+        "kind": "albums",
+        "artistId": "36270",
+        "artistUrl": null,
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "16",
+            "name": "Bande originale",
+            "url": "https://itunes.apple.com/fr/genre/id16"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071"
       },
       {
         "artistName": "Ninho",
@@ -285,30 +333,6 @@
         "url": "https://music.apple.com/fr/album/m-i-l-s-4-deluxe-edition/6830737440"
       },
       {
-        "artistName": "Multi-interprètes",
-        "id": "6839091071",
-        "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-        "releaseDate": "2026-11-30",
-        "kind": "albums",
-        "artistId": "36270",
-        "artistUrl": null,
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "16",
-            "name": "Bande originale",
-            "url": "https://itunes.apple.com/fr/genre/id16"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071"
-      },
-      {
         "artistName": "Leto",
         "id": "6826162177",
         "name": "Rue André Bréchet",
@@ -331,77 +355,6 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/rue-andr%C3%A9-br%C3%A9chet/6826162177"
-      },
-      {
-        "artistName": "Alpha Wann",
-        "id": "6844202113",
-        "name": "DU PAIN ET DES JEUX",
-        "releaseDate": "2026-12-10",
-        "kind": "albums",
-        "artistId": "458552235",
-        "artistUrl": "https://music.apple.com/fr/artist/alpha-wann/458552235",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/7f/fe/9d7ffe9d-0f33-f88c-bee2-a80d282522cf/3663729477507_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/du-pain-et-des-jeux/6844202113"
-      },
-      {
-        "artistName": "Mauvais Djo",
-        "id": "6812268278",
-        "name": "L'undertaker, Pt.2 (Deluxe)",
-        "releaseDate": "2026-09-04",
-        "kind": "albums",
-        "artistId": "1590123413",
-        "artistUrl": "https://music.apple.com/fr/artist/mauvais-djo/1590123413",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/76/33/1f7633e7-aa04-9d0c-3a44-c848744ee4c3/26UM1IM07939.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/lundertaker-pt-2-deluxe/6812268278"
-      },
-      {
-        "artistName": "Le Crime",
-        "id": "6844526358",
-        "name": "Casus Belli - Post Bellum",
-        "releaseDate": "2026-12-18",
-        "kind": "albums",
-        "artistId": "1606213832",
-        "artistUrl": "https://music.apple.com/fr/artist/le-crime/1606213832",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/67/9b/72679b2a-6096-1a69-b619-8ba9ca73baec/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/casus-belli-post-bellum/6844526358"
       },
       {
         "artistName": "Bouss",
@@ -428,19 +381,19 @@
         "url": "https://music.apple.com/fr/album/et-si-j%C3%A9choue/1850775422"
       },
       {
-        "artistName": "TeddyBear",
-        "id": "6810726342",
-        "name": "Le Plus Beau",
-        "releaseDate": "2026-10-30",
+        "artistName": "Mauvais Djo",
+        "id": "6812268278",
+        "name": "L'undertaker, Pt.2 (Deluxe)",
+        "releaseDate": "2026-09-04",
         "kind": "albums",
-        "artistId": "1880631993",
-        "artistUrl": "https://music.apple.com/fr/artist/teddybear/1880631993",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/0e/ba/210ebaaa-7be7-8017-2a6a-0596b70675a5/cover.jpg/100x100bb.jpg",
+        "artistId": "1590123413",
+        "artistUrl": "https://music.apple.com/fr/artist/mauvais-djo/1590123413",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/76/33/1f7633e7-aa04-9d0c-3a44-c848744ee4c3/26UM1IM07939.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
           },
           {
             "genreId": "34",
@@ -448,7 +401,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/le-plus-beau/6810726342"
+        "url": "https://music.apple.com/fr/album/lundertaker-pt-2-deluxe/6812268278"
       },
       {
         "artistName": "Aya Nakamura",
@@ -469,15 +422,15 @@
         "url": "https://music.apple.com/fr/album/destin%C3%A9e/1852566197"
       },
       {
-        "artistName": "Don Toliver",
-        "id": "6842594048",
-        "name": "NITROUS",
-        "releaseDate": "2026-12-04",
+        "artistName": "Lagui",
+        "id": "6791165361",
+        "name": "En Croix",
+        "releaseDate": "2026-07-23",
         "kind": "albums",
-        "artistId": "1237012992",
-        "artistUrl": "https://music.apple.com/fr/artist/don-toliver/1237012992",
+        "artistId": "1850450570",
+        "artistUrl": "https://music.apple.com/fr/artist/lagui/1850450570",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/d7/89/21d789e9-5d12-ccd4-2a83-400b258db992/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -490,55 +443,31 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/nitrous/6842594048"
+        "url": "https://music.apple.com/fr/album/en-croix/6791165361"
       },
       {
-        "artistName": "Timar",
-        "id": "6836424784",
-        "name": "NO SYSTEM",
-        "releaseDate": "2026-12-04",
+        "artistName": "Josman",
+        "id": "6841008494",
+        "name": "MEMENTO MORI",
+        "releaseDate": "2026-12-12",
         "kind": "albums",
-        "artistId": "1700346736",
-        "artistUrl": "https://music.apple.com/fr/artist/timar/1700346736",
+        "artistId": "869303457",
+        "artistUrl": "https://music.apple.com/fr/artist/josman/869303457",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/e4/36/a8e43635-9c92-d6bb-5e4f-12637cca22f8/26UM1IM47793.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/1d/ca/d71dcad5-8be2-d8f5-d1b1-a562bc292612/196875043904.jpg/100x100bb.jpg",
         "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
           {
             "genreId": "34",
             "name": "Musique",
             "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/no-system/6836424784"
-      },
-      {
-        "artistName": "Ninho",
-        "id": "1597121321",
-        "name": "Jefe",
-        "releaseDate": "2021-12-03",
-        "kind": "albums",
-        "artistId": "320366644",
-        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/b4/53/5db45349-6035-32c8-1faf-0c7e47d62d22/190296368370.jpg/100x100bb.jpg",
-        "genres": [
+          },
           {
             "genreId": "18",
             "name": "Hip-hop/Rap",
             "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/jefe/1597121321"
+        "url": "https://music.apple.com/fr/album/memento-mori/6841008494"
       },
       {
         "artistName": "Ninho",
@@ -570,6 +499,53 @@
         "url": "https://music.apple.com/fr/album/destin/1453399177"
       },
       {
+        "artistName": "TeddyBear",
+        "id": "6810726342",
+        "name": "Le Plus Beau",
+        "releaseDate": "2026-10-30",
+        "kind": "albums",
+        "artistId": "1880631993",
+        "artistUrl": "https://music.apple.com/fr/artist/teddybear/1880631993",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/0e/ba/210ebaaa-7be7-8017-2a6a-0596b70675a5/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/le-plus-beau/6810726342"
+      },
+      {
+        "artistName": "Ninho",
+        "id": "1597121321",
+        "name": "Jefe",
+        "releaseDate": "2021-12-03",
+        "kind": "albums",
+        "artistId": "320366644",
+        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/b4/53/5db45349-6035-32c8-1faf-0c7e47d62d22/190296368370.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/jefe/1597121321"
+      },
+      {
         "artistName": "RnBoi",
         "id": "6822698796",
         "name": "Après Minuit",
@@ -591,30 +567,6 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/apr%C3%A8s-minuit/6822698796"
-      },
-      {
-        "artistName": "Lagui",
-        "id": "6791165361",
-        "name": "En Croix",
-        "releaseDate": "2026-07-23",
-        "kind": "albums",
-        "artistId": "1850450570",
-        "artistUrl": "https://music.apple.com/fr/artist/lagui/1850450570",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/d7/89/21d789e9-5d12-ccd4-2a83-400b258db992/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/en-croix/6791165361"
       },
       {
         "artistName": "PNL",
@@ -665,19 +617,20 @@
         "url": "https://music.apple.com/fr/album/diamant-noir/1810779084"
       },
       {
-        "artistName": "Justice",
-        "id": "6844984231",
-        "name": "Grand Theft Auto VI: Original Score",
-        "releaseDate": "2026-12-11",
+        "artistName": "Timar",
+        "id": "6836424784",
+        "name": "NO SYSTEM",
+        "releaseDate": "2026-12-04",
         "kind": "albums",
-        "artistId": "145072812",
-        "artistUrl": "https://music.apple.com/fr/artist/justice/145072812",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d4/e7/26d4e790-b43a-8ad9-9e1f-4b392e7a2ae5/5056556193326_cover.jpg/100x100bb.jpg",
+        "artistId": "1700346736",
+        "artistUrl": "https://music.apple.com/fr/artist/timar/1700346736",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/e4/36/a8e43635-9c92-d6bb-5e4f-12637cca22f8/26UM1IM47793.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "7",
-            "name": "Électronique",
-            "url": "https://itunes.apple.com/fr/genre/id7"
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
           },
           {
             "genreId": "34",
@@ -685,26 +638,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/grand-theft-auto-vi-original-score/6844984231"
-      },
-      {
-        "artistName": "TRIANGLE DES BERMUDES",
-        "id": "1885120906",
-        "name": "404 (feat. Kokosvoice, MC YOSHI & Mauvais Djo)",
-        "releaseDate": "2026-04-03",
-        "kind": "albums",
-        "artistId": "1699016233",
-        "artistUrl": "https://music.apple.com/fr/artist/triangle-des-bermudes/1699016233",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/92/3f/ee923fb3-6225-ff37-e01c-24abc403a8f6/artwork.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/404-feat-kokosvoice-mc-yoshi-mauvais-djo/1885120906"
+        "url": "https://music.apple.com/fr/album/no-system/6836424784"
       },
       {
         "artistName": "PNL",
@@ -731,6 +665,30 @@
         "url": "https://music.apple.com/fr/album/dans-la-l%C3%A9gende/1663880916"
       },
       {
+        "artistName": "Alpha Wann",
+        "id": "6844202113",
+        "name": "DU PAIN ET DES JEUX",
+        "releaseDate": "2026-12-10",
+        "kind": "albums",
+        "artistId": "458552235",
+        "artistUrl": "https://music.apple.com/fr/artist/alpha-wann/458552235",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/7f/fe/9d7ffe9d-0f33-f88c-bee2-a80d282522cf/3663729477507_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/du-pain-et-des-jeux/6844202113"
+      },
+      {
         "artistName": "Bruit Blanc & Bruit Blanc Calme",
         "id": "1615425035",
         "name": "Bruit Blanc",
@@ -747,6 +705,123 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/bruit-blanc/1615425035"
+      },
+      {
+        "artistName": "TRIANGLE DES BERMUDES",
+        "id": "1885120906",
+        "name": "404 (feat. Kokosvoice, MC YOSHI & Mauvais Djo)",
+        "releaseDate": "2026-04-03",
+        "kind": "albums",
+        "artistId": "1699016233",
+        "artistUrl": "https://music.apple.com/fr/artist/triangle-des-bermudes/1699016233",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/92/3f/ee923fb3-6225-ff37-e01c-24abc403a8f6/artwork.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/404-feat-kokosvoice-mc-yoshi-mauvais-djo/1885120906"
+      },
+      {
+        "artistName": "Sons de la Nature Projet France de TraxLab",
+        "id": "1723912388",
+        "name": "Bruit de la pluie (2024 Remaster)",
+        "releaseDate": "2024-01-22",
+        "kind": "albums",
+        "artistId": "1465675540",
+        "artistUrl": "https://music.apple.com/fr/artist/sons-de-la-nature-projet-france-de-traxlab/1465675540",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/3e/6f/d43e6fdc-4812-22e8-b753-27cd2c975004/1963621861988_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "16",
+            "name": "Bande originale",
+            "url": "https://itunes.apple.com/fr/genre/id16"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/bruit-de-la-pluie-2024-remaster/1723912388"
+      },
+      {
+        "artistName": "Don Toliver",
+        "id": "6842594048",
+        "name": "NITROUS",
+        "releaseDate": "2026-12-04",
+        "kind": "albums",
+        "artistId": "1237012992",
+        "artistUrl": "https://music.apple.com/fr/artist/don-toliver/1237012992",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/nitrous/6842594048"
+      },
+      {
+        "artistName": "Justice",
+        "id": "6844984231",
+        "name": "Grand Theft Auto VI: Original Score",
+        "releaseDate": "2026-12-11",
+        "kind": "albums",
+        "artistId": "145072812",
+        "artistUrl": "https://music.apple.com/fr/artist/justice/145072812",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d4/e7/26d4e790-b43a-8ad9-9e1f-4b392e7a2ae5/5056556193326_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "7",
+            "name": "Électronique",
+            "url": "https://itunes.apple.com/fr/genre/id7"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/grand-theft-auto-vi-original-score/6844984231"
+      },
+      {
+        "artistName": "La superstar des comptines rondes et berceuses",
+        "id": "938877772",
+        "name": "Comptines et chansons pour enfants",
+        "releaseDate": "2014-11-07",
+        "kind": "albums",
+        "artistId": "938877810",
+        "artistUrl": "https://music.apple.com/fr/artist/la-superstar-des-comptines-rondes-et-berceuses/938877810",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/59/81/d8598167-b550-a530-f615-9ef4c3fd110d/859713652415_cover.tif/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "4",
+            "name": "Musique pour enfants",
+            "url": "https://itunes.apple.com/fr/genre/id4"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "50000064",
+            "name": "Variété française",
+            "url": "https://itunes.apple.com/fr/genre/id50000064"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/comptines-et-chansons-pour-enfants/938877772"
       },
       {
         "artistName": "Ninho",
@@ -778,30 +853,6 @@
         "url": "https://music.apple.com/fr/album/m-i-l-s-3-r%C3%A9%C3%A9dition/1536443638"
       },
       {
-        "artistName": "Ninho",
-        "id": "1157195356",
-        "name": "M.I.L.S",
-        "releaseDate": "2016-10-21",
-        "kind": "albums",
-        "artistId": "320366644",
-        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2e/31/63/2e316368-53ec-7021-fa5f-719cc36de925/190295937270.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/m-i-l-s/1157195356"
-      },
-      {
         "artistName": "Niro",
         "id": "6832504062",
         "name": "Mentalité",
@@ -824,58 +875,6 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/mentalit%C3%A9/6832504062"
-      },
-      {
-        "artistName": "RK",
-        "id": "6841199519",
-        "name": "TOP BOY II",
-        "releaseDate": "2026-12-11",
-        "kind": "albums",
-        "artistId": "1373310295",
-        "artistUrl": "https://music.apple.com/fr/artist/rk/1373310295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/top-boy-ii/6841199519"
-      },
-      {
-        "artistName": "La superstar des comptines rondes et berceuses",
-        "id": "938877772",
-        "name": "Comptines et chansons pour enfants",
-        "releaseDate": "2014-11-07",
-        "kind": "albums",
-        "artistId": "938877810",
-        "artistUrl": "https://music.apple.com/fr/artist/la-superstar-des-comptines-rondes-et-berceuses/938877810",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/59/81/d8598167-b550-a530-f615-9ef4c3fd110d/859713652415_cover.tif/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "4",
-            "name": "Musique pour enfants",
-            "url": "https://itunes.apple.com/fr/genre/id4"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "50000064",
-            "name": "Variété française",
-            "url": "https://itunes.apple.com/fr/genre/id50000064"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/comptines-et-chansons-pour-enfants/938877772"
       },
       {
         "artistName": "Werenoi",
@@ -902,130 +901,6 @@
         "url": "https://music.apple.com/fr/album/carr%C3%A9/1677620113"
       },
       {
-        "artistName": "Angèle",
-        "id": "6804661401",
-        "name": "Instinct",
-        "releaseDate": "2026-10-16",
-        "kind": "albums",
-        "artistId": "1373339414",
-        "artistUrl": "https://music.apple.com/fr/artist/ang%C3%A8le/1373339414",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/39/8c/bc398c3b-f73a-0d32-a375-58b9778af5f3/196874659786.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/instinct/6804661401"
-      },
-      {
-        "artistName": "Sons de la Nature Projet France de TraxLab",
-        "id": "1723912388",
-        "name": "Bruit de la pluie (2024 Remaster)",
-        "releaseDate": "2024-01-22",
-        "kind": "albums",
-        "artistId": "1465675540",
-        "artistUrl": "https://music.apple.com/fr/artist/sons-de-la-nature-projet-france-de-traxlab/1465675540",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/3e/6f/d43e6fdc-4812-22e8-b753-27cd2c975004/1963621861988_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "16",
-            "name": "Bande originale",
-            "url": "https://itunes.apple.com/fr/genre/id16"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/bruit-de-la-pluie-2024-remaster/1723912388"
-      },
-      {
-        "artistName": "DA Uzi",
-        "id": "6844621795",
-        "name": "WLR - EP",
-        "releaseDate": "2026-12-18",
-        "kind": "albums",
-        "artistId": "1203094063",
-        "artistUrl": "https://music.apple.com/fr/artist/da-uzi/1203094063",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/26/ea/3a26ea42-05b3-5644-59c5-878ec89f758a/711641495802.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/wlr-ep/6844621795"
-      },
-      {
-        "artistName": "Ninho",
-        "id": "1302387092",
-        "name": "Comme prévu",
-        "releaseDate": "2017-09-08",
-        "kind": "albums",
-        "artistId": "320366644",
-        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6c/c7/3b/6cc73bbb-563b-2dc9-4c9b-5880eac6bf73/190295820558.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "19",
-            "name": "Musiques du monde",
-            "url": "https://itunes.apple.com/fr/genre/id19"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/comme-pr%C3%A9vu/1302387092"
-      },
-      {
-        "artistName": "ISK",
-        "id": "6841067348",
-        "name": "Start in block",
-        "releaseDate": "2026-12-18",
-        "kind": "albums",
-        "artistId": "1457919793",
-        "artistUrl": "https://music.apple.com/fr/artist/isk/1457919793",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/4f/d4/404fd4ed-5ddd-5b27-d666-a849f95be52a/711641344506.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/start-in-block/6841067348"
-      },
-      {
         "artistName": "PNL",
         "id": "1455962586",
         "name": "Le monde chico",
@@ -1048,6 +923,77 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/le-monde-chico/1455962586"
+      },
+      {
+        "artistName": "RK",
+        "id": "6841199519",
+        "name": "TOP BOY II",
+        "releaseDate": "2026-12-11",
+        "kind": "albums",
+        "artistId": "1373310295",
+        "artistUrl": "https://music.apple.com/fr/artist/rk/1373310295",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/top-boy-ii/6841199519"
+      },
+      {
+        "artistName": "Ninho",
+        "id": "1157195356",
+        "name": "M.I.L.S",
+        "releaseDate": "2016-10-21",
+        "kind": "albums",
+        "artistId": "320366644",
+        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2e/31/63/2e316368-53ec-7021-fa5f-719cc36de925/190295937270.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/m-i-l-s/1157195356"
+      },
+      {
+        "artistName": "Omer Adam",
+        "id": "6847645217",
+        "name": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+        "releaseDate": "2026-12-27",
+        "kind": "albums",
+        "artistId": "451953510",
+        "artistUrl": "https://music.apple.com/fr/artist/omer-adam/451953510",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/3c/c3/ed3cc376-6187-8d22-d0a2-cd3feaa38962/7290125211020.png/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/%D7%9B%D7%9C-%D7%A7%D7%A9%D7%A8-%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%AA%D7%95%D7%90%D7%A8-%D7%91%D7%90%D7%9C%D7%91%D7%95%D7%9D-%D7%96%D7%94-%D7%9C%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-%D7%9E%D7%A7%D7%A8%D7%99-%D7%91%D7%94%D7%97%D7%9C%D7%98/6847645217"
       },
       {
         "artistName": "Ninho",
@@ -1079,6 +1025,59 @@
         "url": "https://music.apple.com/fr/album/m-i-l-s-2-0/1363232719"
       },
       {
+        "artistName": "Ninho",
+        "id": "1302387092",
+        "name": "Comme prévu",
+        "releaseDate": "2017-09-08",
+        "kind": "albums",
+        "artistId": "320366644",
+        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6c/c7/3b/6cc73bbb-563b-2dc9-4c9b-5880eac6bf73/190295820558.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "19",
+            "name": "Musiques du monde",
+            "url": "https://itunes.apple.com/fr/genre/id19"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/comme-pr%C3%A9vu/1302387092"
+      },
+      {
+        "artistName": "Angèle",
+        "id": "6804661401",
+        "name": "Instinct",
+        "releaseDate": "2026-10-16",
+        "kind": "albums",
+        "artistId": "1373339414",
+        "artistUrl": "https://music.apple.com/fr/artist/ang%C3%A8le/1373339414",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/39/8c/bc398c3b-f73a-0d32-a375-58b9778af5f3/196874659786.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/instinct/6804661401"
+      },
+      {
         "artistName": "Adèle Castillon",
         "id": "6820122684",
         "name": "(Re)belle",
@@ -1102,15 +1101,15 @@
         "url": "https://music.apple.com/fr/album/re-belle/6820122684"
       },
       {
-        "artistName": "Werenoi",
-        "id": "1797709263",
-        "name": "Pyramide 2",
-        "releaseDate": "2024-02-16",
+        "artistName": "Maes",
+        "id": "1775197870",
+        "name": "LA VIE CONTINUE (BONUS)",
+        "releaseDate": "2024-07-19",
         "kind": "albums",
-        "artistId": "1551258720",
-        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/bf/09/5cbf094e-b227-f4fb-3b4f-82b3857f7196/cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/5c/06/c15c0626-38d3-ddf8-4876-ce6db326ebba/24UMGIM67419.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1123,60 +1122,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/pyramide-2/1797709263"
-      },
-      {
-        "artistName": "Matieu White & Maurane Voyer",
-        "id": "6841901593",
-        "name": "LIÉS",
-        "releaseDate": "2026-12-18",
-        "kind": "albums",
-        "artistId": "1327415610",
-        "artistUrl": "https://music.apple.com/fr/artist/matieu-white/1327415610",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/e2/cd/9ae2cd2f-d68b-f96f-3a9f-91f3297bdf21/3667007283941_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "19",
-            "name": "Musiques du monde",
-            "url": "https://itunes.apple.com/fr/genre/id19"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/li%C3%A9s/6841901593"
-      },
-      {
-        "artistName": "Vianney",
-        "id": "6812473165",
-        "name": "Les évadés",
-        "releaseDate": "2026-11-06",
-        "kind": "albums",
-        "artistId": "871234256",
-        "artistUrl": "https://music.apple.com/fr/artist/vianney/871234256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/e8/31/1fe8311c-c3b4-69cb-7830-9319ef8c5cc1/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "50000064",
-            "name": "Variété française",
-            "url": "https://itunes.apple.com/fr/genre/id50000064"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/les-%C3%A9vad%C3%A9s/6812473165"
+        "url": "https://music.apple.com/fr/album/la-vie-continue-bonus/1775197870"
       },
       {
         "artistName": "SDM",
@@ -1203,15 +1149,15 @@
         "url": "https://music.apple.com/fr/album/a-la-vie-a-la-mort/1757802855"
       },
       {
-        "artistName": "Zamdane",
-        "id": "6839668673",
-        "name": "RAHMA wa SABR",
-        "releaseDate": "2026-12-11",
+        "artistName": "Werenoi",
+        "id": "1797709263",
+        "name": "Pyramide 2",
+        "releaseDate": "2024-02-16",
         "kind": "albums",
-        "artistId": "1281344721",
-        "artistUrl": "https://music.apple.com/fr/artist/zamdane/1281344721",
+        "artistId": "1551258720",
+        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/e8/b4/eae8b4a8-7641-872c-00ec-56c88c8424f1/26SYMIM39135.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/bf/09/5cbf094e-b227-f4fb-3b4f-82b3857f7196/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1224,7 +1170,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/rahma-wa-sabr/6839668673"
+        "url": "https://music.apple.com/fr/album/pyramide-2/1797709263"
       },
       {
         "artistName": "Djadja & Dinaz",
@@ -1249,30 +1195,6 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/mati%C3%A8re-noire/6828030112"
-      },
-      {
-        "artistName": "Le Crime",
-        "id": "6818124802",
-        "name": "Casus Belli",
-        "releaseDate": "2026-10-08",
-        "kind": "albums",
-        "artistId": "1606213832",
-        "artistUrl": "https://music.apple.com/fr/artist/le-crime/1606213832",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/18/85/db1885df-d7de-1b56-5d7c-e5c8468359a0/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/casus-belli/6818124802"
       },
       {
         "artistName": "Jul",
@@ -1323,15 +1245,15 @@
         "url": "https://music.apple.com/fr/album/ips%C3%A9it%C3%A9/1440888455"
       },
       {
-        "artistName": "Ino Casablanca",
-        "id": "6819388487",
-        "name": "EXTASIAAAAA",
-        "releaseDate": "2026-10-23",
+        "artistName": "Le Crime",
+        "id": "6818124802",
+        "name": "Casus Belli",
+        "releaseDate": "2026-10-08",
         "kind": "albums",
-        "artistId": "1642969481",
-        "artistUrl": "https://music.apple.com/fr/artist/ino-casablanca/1642969481",
+        "artistId": "1606213832",
+        "artistUrl": "https://music.apple.com/fr/artist/le-crime/1606213832",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/05/ae/f005aefd-a3c8-0012-f0a4-6fe27ba68161/1200220202881.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/18/85/db1885df-d7de-1b56-5d7c-e5c8468359a0/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1344,23 +1266,22 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/extasiaaaaa/6819388487"
+        "url": "https://music.apple.com/fr/album/casus-belli/6818124802"
       },
       {
-        "artistName": "Ariana Grande",
-        "id": "6839351321",
-        "name": "the eternal sunshine tour live",
-        "releaseDate": "2026-12-12",
+        "artistName": "BEN plg",
+        "id": "6795221588",
+        "name": "L'histoire sans fin",
+        "releaseDate": "2026-10-02",
         "kind": "albums",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/fr/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/100x100bb.jpg",
+        "artistId": "1468693966",
+        "artistUrl": "https://music.apple.com/fr/artist/ben-plg/1468693966",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/2b/6f/952b6fc0-aa6a-5560-aee5-32122bc93cf5/3663729458469_cover.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
           },
           {
             "genreId": "34",
@@ -1368,17 +1289,42 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/the-eternal-sunshine-tour-live/6839351321"
+        "url": "https://music.apple.com/fr/album/lhistoire-sans-fin/6795221588"
       },
       {
-        "artistName": "Christophe Maé",
-        "id": "1871195882",
-        "name": "Fête foraine",
-        "releaseDate": "2026-03-20",
+        "artistName": "Le Crime",
+        "id": "6844526358",
+        "name": "Casus Belli - Post Bellum",
+        "releaseDate": "2026-12-18",
         "kind": "albums",
-        "artistId": "74300139",
-        "artistUrl": "https://music.apple.com/fr/artist/christophe-ma%C3%A9/74300139",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/ae/ce/15aece1d-6d31-9584-3345-ee10771cfc32/5026854427355.jpg/100x100bb.jpg",
+        "artistId": "1606213832",
+        "artistUrl": "https://music.apple.com/fr/artist/le-crime/1606213832",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/67/9b/72679b2a-6096-1a69-b619-8ba9ca73baec/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/casus-belli-post-bellum/6844526358"
+      },
+      {
+        "artistName": "Vianney",
+        "id": "6812473165",
+        "name": "Les évadés",
+        "releaseDate": "2026-11-06",
+        "kind": "albums",
+        "artistId": "871234256",
+        "artistUrl": "https://music.apple.com/fr/artist/vianney/871234256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/e8/31/1fe8311c-c3b4-69cb-7830-9319ef8c5cc1/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "50000064",
@@ -1391,106 +1337,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/f%C3%AAte-foraine/1871195882"
-      },
-      {
-        "artistName": "Booba",
-        "id": "6822884191",
-        "name": "BLANCO NEMESIS",
-        "releaseDate": "2026-10-16",
-        "kind": "albums",
-        "artistId": "26485617",
-        "artistUrl": "https://music.apple.com/fr/artist/booba/26485617",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/09/0a/03090a94-fe3b-de79-3299-b5f2dfeb7002/26UM1IM31811.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/blanco-nemesis/6822884191"
-      },
-      {
-        "artistName": "Hans Zimmer",
-        "id": "6836912103",
-        "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
-        "releaseDate": "2026-12-11",
-        "kind": "albums",
-        "artistId": "454295032",
-        "artistUrl": "https://music.apple.com/fr/artist/hans-zimmer/454295032",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "16",
-            "name": "Bande originale",
-            "url": "https://itunes.apple.com/fr/genre/id16"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/dune-part-three-original-motion-picture-soundtrack/6836912103"
-      },
-      {
-        "artistName": "Mylène Farmer",
-        "id": "6807920212",
-        "name": "ÉGRÉGORE",
-        "releaseDate": "2026-10-30",
-        "kind": "albums",
-        "artistId": "132793877",
-        "artistUrl": "https://music.apple.com/fr/artist/myl%C3%A8ne-farmer/132793877",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/8e/c8/098ec8e1-279c-786e-9ee4-28db2a039d1c/196874746028.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "50000064",
-            "name": "Variété française",
-            "url": "https://itunes.apple.com/fr/genre/id50000064"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/%C3%A9gr%C3%A9gore/6807920212"
-      },
-      {
-        "artistName": "PLK",
-        "id": "1879523679",
-        "name": "Grand Garçon",
-        "releaseDate": "2026-03-13",
-        "kind": "albums",
-        "artistId": "316583534",
-        "artistUrl": "https://music.apple.com/fr/artist/plk/316583534",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/16/d8/2e16d80e-bcc5-8990-74a2-d1768ee23330/3596975053396_cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/grand-gar%C3%A7on/1879523679"
+        "url": "https://music.apple.com/fr/album/les-%C3%A9vad%C3%A9s/6812473165"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -1541,38 +1388,15 @@
         "url": "https://music.apple.com/fr/album/m%C3%A9lo/1621517604"
       },
       {
-        "artistName": "SIENNA SPIRO",
-        "id": "6769552402",
-        "name": "Visitor (Deluxe)",
-        "releaseDate": "2026-07-03",
+        "artistName": "Maes",
+        "id": "1549831556",
+        "name": "Les derniers salopards",
+        "releaseDate": "2020-01-17",
         "kind": "albums",
-        "artistId": "1745678083",
-        "artistUrl": "https://music.apple.com/fr/artist/sienna-spiro/1745678083",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/visitor-deluxe/6769552402"
-      },
-      {
-        "artistName": "Werenoi",
-        "id": "1670097185",
-        "name": "Telegram",
-        "releaseDate": "2022-10-28",
-        "kind": "albums",
-        "artistId": "1551258720",
-        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d5/94/e1/d594e1d5-414a-782d-6ccd-5716b2ff477b/cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/91/1b/e3/911be332-e34f-f612-b150-6d96c0d1418a/19UM1IM08671.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1585,7 +1409,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/telegram/1670097185"
+        "url": "https://music.apple.com/fr/album/les-derniers-salopards/1549831556"
       },
       {
         "artistName": "Bad Bunny",
@@ -1612,14 +1436,114 @@
         "url": "https://music.apple.com/fr/album/deb%C3%AD-tirar-m%C3%A1s-fotos/1787022393"
       },
       {
-        "artistName": "Céline Dion",
-        "id": "203133169",
-        "name": "D'eux",
-        "releaseDate": "1995-10",
+        "artistName": "Frank Ocean",
+        "id": "1146195596",
+        "name": "Blonde",
+        "releaseDate": "2016-08-20",
         "kind": "albums",
-        "artistId": "63729",
-        "artistUrl": "https://music.apple.com/fr/artist/c%C3%A9line-dion/63729",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/a6/5f/1aa65fde-28a1-7557-0094-d3051bdea898/828768766521.jpg/100x100bb.jpg",
+        "artistId": "442122051",
+        "artistUrl": "https://music.apple.com/fr/artist/frank-ocean/442122051",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/fr/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/blonde/1146195596"
+      },
+      {
+        "artistName": "SIENNA SPIRO",
+        "id": "6769552402",
+        "name": "Visitor (Deluxe)",
+        "releaseDate": "2026-07-03",
+        "kind": "albums",
+        "artistId": "1745678083",
+        "artistUrl": "https://music.apple.com/fr/artist/sienna-spiro/1745678083",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/visitor-deluxe/6769552402"
+      },
+      {
+        "artistName": "Booba",
+        "id": "6822884191",
+        "name": "BLANCO NEMESIS",
+        "releaseDate": "2026-10-16",
+        "kind": "albums",
+        "artistId": "26485617",
+        "artistUrl": "https://music.apple.com/fr/artist/booba/26485617",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/09/0a/03090a94-fe3b-de79-3299-b5f2dfeb7002/26UM1IM31811.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/blanco-nemesis/6822884191"
+      },
+      {
+        "artistName": "PLK",
+        "id": "1879523679",
+        "name": "Grand Garçon",
+        "releaseDate": "2026-03-13",
+        "kind": "albums",
+        "artistId": "316583534",
+        "artistUrl": "https://music.apple.com/fr/artist/plk/316583534",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/16/d8/2e16d80e-bcc5-8990-74a2-d1768ee23330/3596975053396_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/grand-gar%C3%A7on/1879523679"
+      },
+      {
+        "artistName": "Christophe Maé",
+        "id": "1871195882",
+        "name": "Fête foraine",
+        "releaseDate": "2026-03-20",
+        "kind": "albums",
+        "artistId": "74300139",
+        "artistUrl": "https://music.apple.com/fr/artist/christophe-ma%C3%A9/74300139",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/ae/ce/15aece1d-6d31-9584-3345-ee10771cfc32/5026854427355.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "50000064",
@@ -1630,30 +1554,20 @@
             "genreId": "34",
             "name": "Musique",
             "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "19",
-            "name": "Musiques du monde",
-            "url": "https://itunes.apple.com/fr/genre/id19"
-          },
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/fr/album/deux/203133169"
+        "url": "https://music.apple.com/fr/album/f%C3%AAte-foraine/1871195882"
       },
       {
-        "artistName": "SDM",
-        "id": "1605596195",
-        "name": "OCHO (Deluxe)",
-        "releaseDate": "2021-12-10",
+        "artistName": "Ino Casablanca",
+        "id": "6819388487",
+        "name": "EXTASIAAAAA",
+        "releaseDate": "2026-10-23",
         "kind": "albums",
-        "artistId": "455690468",
-        "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+        "artistId": "1642969481",
+        "artistUrl": "https://music.apple.com/fr/artist/ino-casablanca/1642969481",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/e5/46/11e546be-f554-ae83-083e-e5ec336a838b/21UM1IM38971.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/05/ae/f005aefd-a3c8-0012-f0a4-6fe27ba68161/1200220202881.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1666,31 +1580,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/ocho-deluxe/1605596195"
-      },
-      {
-        "artistName": "La Rvfleuze",
-        "id": "1895745603",
-        "name": "Numéro d'écrou (Deluxe Edition)",
-        "releaseDate": "2026-03-27",
-        "kind": "albums",
-        "artistId": "1631511199",
-        "artistUrl": "https://music.apple.com/fr/artist/la-rvfleuze/1631511199",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/b6/c4/58b6c4be-2aaf-0113-058f-64f0b2605e0e/5026854807607.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/num%C3%A9ro-d%C3%A9crou-deluxe-edition/1895745603"
+        "url": "https://music.apple.com/fr/album/extasiaaaaa/6819388487"
       },
       {
         "artistName": "Lagui",
@@ -1717,20 +1607,19 @@
         "url": "https://music.apple.com/fr/album/en-attendant-en-croix/1872733346"
       },
       {
-        "artistName": "Dosseh",
-        "id": "6840040177",
-        "name": "Dieu Donne, J'utilise Part.3",
-        "releaseDate": "2026-12-11",
+        "artistName": "Mylène Farmer",
+        "id": "6807920212",
+        "name": "ÉGRÉGORE",
+        "releaseDate": "2026-10-30",
         "kind": "albums",
-        "artistId": "219204825",
-        "artistUrl": "https://music.apple.com/fr/artist/dosseh/219204825",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/17/7f/86177fa9-8cb1-b197-379b-d9dc73bf6ed2/cover.jpg/100x100bb.jpg",
+        "artistId": "132793877",
+        "artistUrl": "https://music.apple.com/fr/artist/myl%C3%A8ne-farmer/132793877",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/8e/c8/098ec8e1-279c-786e-9ee4-28db2a039d1c/196874746028.jpg/100x100bb.jpg",
         "genres": [
           {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
+            "genreId": "50000064",
+            "name": "Variété française",
+            "url": "https://itunes.apple.com/fr/genre/id50000064"
           },
           {
             "genreId": "34",
@@ -1738,18 +1627,51 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/dieu-donne-jutilise-part-3/6840040177"
+        "url": "https://music.apple.com/fr/album/%C3%A9gr%C3%A9gore/6807920212"
       },
       {
-        "artistName": "Maes",
-        "id": "1549831556",
-        "name": "Les derniers salopards",
-        "releaseDate": "2020-01-17",
+        "artistName": "Jul",
+        "id": "799176203",
+        "name": "Dans ma paranoïa",
+        "releaseDate": "2014-02-24",
         "kind": "albums",
-        "artistId": "1363899746",
-        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "artistId": "250647018",
+        "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/1b/66/521b6644-19b6-2c93-e484-ac815d3ec027/3700187655792.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "50000064",
+            "name": "Variété française",
+            "url": "https://itunes.apple.com/fr/genre/id50000064"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/fr/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/dans-ma-parano%C3%AFa/799176203"
+      },
+      {
+        "artistName": "Werenoi",
+        "id": "1670097185",
+        "name": "Telegram",
+        "releaseDate": "2022-10-28",
+        "kind": "albums",
+        "artistId": "1551258720",
+        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/91/1b/e3/911be332-e34f-f612-b150-6d96c0d1418a/19UM1IM08671.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d5/94/e1/d594e1d5-414a-782d-6ccd-5716b2ff477b/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1762,7 +1684,31 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/les-derniers-salopards/1549831556"
+        "url": "https://music.apple.com/fr/album/telegram/1670097185"
+      },
+      {
+        "artistName": "La Rvfleuze",
+        "id": "1895745603",
+        "name": "Numéro d'écrou (Deluxe Edition)",
+        "releaseDate": "2026-03-27",
+        "kind": "albums",
+        "artistId": "1631511199",
+        "artistUrl": "https://music.apple.com/fr/artist/la-rvfleuze/1631511199",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/b6/c4/58b6c4be-2aaf-0113-058f-64f0b2605e0e/5026854807607.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/num%C3%A9ro-d%C3%A9crou-deluxe-edition/1895745603"
       },
       {
         "artistName": "Bouss",
@@ -1773,7 +1719,7 @@
         "artistId": "347191506",
         "artistUrl": "https://music.apple.com/fr/artist/bouss/347191506",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/e7/c7/b0e7c736-4b9d-8cb3-8953-f2bda64cee4f/cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/de/68/ebde6859-7fe3-de7d-b29d-77b0b064f7dd/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1787,6 +1733,77 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/depuis-le-temps-pour-la-miff/1758767005"
+      },
+      {
+        "artistName": "Olivia Dean",
+        "id": "1817609404",
+        "name": "The Art of Loving",
+        "releaseDate": "2025-09-26",
+        "kind": "albums",
+        "artistId": "1487253329",
+        "artistUrl": "https://music.apple.com/fr/artist/olivia-dean/1487253329",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/the-art-of-loving/1817609404"
+      },
+      {
+        "artistName": "Jul",
+        "id": "1854190327",
+        "name": "TP sur TP",
+        "releaseDate": "2025-12-05",
+        "kind": "albums",
+        "artistId": "250647018",
+        "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/bb/14/23bb14d4-5498-516d-d332-7967f197a8e5/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/tp-sur-tp/1854190327"
+      },
+      {
+        "artistName": "SDM",
+        "id": "1605596195",
+        "name": "OCHO (Deluxe)",
+        "releaseDate": "2021-12-10",
+        "kind": "albums",
+        "artistId": "455690468",
+        "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/e5/46/11e546be-f554-ae83-083e-e5ec336a838b/21UM1IM38971.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/ocho-deluxe/1605596195"
       },
       {
         "artistName": "Bello&Dallas",
@@ -1837,61 +1854,15 @@
         "url": "https://music.apple.com/fr/album/pyramide/1771383375"
       },
       {
-        "artistName": "Michael Bublé",
-        "id": "1831874210",
-        "name": "Christmas (Deluxe 10th Anniversary Edition)",
-        "releaseDate": "2024-12-05",
+        "artistName": "l'Allemand",
+        "id": "6847700254",
+        "name": "Le Deutch, Vol. 2",
+        "releaseDate": "2026-12-25",
         "kind": "albums",
-        "artistId": "799597",
-        "artistUrl": "https://music.apple.com/fr/artist/michael-bubl%C3%A9/799597",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "8",
-            "name": "Fêtes",
-            "url": "https://itunes.apple.com/fr/genre/id8"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/christmas-deluxe-10th-anniversary-edition/1831874210"
-      },
-      {
-        "artistName": "Olivia Dean",
-        "id": "1817609404",
-        "name": "The Art of Loving",
-        "releaseDate": "2025-09-26",
-        "kind": "albums",
-        "artistId": "1487253329",
-        "artistUrl": "https://music.apple.com/fr/artist/olivia-dean/1487253329",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/the-art-of-loving/1817609404"
-      },
-      {
-        "artistName": "Jul",
-        "id": "1854190327",
-        "name": "TP sur TP",
-        "releaseDate": "2025-12-05",
-        "kind": "albums",
-        "artistId": "250647018",
-        "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
+        "artistId": "1264648076",
+        "artistUrl": "https://music.apple.com/fr/artist/lallemand/1264648076",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/bb/14/23bb14d4-5498-516d-d332-7967f197a8e5/cover.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/a7/62/c5a762d6-3ca0-8e68-a7c9-bde9e857fa06/cover.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -1904,92 +1875,7 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/tp-sur-tp/1854190327"
-      },
-      {
-        "artistName": "Maes",
-        "id": "1775197870",
-        "name": "LA VIE CONTINUE (BONUS)",
-        "releaseDate": "2024-07-19",
-        "kind": "albums",
-        "artistId": "1363899746",
-        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/5c/06/c15c0626-38d3-ddf8-4876-ce6db326ebba/24UMGIM67419.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/la-vie-continue-bonus/1775197870"
-      },
-      {
-        "artistName": "Mariah Carey",
-        "id": "1480780245",
-        "name": "Merry Christmas (Deluxe Anniversary Edition)",
-        "releaseDate": "1994-10-28",
-        "kind": "albums",
-        "artistId": "91853",
-        "artistUrl": "https://music.apple.com/fr/artist/mariah-carey/91853",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/db/b1/1fdbb174-b7f3-2cb9-1e28-83e8137b95ae/886447958520.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "8",
-            "name": "Fêtes",
-            "url": "https://itunes.apple.com/fr/genre/id8"
-          },
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/fr/genre/id15"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/merry-christmas-deluxe-anniversary-edition/1480780245"
-      },
-      {
-        "artistName": "Jul",
-        "id": "799176203",
-        "name": "Dans ma paranoïa",
-        "releaseDate": "2014-02-24",
-        "kind": "albums",
-        "artistId": "250647018",
-        "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/1b/66/521b6644-19b6-2c93-e484-ac815d3ec027/3700187655792.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "50000064",
-            "name": "Variété française",
-            "url": "https://itunes.apple.com/fr/genre/id50000064"
-          },
-          {
-            "genreId": "21",
-            "name": "Rock",
-            "url": "https://itunes.apple.com/fr/genre/id21"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/dans-ma-parano%C3%AFa/799176203"
+        "url": "https://music.apple.com/fr/album/le-deutch-vol-2/6847700254"
       },
       {
         "artistName": "Tiakola",
@@ -2014,78 +1900,6 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/bdlm-vol-1/1774059302"
-      },
-      {
-        "artistName": "Werenoi",
-        "id": "1707807239",
-        "name": "Telegram 2",
-        "releaseDate": "2023-09-22",
-        "kind": "albums",
-        "artistId": "1551258720",
-        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/08/86/0e0886d9-8d0b-1f89-43c6-3a00f6572d25/dj.qqadwfea.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/telegram-2/1707807239"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1895420989",
-        "name": "petal",
-        "releaseDate": "2026-07-31",
-        "kind": "albums",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/fr/artist/ariana-grande/412778295",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/petal/1895420989"
-      },
-      {
-        "artistName": "Joé Dwèt Filé",
-        "id": "6784591752",
-        "name": "HateLove",
-        "releaseDate": "2026-05-23",
-        "kind": "albums",
-        "artistId": "1059364184",
-        "artistUrl": "https://music.apple.com/fr/artist/jo%C3%A9-dw%C3%A8t-fil%C3%A9/1059364184",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/12/68/fc1268f7-c959-b244-c62f-020d91294088/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/hatelove/6784591752"
       },
       {
         "artistName": "PNL",
@@ -2141,15 +1955,39 @@
         "url": "https://music.apple.com/fr/album/oubliez-moi/1896449871"
       },
       {
-        "artistName": "SCH",
-        "id": "1440845605",
-        "name": "A7",
-        "releaseDate": "2015-11-13",
+        "artistName": "Ariana Grande",
+        "id": "1895420989",
+        "name": "petal",
+        "releaseDate": "2026-07-31",
         "kind": "albums",
-        "artistId": "252981331",
-        "artistUrl": "https://music.apple.com/fr/artist/sch/252981331",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/fr/artist/ariana-grande/412778295",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/42/d5/ed42d547-47f0-1043-5a28-bfbe81f059ba/15UMGIM50806.rgb.jpg/100x100bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/petal/1895420989"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1440769189",
+        "name": "Pure",
+        "releaseDate": "2018-11-30",
+        "kind": "albums",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/67/33/696733c0-de5a-2129-fb43-ae4e12993e91/00602577254727.rgb.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "18",
@@ -2162,7 +2000,140 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           }
         ],
-        "url": "https://music.apple.com/fr/album/a7/1440845605"
+        "url": "https://music.apple.com/fr/album/pure/1440769189"
+      },
+      {
+        "artistName": "Céline Dion",
+        "id": "203133169",
+        "name": "D'eux",
+        "releaseDate": "1995-10",
+        "kind": "albums",
+        "artistId": "63729",
+        "artistUrl": "https://music.apple.com/fr/artist/c%C3%A9line-dion/63729",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/a6/5f/1aa65fde-28a1-7557-0094-d3051bdea898/828768766521.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "50000064",
+            "name": "Variété française",
+            "url": "https://itunes.apple.com/fr/genre/id50000064"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "19",
+            "name": "Musiques du monde",
+            "url": "https://itunes.apple.com/fr/genre/id19"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/deux/203133169"
+      },
+      {
+        "artistName": "Werenoi",
+        "id": "1707807239",
+        "name": "Telegram 2",
+        "releaseDate": "2023-09-22",
+        "kind": "albums",
+        "artistId": "1551258720",
+        "artistUrl": "https://music.apple.com/fr/artist/werenoi/1551258720",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/08/86/0e0886d9-8d0b-1f89-43c6-3a00f6572d25/dj.qqadwfea.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/telegram-2/1707807239"
+      },
+      {
+        "artistName": "Calvin Harris",
+        "id": "6847315714",
+        "name": "Head Trip (DJ Mix)",
+        "releaseDate": "2026-10-11",
+        "kind": "albums",
+        "artistId": "201955086",
+        "artistUrl": "https://music.apple.com/fr/artist/calvin-harris/201955086",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/ca/00/a4ca0017-90fc-b06a-1535-af5d862cfe46/44b80510-f512-40b2-a366-4941e8c515e8.png/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/fr/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "7",
+            "name": "Électronique",
+            "url": "https://itunes.apple.com/fr/genre/id7"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/head-trip-dj-mix/6847315714"
+      },
+      {
+        "artistName": "Ariana Grande",
+        "id": "6839351321",
+        "name": "the eternal sunshine tour live",
+        "releaseDate": "2026-12-12",
+        "kind": "albums",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/fr/artist/ariana-grande/412778295",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/the-eternal-sunshine-tour-live/6839351321"
+      },
+      {
+        "artistName": "Michael Jackson",
+        "id": "269572838",
+        "name": "Thriller",
+        "releaseDate": "1982-11-29",
+        "kind": "albums",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/fr/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/thriller/269572838"
       },
       {
         "artistName": "Fontaines D.C.",
@@ -2187,6 +2158,172 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/dopamine-chamber/6792085051"
+      },
+      {
+        "artistName": "SCH",
+        "id": "1440845605",
+        "name": "A7",
+        "releaseDate": "2015-11-13",
+        "kind": "albums",
+        "artistId": "252981331",
+        "artistUrl": "https://music.apple.com/fr/artist/sch/252981331",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/42/d5/ed42d547-47f0-1043-5a28-bfbe81f059ba/15UMGIM50806.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/a7/1440845605"
+      },
+      {
+        "artistName": "Hans Zimmer",
+        "id": "6836912103",
+        "name": "Dune: Part Three (Original Motion Picture Soundtrack)",
+        "releaseDate": "2026-12-11",
+        "kind": "albums",
+        "artistId": "454295032",
+        "artistUrl": "https://music.apple.com/fr/artist/hans-zimmer/454295032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "16",
+            "name": "Bande originale",
+            "url": "https://itunes.apple.com/fr/genre/id16"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/dune-part-three-original-motion-picture-soundtrack/6836912103"
+      },
+      {
+        "artistName": "Zamdane",
+        "id": "6839668673",
+        "name": "RAHMA wa SABR",
+        "releaseDate": "2026-12-11",
+        "kind": "albums",
+        "artistId": "1281344721",
+        "artistUrl": "https://music.apple.com/fr/artist/zamdane/1281344721",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/e8/b4/eae8b4a8-7641-872c-00ec-56c88c8424f1/26SYMIM39135.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/rahma-wa-sabr/6839668673"
+      },
+      {
+        "artistName": "Niska",
+        "id": "1423053456",
+        "name": "Commando (Deluxe)",
+        "releaseDate": "2018-08-10",
+        "kind": "albums",
+        "artistId": "727527367",
+        "artistUrl": "https://music.apple.com/fr/artist/niska/727527367",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/73/3a/46733a73-1bc0-48cc-57b3-707752d5bd8e/00602567976240.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/commando-deluxe/1423053456"
+      },
+      {
+        "artistName": "Sons De Pluie",
+        "id": "1564628701",
+        "name": "Pluie et Orage",
+        "releaseDate": "2021-04-15",
+        "kind": "albums",
+        "artistId": "1560435334",
+        "artistUrl": "https://music.apple.com/fr/artist/sons-de-pluie/1560435334",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/41/81/9d4181b3-0acb-8722-db11-af0f7baf5705/195999948522.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/pluie-et-orage/1564628701"
+      },
+      {
+        "artistName": "Dadju",
+        "id": "1453375792",
+        "name": "Gentleman 2.0 (Réédition)",
+        "releaseDate": "2018-02-20",
+        "kind": "albums",
+        "artistId": "513595194",
+        "artistUrl": "https://music.apple.com/fr/artist/dadju/513595194",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/0a/d1/360ad19e-d6b7-3b4a-9ce8-09992da6e73c/00602577541827.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/fr/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/gentleman-2-0-r%C3%A9%C3%A9dition/1453375792"
+      },
+      {
+        "artistName": "Lacrim",
+        "id": "1440814398",
+        "name": "Corleone",
+        "releaseDate": "2014-01-01",
+        "kind": "albums",
+        "artistId": "361434320",
+        "artistUrl": "https://music.apple.com/fr/artist/lacrim/361434320",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f3/bd/43/f3bd430c-63ec-e244-a5b9-8f9be2377a29/00602537974771.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-hop/Rap",
+            "url": "https://itunes.apple.com/fr/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/corleone/1440814398"
       },
       {
         "artistName": "SDM",
@@ -2236,160 +2373,14 @@
         "url": "https://music.apple.com/fr/album/poison-ou-antidote-miel-book-edition/1600704129"
       },
       {
-        "artistName": "Michael Jackson",
-        "id": "269572838",
-        "name": "Thriller",
-        "releaseDate": "1982-11-29",
+        "artistName": "Sade",
+        "id": "604770232",
+        "name": "The Best of Sade",
+        "releaseDate": "1994-10-31",
         "kind": "albums",
-        "artistId": "32940",
-        "artistUrl": "https://music.apple.com/fr/artist/michael-jackson/32940",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/thriller/269572838"
-      },
-      {
-        "artistName": "Marine",
-        "id": "6819754748",
-        "name": "Le feu, le brasier, le magma",
-        "releaseDate": "2026-11-27",
-        "kind": "albums",
-        "artistId": "1790549673",
-        "artistUrl": "https://music.apple.com/fr/artist/marine/1790549673",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/64/10/2964104d-5191-f339-e358-57fb6ef9524a/196874631928.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "50000064",
-            "name": "Variété française",
-            "url": "https://itunes.apple.com/fr/genre/id50000064"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/le-feu-le-brasier-le-magma/6819754748"
-      },
-      {
-        "artistName": "Sia",
-        "id": "1660338864",
-        "name": "Everyday Is Christmas (Snowman Deluxe Edition)",
-        "releaseDate": "2022-12-30",
-        "kind": "albums",
-        "artistId": "28721078",
-        "artistUrl": "https://music.apple.com/fr/artist/sia/28721078",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/77/c9/60/77c960a3-c5b4-5e9e-f7fc-ccebe114a37d/075679702234.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "8",
-            "name": "Fêtes",
-            "url": "https://itunes.apple.com/fr/genre/id8"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "14",
-            "name": "Pop",
-            "url": "https://itunes.apple.com/fr/genre/id14"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/everyday-is-christmas-snowman-deluxe-edition/1660338864"
-      },
-      {
-        "artistName": "Orelsan",
-        "id": "1850732644",
-        "name": "La fuite en avant",
-        "releaseDate": "2025-11-07",
-        "kind": "albums",
-        "artistId": "293423557",
-        "artistUrl": "https://music.apple.com/fr/artist/orelsan/293423557",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/ea/7b/54ea7be0-f223-48cf-ffd1-0b2dc03ade5d/196873630922.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          },
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/la-fuite-en-avant/1850732644"
-      },
-      {
-        "artistName": "Niska",
-        "id": "1423053456",
-        "name": "Commando (Deluxe)",
-        "releaseDate": "2018-08-10",
-        "kind": "albums",
-        "artistId": "727527367",
-        "artistUrl": "https://music.apple.com/fr/artist/niska/727527367",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/73/3a/46733a73-1bc0-48cc-57b3-707752d5bd8e/00602567976240.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/commando-deluxe/1423053456"
-      },
-      {
-        "artistName": "Dadju",
-        "id": "1453375792",
-        "name": "Gentleman 2.0 (Réédition)",
-        "releaseDate": "2018-02-20",
-        "kind": "albums",
-        "artistId": "513595194",
-        "artistUrl": "https://music.apple.com/fr/artist/dadju/513595194",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/0a/d1/360ad19e-d6b7-3b4a-9ce8-09992da6e73c/00602577541827.rgb.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "15",
-            "name": "R&B/Soul",
-            "url": "https://itunes.apple.com/fr/genre/id15"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/gentleman-2-0-r%C3%A9%C3%A9dition/1453375792"
-      },
-      {
-        "artistName": "Aya Nakamura",
-        "id": "1269040558",
-        "name": "Journal intime",
-        "releaseDate": "2017-08-25",
-        "kind": "albums",
-        "artistId": "1042004371",
-        "artistUrl": "https://music.apple.com/fr/artist/aya-nakamura/1042004371",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/63/f0/0063f095-7db2-0f07-47dc-4c23867532e8/190295988432.jpg/100x100bb.jpg",
+        "artistId": "475591",
+        "artistUrl": "https://music.apple.com/fr/artist/sade/475591",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/ad/2a/5fad2aca-d998-701d-7b27-c074339d5fd0/886972262628.jpg/100x100bb.jpg",
         "genres": [
           {
             "genreId": "15",
@@ -2402,36 +2393,12 @@
             "url": "https://itunes.apple.com/fr/genre/id34"
           },
           {
-            "genreId": "19",
-            "name": "Musiques du monde",
-            "url": "https://itunes.apple.com/fr/genre/id19"
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/fr/genre/id14"
           }
         ],
-        "url": "https://music.apple.com/fr/album/journal-intime/1269040558"
-      },
-      {
-        "artistName": "Zed",
-        "id": "6828008046",
-        "name": "NEPHILIM",
-        "releaseDate": "2026-11-27",
-        "kind": "albums",
-        "artistId": "1641583283",
-        "artistUrl": "https://music.apple.com/fr/artist/zed/1641583283",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/12/42/a6124243-5c96-df5c-24df-2e9406aa4fcf/cover.jpg/100x100bb.jpg",
-        "genres": [
-          {
-            "genreId": "18",
-            "name": "Hip-hop/Rap",
-            "url": "https://itunes.apple.com/fr/genre/id18"
-          },
-          {
-            "genreId": "34",
-            "name": "Musique",
-            "url": "https://itunes.apple.com/fr/genre/id34"
-          }
-        ],
-        "url": "https://music.apple.com/fr/album/nephilim/6828008046"
+        "url": "https://music.apple.com/fr/album/the-best-of-sade/604770232"
       },
       {
         "artistName": "RnBoi",
@@ -2456,6 +2423,29 @@
           }
         ],
         "url": "https://music.apple.com/fr/album/my-eyes-only-flashback/1876322308"
+      },
+      {
+        "artistName": "Billie Eilish",
+        "id": "1739659134",
+        "name": "HIT ME HARD AND SOFT",
+        "releaseDate": "2024-05-17",
+        "kind": "albums",
+        "artistId": "1065981054",
+        "artistUrl": "https://music.apple.com/fr/artist/billie-eilish/1065981054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/fr/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musique",
+            "url": "https://itunes.apple.com/fr/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/fr/album/hit-me-hard-and-soft/1739659134"
       }
     ]
   }

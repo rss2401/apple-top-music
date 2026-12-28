@@ -14,7 +14,7 @@
     "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
     "country": "gb",
     "icon": "https://www.apple.com/favicon.ico",
-    "updated": "Mon, 21 Dec 2026 12:00:12 +0000",
+    "updated": "Mon, 28 Dec 2026 13:25:33 +0000",
     "results": [
       {
         "artistName": "The Weeknd",
@@ -65,21 +65,53 @@
         "url": "https://music.apple.com/gb/music-video/dai-dai/1896817434"
       },
       {
-        "artistName": "Drake & Don Toliver",
-        "id": "6818210123",
-        "name": "Solar Eclipse",
-        "releaseDate": "2026-10-02",
+        "artistName": "Frank Ocean",
+        "id": "1143705097",
+        "name": "Endless",
+        "releaseDate": "2016-08-19",
         "kind": "music-videos",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
+        "artistId": "442122051",
+        "artistUrl": "https://music.apple.com/gb/artist/frank-ocean/442122051",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/d3/ce/f4d3ced8-8095-a64e-3029-8de8fec09d3d/26UM1IM28173.crop.jpg/100x58mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/9f/b5/5b/9fb55bdc-bb94-846c-569a-372d9eba8575/USUV71602259.jpg/100x38mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/solar-eclipse/6818210123"
+        "url": "https://music.apple.com/gb/music-video/endless/1143705097"
+      },
+      {
+        "artistName": "Imogen Heap",
+        "id": "1789643782",
+        "name": "The Happy Song",
+        "releaseDate": "2016-10-17",
+        "kind": "music-videos",
+        "artistId": "22873602",
+        "artistUrl": "https://music.apple.com/gb/artist/imogen-heap/22873602",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/11/88/79/118879b9-9d94-3597-b369-d8db3ae6f600/ImogenHeap_TheHappySong_STILL.jpg/100x53mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/the-happy-song/1789643782"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "6825033954",
+        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
+        "releaseDate": "2026-10-20",
+        "kind": "music-videos",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/gb/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fb/f9/a0/fbf9a011-d4aa-e390-1ba2-00c2fe32b212/1968749092320101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/housewife-live-from-the-victorias-secret-fashion-show-2026/6825033954"
       },
       {
         "artistName": "Tate McRae",
@@ -96,6 +128,23 @@
           }
         ],
         "url": "https://music.apple.com/gb/music-video/housewife/6823265158"
+      },
+      {
+        "artistName": "Drake & Don Toliver",
+        "id": "6818210123",
+        "name": "Solar Eclipse",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/d3/ce/f4d3ced8-8095-a64e-3029-8de8fec09d3d/26UM1IM28173.crop.jpg/100x58mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/solar-eclipse/6818210123"
       },
       {
         "artistName": "Drake & Qendresa",
@@ -115,53 +164,20 @@
         "url": "https://music.apple.com/gb/music-video/slap-the-city/6818209994"
       },
       {
-        "artistName": "Tate McRae",
-        "id": "6825033954",
-        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
-        "releaseDate": "2026-10-20",
+        "artistName": "Ashe",
+        "id": "6798764394",
+        "name": "Stop The Wedding!",
+        "releaseDate": "2026-08-07",
         "kind": "music-videos",
-        "artistId": "1446365464",
-        "artistUrl": "https://music.apple.com/gb/artist/tate-mcrae/1446365464",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fb/f9/a0/fbf9a011-d4aa-e390-1ba2-00c2fe32b212/1968749092320101.jpg/100x56mv.jpg",
+        "artistId": "1234718215",
+        "artistUrl": "https://music.apple.com/gb/artist/ashe/1234718215",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e5/42/f2/e542f28c-a50e-e66f-0890-79d87623806f/USATV2606777.sca1.jpg/100x75mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/housewife-live-from-the-victorias-secret-fashion-show-2026/6825033954"
-      },
-      {
-        "artistName": "Drake",
-        "id": "6818210126",
-        "name": "Quebec",
-        "releaseDate": "2026-10-02",
-        "kind": "music-videos",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fd/8a/7a/fd8a7af2-0097-6fc2-36db-917eb5d126cb/26UM1IM28172.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Hip-Hop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/quebec/6818210126"
-      },
-      {
-        "artistName": "Imogen Heap",
-        "id": "1789643782",
-        "name": "The Happy Song",
-        "releaseDate": "2016-10-17",
-        "kind": "music-videos",
-        "artistId": "22873602",
-        "artistUrl": "https://music.apple.com/gb/artist/imogen-heap/22873602",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/11/88/79/118879b9-9d94-3597-b369-d8db3ae6f600/ImogenHeap_TheHappySong_STILL.jpg/100x53mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/the-happy-song/1789643782"
+        "url": "https://music.apple.com/gb/music-video/stop-the-wedding/6798764394"
       },
       {
         "artistName": "Drake",
@@ -182,6 +198,23 @@
       },
       {
         "artistName": "Drake",
+        "id": "6818210126",
+        "name": "Quebec",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fd/8a/7a/fd8a7af2-0097-6fc2-36db-917eb5d126cb/26UM1IM28172.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/quebec/6818210126"
+      },
+      {
+        "artistName": "Drake",
         "id": "6818210117",
         "name": "I’m Spent",
         "releaseDate": "2026-09-19",
@@ -196,55 +229,6 @@
           }
         ],
         "url": "https://music.apple.com/gb/music-video/im-spent/6818210117"
-      },
-      {
-        "artistName": "Ashe",
-        "id": "6798764394",
-        "name": "Stop The Wedding!",
-        "releaseDate": "2026-08-07",
-        "kind": "music-videos",
-        "artistId": "1234718215",
-        "artistUrl": "https://music.apple.com/gb/artist/ashe/1234718215",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e5/42/f2/e542f28c-a50e-e66f-0890-79d87623806f/USATV2606777.sca1.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/stop-the-wedding/6798764394"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "6831325047",
-        "name": "take me home (4 christmas)",
-        "releaseDate": "2026-11-05",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/45/2e/e3/452ee35c-b5a6-fea6-d573-8b4117d5dbbd/26UM1IM42961.crop.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/take-me-home-4-christmas/6831325047"
-      },
-      {
-        "artistName": "Drake",
-        "id": "6818210120",
-        "name": "White Bone",
-        "releaseDate": "2026-05-15",
-        "kind": "music-videos",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9b/29/a3/9b29a356-4d01-b3d7-f8bd-17ee14af1fea/26UM1IM20520.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/Soul"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/white-bone/6818210120"
       },
       {
         "artistName": "Drake & Yebba",
@@ -265,6 +249,23 @@
       },
       {
         "artistName": "Drake",
+        "id": "6818210120",
+        "name": "White Bone",
+        "releaseDate": "2026-05-15",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9b/29/a3/9b29a356-4d01-b3d7-f8bd-17ee14af1fea/26UM1IM20520.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/white-bone/6818210120"
+      },
+      {
+        "artistName": "Drake",
         "id": "6818210118",
         "name": "Gen 5",
         "releaseDate": "2026-05-15",
@@ -281,69 +282,53 @@
         "url": "https://music.apple.com/gb/music-video/gen-5/6818210118"
       },
       {
-        "artistName": "Staying Relevant & Florrie Bark",
-        "id": "6848799201",
-        "name": "Christmassy",
-        "releaseDate": "2026-12-18",
+        "artistName": "Olivia Rodrigo",
+        "id": "1582275120",
+        "name": "deja vu",
+        "releaseDate": "2021-06-02",
         "kind": "music-videos",
-        "artistId": "6840085179",
-        "artistUrl": "https://music.apple.com/gb/artist/staying-relevant/6840085179",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/b4/0e/fd/b40efdfe-f849-24ea-8380-54126d2b6a81/131906.jpg/100x56mv.jpg",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/1f/46/34/1f463450-14e1-2e2a-9dfb-3134ee9fe597/21UMGIM26160.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/deja-vu/1582275120"
+      },
+      {
+        "artistName": "Dean Martin",
+        "id": "1486466765",
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "releaseDate": "2019-11-13",
+        "kind": "music-videos",
+        "artistId": "266028",
+        "artistUrl": "https://music.apple.com/gb/artist/dean-martin/266028",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/04/5b/9f/045b9faa-d92e-059e-5e3f-65b07932bdd8/19UMGIM91140.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Christmas"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/christmassy/6848799201"
+        "url": "https://music.apple.com/gb/music-video/let-it-snow-let-it-snow-let-it-snow/1486466765"
       },
       {
-        "artistName": "Drake",
-        "id": "6818210132",
-        "name": "Classic",
-        "releaseDate": "2026-09-20",
+        "artistName": "Taylor Swift",
+        "id": "6816241368",
+        "name": "Patient Zero",
+        "releaseDate": "2026-09-28",
         "kind": "music-videos",
-        "artistId": "271256",
-        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4e/78/b6/4e78b663-7bca-77a2-531a-1c28ca2fb9aa/26UM1IM21080.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/Soul"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/classic/6818210132"
-      },
-      {
-        "artistName": "Freya Skye",
-        "id": "6838950027",
-        "name": "crushed",
-        "releaseDate": "2026-12-02",
-        "kind": "music-videos",
-        "artistId": "1541643053",
-        "artistUrl": "https://music.apple.com/gb/artist/freya-skye/1541643053",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/67/ae/7c/67ae7cc6-6eb9-a31a-b565-269494a2b7c9/26UM1IM50232.crop.jpg/100x69mv.jpg",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/gb/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/crushed/6838950027"
-      },
-      {
-        "artistName": "Justin Bieber",
-        "id": "1440650450",
-        "name": "Pray",
-        "releaseDate": "2011-10-28",
-        "kind": "music-videos",
-        "artistId": "320569549",
-        "artistUrl": "https://music.apple.com/gb/artist/justin-bieber/320569549",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/3e/ab/f2/3eabf28d-5185-6365-2313-b04d44355e09/10UMGIM30456.crop.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/pray/1440650450"
+        "url": "https://music.apple.com/gb/music-video/patient-zero/6816241368"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -363,20 +348,37 @@
         "url": "https://music.apple.com/gb/music-video/vampire/1736996227"
       },
       {
-        "artistName": "Shakira",
-        "id": "376383425",
-        "name": "Waka Waka (This Time for Africa) [English Version] [The Official 2010 FIFA World Cup (TM) Song] [feat. Freshlyground]",
-        "releaseDate": "2010-06-04",
+        "artistName": "Sia",
+        "id": "1538153436",
+        "name": "Snowman",
+        "releaseDate": "2020-10-30",
         "kind": "music-videos",
-        "artistId": "889327",
-        "artistUrl": "https://music.apple.com/gb/artist/shakira/889327",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/90/db/27/dj.svxjlvbh.jpg/100x56mv.jpg",
+        "artistId": "28721078",
+        "artistUrl": "https://music.apple.com/gb/artist/sia/28721078",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/25/f1/6c/25f16cee-f527-4cdc-61e5-ff46323de194/USATV2003671.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/snowman/1538153436"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1736996236",
+        "name": "bad idea right?",
+        "releaseDate": "2023-08-10",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d3/54/4cd35423-2d9a-dc27-548b-290a41054c3a/23UMGIM91248.crop.jpg/100x75mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/waka-waka-this-time-for-africa-english-version-the/376383425"
+        "url": "https://music.apple.com/gb/music-video/bad-idea-right/1736996236"
       },
       {
         "artistName": "ADÉLA",
@@ -397,56 +399,6 @@
       },
       {
         "artistName": "Olivia Rodrigo",
-        "id": "1582275120",
-        "name": "deja vu",
-        "releaseDate": "2021-06-02",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/1f/46/34/1f463450-14e1-2e2a-9dfb-3134ee9fe597/21UMGIM26160.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/deja-vu/1582275120"
-      },
-      {
-        "artistName": "Frank Ocean",
-        "id": "1143705097",
-        "name": "Endless",
-        "releaseDate": "2016-08-19",
-        "kind": "music-videos",
-        "artistId": "442122051",
-        "artistUrl": "https://music.apple.com/gb/artist/frank-ocean/442122051",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video52/v4/9f/b5/5b/9fb55bdc-bb94-846c-569a-372d9eba8575/USUV71602259.jpg/100x38mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/endless/1143705097"
-      },
-      {
-        "artistName": "Taylor Swift",
-        "id": "6816241368",
-        "name": "Patient Zero",
-        "releaseDate": "2026-09-28",
-        "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/gb/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/patient-zero/6816241368"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
         "id": "1582275119",
         "name": "drivers license",
         "releaseDate": "2021-06-02",
@@ -463,37 +415,68 @@
         "url": "https://music.apple.com/gb/music-video/drivers-license/1582275119"
       },
       {
-        "artistName": "Fleetwood Mac",
-        "id": "1491535434",
-        "name": "Silver Springs (Live at Warner Brothers Studios, Burbank, CA, 5/23/1997)",
-        "releaseDate": "1997-05-23",
+        "artistName": "Shakira",
+        "id": "376383425",
+        "name": "Waka Waka (This Time for Africa) [English Version] [The Official 2010 FIFA World Cup (TM) Song] [feat. Freshlyground]",
+        "releaseDate": "2010-06-04",
         "kind": "music-videos",
-        "artistId": "158038",
-        "artistUrl": "https://music.apple.com/gb/artist/fleetwood-mac/158038",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/9c/4c/fe/9c4cfed9-94c3-915a-37f3-572e961a76b4/USWBV1901519.sca1.jpg/100x75mv.jpg",
+        "artistId": "889327",
+        "artistUrl": "https://music.apple.com/gb/artist/shakira/889327",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/90/db/27/dj.svxjlvbh.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/silver-springs-live-at-warner-brothers-studios-burbank/1491535434"
+        "url": "https://music.apple.com/gb/music-video/waka-waka-this-time-for-africa-english-version-the/376383425"
       },
       {
-        "artistName": "Don Toliver",
-        "id": "6844315058",
-        "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
-        "releaseDate": "2026-12-07",
+        "artistName": "Andy Williams",
+        "id": "1542908671",
+        "name": "It's the Most Wonderful Time of the Year",
+        "releaseDate": "2020-12-04",
         "kind": "music-videos",
-        "artistId": "1237012992",
-        "artistUrl": "https://music.apple.com/gb/artist/don-toliver/1237012992",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+        "artistId": "466691",
+        "artistUrl": "https://music.apple.com/gb/artist/andy-williams/466691",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/36/9e/1a/369e1abc-5360-9d3f-8c42-7776b7634710/8864488504410101.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Hip-Hop/Rap"
+            "name": "Christmas: Classic"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+        "url": "https://music.apple.com/gb/music-video/its-the-most-wonderful-time-of-the-year/1542908671"
+      },
+      {
+        "artistName": "Justin Bieber",
+        "id": "1445850405",
+        "name": "Mistletoe",
+        "releaseDate": "2011-01-01",
+        "kind": "music-videos",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/gb/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/mistletoe/1445850405"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "6802413320",
+        "name": "Hootie Frutti",
+        "releaseDate": "2026-08-17",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/25/d9/04/25d90402-5268-8ed4-5212-3aaa4f63d67a/26UM1IM03933.crop.jpg/100x76mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/hootie-frutti/6802413320"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -513,229 +496,20 @@
         "url": "https://music.apple.com/gb/music-video/get-him-back/1736996573"
       },
       {
-        "artistName": "Olivia Rodrigo",
-        "id": "1736996236",
-        "name": "bad idea right?",
-        "releaseDate": "2023-08-10",
+        "artistName": "Joe Kay, Anastazja & Annabelle Kline",
+        "id": "6846832610",
+        "name": "New Year’s Eve 2027: Soulection (Trailer)",
+        "releaseDate": "2026-12-15",
         "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d3/54/4cd35423-2d9a-dc27-548b-290a41054c3a/23UMGIM91248.crop.jpg/100x75mv.jpg",
+        "artistId": "1561857659",
+        "artistUrl": "https://music.apple.com/gb/artist/joe-kay/1561857659",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/39/3c/ee/393cee27-09ec-27ee-041b-e2f38dede821/Trailer-Thumbnail-2027_NYE_x_Soulection-UHD-3840x2160.png/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "R&B/Soul"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/bad-idea-right/1736996236"
-      },
-      {
-        "artistName": "Zara Larsson",
-        "id": "6822572226",
-        "name": "Blue Moon",
-        "releaseDate": "2026-10-15",
-        "kind": "music-videos",
-        "artistId": "570372593",
-        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/50/1d/1d/501d1dc5-4bf5-d7fb-4fe0-2c3aee4a7eeb/1968748392700101.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/blue-moon/6822572226"
-      },
-      {
-        "artistName": "Coldplay",
-        "id": "999655281",
-        "name": "Christmas Lights",
-        "releaseDate": "2010-12-01",
-        "kind": "music-videos",
-        "artistId": "471744",
-        "artistUrl": "https://music.apple.com/gb/artist/coldplay/471744",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/c6/4d/27/c64d2766-e6ba-23be-a3cd-fa1e10a752d4/GB0401000197.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Rock"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/christmas-lights/999655281"
-      },
-      {
-        "artistName": "Ed Sheeran & Elton John",
-        "id": "1598304299",
-        "name": "Merry Christmas",
-        "releaseDate": "2021-12-03",
-        "kind": "music-videos",
-        "artistId": "183313439",
-        "artistUrl": "https://music.apple.com/gb/artist/ed-sheeran/183313439",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/6b/1f/29/6b1f29f0-681f-b8ca-377b-2d9b2d87cd21/GB1302101652.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/merry-christmas/1598304299"
-      },
-      {
-        "artistName": "Olivia Rodrigo & Chappell Roan",
-        "id": "6822977928",
-        "name": "expectations",
-        "releaseDate": "2026-10-16",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/75/54/bc/7554bc2a-b95d-7ee1-e7ca-1f59044c7988/26UM1IM19530.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/expectations/6822977928"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "1759627021",
-        "name": "Touch",
-        "releaseDate": "2024-07-26",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4a/24/9d/4a249dde-e60d-d952-1fe5-473fcfa77429/24UMGIM77641.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/touch/1759627021"
-      },
-      {
-        "artistName": "Shakin' Stevens",
-        "id": "1540828421",
-        "name": "Merry Christmas Everyone",
-        "releaseDate": "2020-11-26",
-        "kind": "music-videos",
-        "artistId": "13478930",
-        "artistUrl": "https://music.apple.com/gb/artist/shakin-stevens/13478930",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/d7/cd/6a/d7cd6a37-1100-7cfd-fcaa-f9b3e92edbc7/8864489070150101.jpg/100x71mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/merry-christmas-everyone/1540828421"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "6794133272",
-        "name": "Animal",
-        "releaseDate": "2026-07-24",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/21/13/b32113f6-6557-55ed-8999-77e18ad69764/26UMGIM90645.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/animal/6794133272"
-      },
-      {
-        "artistName": "Kirsty MacColl & The Pogues",
-        "id": "267999398",
-        "name": "Fairytale of New York",
-        "releaseDate": "1987-12-01",
-        "kind": "music-videos",
-        "artistId": "14550578",
-        "artistUrl": "https://music.apple.com/gb/artist/kirsty-maccoll/14550578",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/d0/58/77/mzi.lxxsxfuz.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/fairytale-of-new-york/267999398"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "6802413320",
-        "name": "Hootie Frutti",
-        "releaseDate": "2026-08-17",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/25/d9/04/25d90402-5268-8ed4-5212-3aaa4f63d67a/26UM1IM03933.crop.jpg/100x76mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/hootie-frutti/6802413320"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "1827348082",
-        "name": "Gameboy",
-        "releaseDate": "2025-07-17",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/c1/2a/d7c12a80-7b2c-dbba-9429-2c7dec9f614b/25UMGIM85578.crop.jpg/100x67mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/gameboy/1827348082"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "1806216168",
-        "name": "Debut",
-        "releaseDate": "2024-07-26",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/32/80/72328036-9c40-74f9-fe6f-c2f746fc377b/24UMGIM69800.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/debut/1806216168"
-      },
-      {
-        "artistName": "DJ Goja, Jason Derulo & Melody",
-        "id": "6784685970",
-        "name": "Mi Chico (Jason Derulo x Melody Version)",
-        "releaseDate": "2026-06-26",
-        "kind": "music-videos",
-        "artistId": "1165237812",
-        "artistUrl": "https://music.apple.com/gb/artist/dj-goja/1165237812",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bb/0d/4a/bb0d4a2c-1efa-9507-0cda-01de24b7c691/712132053594_cover.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/mi-chico-jason-derulo-x-melody-version/6784685970"
-      },
-      {
-        "artistName": "Sia",
-        "id": "1538153436",
-        "name": "Snowman",
-        "releaseDate": "2020-10-30",
-        "kind": "music-videos",
-        "artistId": "28721078",
-        "artistUrl": "https://music.apple.com/gb/artist/sia/28721078",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/25/f1/6c/25f16cee-f527-4cdc-61e5-ff46323de194/USATV2003671.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Christmas"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/snowman/1538153436"
+        "url": "https://music.apple.com/gb/music-video/new-years-eve-2027-soulection-trailer/6846832610"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -755,20 +529,181 @@
         "url": "https://music.apple.com/gb/music-video/good-4-u/1582275121"
       },
       {
-        "artistName": "Mariah Carey",
-        "id": "1491981874",
-        "name": "All I Want for Christmas Is You (Make My Wish Come True Edition)",
-        "releaseDate": "2019-12-19",
+        "artistName": "Drake",
+        "id": "6818210132",
+        "name": "Classic",
+        "releaseDate": "2026-09-20",
         "kind": "music-videos",
-        "artistId": "91853",
-        "artistUrl": "https://music.apple.com/gb/artist/mariah-carey/91853",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/c9/37/ad/c937adb4-bc5f-c126-e1aa-ea88c6942d31/8864481077500101.jpg/100x56mv.jpg",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/gb/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4e/78/b6/4e78b663-7bca-77a2-531a-1c28ca2fb9aa/26UM1IM21080.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/classic/6818210132"
+      },
+      {
+        "artistName": "Fleetwood Mac",
+        "id": "1491535434",
+        "name": "Silver Springs (Live at Warner Brothers Studios, Burbank, CA, 5/23/1997)",
+        "releaseDate": "1997-05-23",
+        "kind": "music-videos",
+        "artistId": "158038",
+        "artistUrl": "https://music.apple.com/gb/artist/fleetwood-mac/158038",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/9c/4c/fe/9c4cfed9-94c3-915a-37f3-572e961a76b4/USWBV1901519.sca1.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/silver-springs-live-at-warner-brothers-studios-burbank/1491535434"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "1806216168",
+        "name": "Debut",
+        "releaseDate": "2024-07-26",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/32/80/72328036-9c40-74f9-fe6f-c2f746fc377b/24UMGIM69800.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/debut/1806216168"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "6831325047",
+        "name": "take me home (4 christmas)",
+        "releaseDate": "2026-11-05",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/45/2e/e3/452ee35c-b5a6-fea6-d573-8b4117d5dbbd/26UM1IM42961.crop.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/take-me-home-4-christmas/6831325047"
+      },
+      {
+        "artistName": "Perry Como & The Fontane Sisters",
+        "id": "1543290063",
+        "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres and His Orchestra)",
+        "releaseDate": "2020-12-04",
+        "kind": "music-videos",
+        "artistId": "182223",
+        "artistUrl": "https://music.apple.com/gb/artist/perry-como/182223",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/3e/9d/06/3e9d0654-b22f-fc45-e6ec-01ed702b976f/8864487403530101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas: Classic"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/its-beginning-to-look-a-lot-like-christmas-with/1543290063"
+      },
+      {
+        "artistName": "Kelly Clarkson",
+        "id": "774656543",
+        "name": "Silent Night (feat. Reba McEntire & Trisha Yearwood)",
+        "releaseDate": "2013-12-12",
+        "kind": "music-videos",
+        "artistId": "316265",
+        "artistUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/73/33/02/73330269-a762-49bf-762f-4f6219dfc5f7/8864443755350101VIC.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Christmas"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/all-i-want-for-christmas-is-you-make-my-wish-come-true-edition/1491981874"
+        "url": "https://music.apple.com/gb/music-video/silent-night-feat-reba-mcentire-trisha-yearwood/774656543"
+      },
+      {
+        "artistName": "Michael Bublé",
+        "id": "1590827179",
+        "name": "Let It Snow! (10th Anniversary)",
+        "releaseDate": "2021-10-15",
+        "kind": "music-videos",
+        "artistId": "799597",
+        "artistUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/42/f0/95/42f095d3-4bb5-a28f-4f93-db8edaa82644/USREV2100184.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/let-it-snow-10th-anniversary/1590827179"
+      },
+      {
+        "artistName": "Darlene Love",
+        "id": "1541421371",
+        "name": "Christmas (Baby Please Come Home)",
+        "releaseDate": "2020-11-25",
+        "kind": "music-videos",
+        "artistId": "16326345",
+        "artistUrl": "https://music.apple.com/gb/artist/darlene-love/16326345",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/01/45/af/0145aff1-f513-fcd9-994c-c52923238a3a/8864487364790101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas: R&B"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/christmas-baby-please-come-home/1541421371"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "1825138051",
+        "name": "Gabriela",
+        "releaseDate": "2025-07-01",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/74/e2/b374e2d4-24e0-57dd-564d-f19e782ec8a3/25UMGIM78137.crop.jpg/100x72mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/gabriela/1825138051"
+      },
+      {
+        "artistName": "The Ronettes",
+        "id": "1537605406",
+        "name": "Sleigh Ride",
+        "releaseDate": "2020-11-19",
+        "kind": "music-videos",
+        "artistId": "16326351",
+        "artistUrl": "https://music.apple.com/gb/artist/the-ronettes/16326351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/18/22/60/182260e5-300d-2925-9f21-c944af10c95e/8864487403220101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas: R&B"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/sleigh-ride/1537605406"
+      },
+      {
+        "artistName": "Freya Skye",
+        "id": "6838950027",
+        "name": "crushed",
+        "releaseDate": "2026-12-02",
+        "kind": "music-videos",
+        "artistId": "1541643053",
+        "artistUrl": "https://music.apple.com/gb/artist/freya-skye/1541643053",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/67/ae/7c/67ae7cc6-6eb9-a31a-b565-269494a2b7c9/26UM1IM50232.crop.jpg/100x69mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/crushed/6838950027"
       },
       {
         "artistName": "Olivia Rodrigo",
@@ -788,229 +723,20 @@
         "url": "https://music.apple.com/gb/music-video/brutal/1582275124"
       },
       {
-        "artistName": "Tommy Lee Sparta & Trippie Redd",
-        "id": "1846180565",
-        "name": "Murderer",
-        "releaseDate": "2025-10-14",
-        "kind": "music-videos",
-        "artistId": "564794863",
-        "artistUrl": "https://music.apple.com/gb/artist/tommy-lee-sparta/564794863",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/09/94/8d099467-73c7-6e8b-cfe3-33f1202920c4/Job573a7dd5-15d9-477a-bccb-36473d6d7d1a-206033477-PreviewImage_preview_image_10000_video_sdr-Time1760471130857.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Modern Dancehall"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/murderer/1846180565"
-      },
-      {
-        "artistName": "Zara Larsson",
-        "id": "1130027642",
-        "name": "Lush Life",
-        "releaseDate": "2016-07-05",
-        "kind": "music-videos",
-        "artistId": "570372593",
-        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video50/v4/ea/6a/4e/ea6a4e2f-5619-3d3e-30d4-a4a87e2d873a/8864459908980101VIC.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/lush-life/1130027642"
-      },
-      {
         "artistName": "KATSEYE",
-        "id": "1825138051",
-        "name": "Gabriela",
-        "releaseDate": "2025-07-01",
+        "id": "1827348082",
+        "name": "Gameboy",
+        "releaseDate": "2025-07-17",
         "kind": "music-videos",
         "artistId": "1754284416",
         "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/74/e2/b374e2d4-24e0-57dd-564d-f19e782ec8a3/25UMGIM78137.crop.jpg/100x72mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/c1/2a/d7c12a80-7b2c-dbba-9429-2c7dec9f614b/25UMGIM85578.crop.jpg/100x67mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/gabriela/1825138051"
-      },
-      {
-        "artistName": "ROSÉ & Bruno Mars",
-        "id": "1774570775",
-        "name": "APT.",
-        "releaseDate": "2024-10-18",
-        "kind": "music-videos",
-        "artistId": "1406242696",
-        "artistUrl": "https://music.apple.com/gb/artist/ros%C3%A9/1406242696",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/75/b1/1675b15b-501a-3b70-b599-45976fdc1975/USATV2404158.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/apt/1774570775"
-      },
-      {
-        "artistName": "Band Aid",
-        "id": "1445679031",
-        "name": "Do They Know It's Christmas (Version A)",
-        "releaseDate": "1984-01-01",
-        "kind": "music-videos",
-        "artistId": "725044408",
-        "artistUrl": "https://music.apple.com/gb/artist/band-aid/725044408",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/7f/a9/37/7fa93796-1aa4-95ee-fbad-56cd3f038d40/dj.hovqofnj.jpg/100x76mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/do-they-know-its-christmas-version-a/1445679031"
-      },
-      {
-        "artistName": "Sabrina Carpenter",
-        "id": "1719900193",
-        "name": "santa doesn’t know you like i do",
-        "releaseDate": "2023-12-07",
-        "kind": "music-videos",
-        "artistId": "390647681",
-        "artistUrl": "https://music.apple.com/gb/artist/sabrina-carpenter/390647681",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/9b/f1/cb/9bf1cb4d-0cbd-9f28-fc89-382296434a25/23UM1IM60898.crop.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/santa-doesnt-know-you-like-i-do/1719900193"
-      },
-      {
-        "artistName": "Boards of Canada",
-        "id": "1890015662",
-        "name": "Inferno",
-        "releaseDate": "2026-04-24",
-        "kind": "music-videos",
-        "artistId": "2989314",
-        "artistUrl": "https://music.apple.com/gb/artist/boards-of-canada/2989314",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/47/e8/e7/47e8e733-96cb-fa2f-ef3c-6789bf928120/5056818808906_GBBPW2602610.jpg/100x74mv.jpg",
-        "genres": [
-          {
-            "name": "Electronic"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/inferno/1890015662"
-      },
-      {
-        "artistName": "Wham!",
-        "id": "281282782",
-        "name": "Last Christmas",
-        "releaseDate": "1984-12-01",
-        "kind": "music-videos",
-        "artistId": "548421",
-        "artistUrl": "https://music.apple.com/gb/artist/wham/548421",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/b5/d1/mzi.sgmipefw.jpg/100x55mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/last-christmas/281282782"
-      },
-      {
-        "artistName": "The Beatles",
-        "id": "1441164605",
-        "name": "Abbey Road (Documentary)",
-        "releaseDate": "2009-09-09",
-        "kind": "music-videos",
-        "artistId": "136975",
-        "artistUrl": "https://music.apple.com/gb/artist/the-beatles/136975",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/77/be/1e/77be1edc-e1de-56c1-ab1f-b0088e3b40f4/dj.srimkqou.jpg/100x91mv.jpg",
-        "genres": [
-          {
-            "name": "Rock"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/abbey-road-documentary/1441164605"
-      },
-      {
-        "artistName": "Culture Shock",
-        "id": "1445864601",
-        "name": "Ex'd Up",
-        "releaseDate": "2011-01-01",
-        "kind": "music-videos",
-        "artistId": "79427524",
-        "artistUrl": "https://music.apple.com/gb/artist/culture-shock/79427524",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/e3/bc/6b/e3bc6b57-a316-18e9-817c-ceda82a71617/12UMGIM00312_1_1.jpg/100x49mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/exd-up/1445864601"
-      },
-      {
-        "artistName": "Katy Perry",
-        "id": "1452876526",
-        "name": "Roar",
-        "releaseDate": "2014-02-14",
-        "kind": "music-videos",
-        "artistId": "64387566",
-        "artistUrl": "https://music.apple.com/gb/artist/katy-perry/64387566",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ec/fb/f9/ecfbf95e-332d-25f4-c365-6210edf66fae/13UAAIM70800.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/roar/1452876526"
-      },
-      {
-        "artistName": "Ed Sheeran",
-        "id": "1781096415",
-        "name": "Under the Tree (from “That Christmas”)",
-        "releaseDate": "2024-11-26",
-        "kind": "music-videos",
-        "artistId": "183313439",
-        "artistUrl": "https://music.apple.com/gb/artist/ed-sheeran/183313439",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4c/d7/bc/4cd7bc9e-6c87-8627-11d3-8e8e05755f45/GB1302400911.sca1.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "Christmas"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/under-the-tree-from-that-christmas/1781096415"
-      },
-      {
-        "artistName": "Luke Bryan & Ella Langley",
-        "id": "1854404482",
-        "name": "Winter Wonderland",
-        "releaseDate": "2025-11-14",
-        "kind": "music-videos",
-        "artistId": "20131064",
-        "artistUrl": "https://music.apple.com/gb/artist/luke-bryan/20131064",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/34/18/d3/3418d388-accf-23ba-7f2f-298a952a8554/25UM1IM71400.crop.jpg/100x70mv.jpg",
-        "genres": [
-          {
-            "name": "Christmas"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/winter-wonderland/1854404482"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "6779088157",
-        "name": "stupid song",
-        "releaseDate": "2026-06-12",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/11/73/f1/1173f162-6f91-a6c2-a03d-0a6fadef6540/26UMGIM71578.crop.jpg/100x60mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/stupid-song/6779088157"
+        "url": "https://music.apple.com/gb/music-video/gameboy/1827348082"
       },
       {
         "artistName": "Mariah Carey",
@@ -1029,102 +755,422 @@
         "url": "https://music.apple.com/gb/music-video/all-i-want-for-christmas-is-you-festive-lambs-edition/1720255206"
       },
       {
-        "artistName": "Burna Boy",
-        "id": "6845359028",
-        "name": "On Form (Apple Music Live)",
-        "releaseDate": "2026-12-16",
+        "artistName": "Nat \"King\" Cole",
+        "id": "1473860204",
+        "name": "The Christmas Song (Merry Christmas To You) [Lyric Video]",
+        "releaseDate": "2018-11-30",
         "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9d/31/43/9d3143ae-6b68-52f5-c41a-cd417c27ced6/USATV2611802.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-fusion"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/on-form-apple-music-live/6845359028"
-      },
-      {
-        "artistName": "SIENNA SPIRO",
-        "id": "6786496789",
-        "name": "Great Expectation",
-        "releaseDate": "2026-07-03",
-        "kind": "music-videos",
-        "artistId": "1745678083",
-        "artistUrl": "https://music.apple.com/gb/artist/sienna-spiro/1745678083",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c9/b3/a8/c9b3a817-daa0-aa08-9f96-da33e09e2cb0/26UMGIM83540.crop.jpg/100x60mv.jpg",
+        "artistId": "42616562",
+        "artistUrl": "https://music.apple.com/gb/artist/nat-king-cole/42616562",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/f4/ca/7e/f4ca7ead-db22-3e66-6191-38de9cf79406/18UMGIM73665.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/great-expectation/6786496789"
+        "url": "https://music.apple.com/gb/music-video/the-christmas-song-merry-christmas-to-you-lyric-video/1473860204"
       },
       {
-        "artistName": "Burna Boy",
-        "id": "6845359030",
-        "name": "Ye (Apple Music Live)",
-        "releaseDate": "2026-12-16",
+        "artistName": "Michael Bublé",
+        "id": "1487449281",
+        "name": "White Christmas",
+        "releaseDate": "2019-11-01",
         "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5c/b6/39/5cb639c6-ef42-0259-b3f3-47ad1c7d5bac/USATV2611803.sca1.jpg/100x56mv.jpg",
+        "artistId": "799597",
+        "artistUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/db/6b/38/db6b38de-539f-3950-afa9-cb8aa74bc95f/USREV1900411.sca1.jpg/100x71mv.jpg",
         "genres": [
           {
-            "name": "Afro-fusion"
+            "name": "Christmas"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/ye-apple-music-live/6845359030"
+        "url": "https://music.apple.com/gb/music-video/white-christmas/1487449281"
       },
       {
-        "artistName": "Olivia Rodrigo",
-        "id": "1896774040",
-        "name": "the cure",
-        "releaseDate": "2026-05-22",
+        "artistName": "KATSEYE",
+        "id": "1759627021",
+        "name": "Touch",
+        "releaseDate": "2024-07-26",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4a/24/9d/4a249dde-e60d-d952-1fe5-473fcfa77429/24UMGIM77641.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/touch/1759627021"
+      },
+      {
+        "artistName": "Sia",
+        "id": "1325113745",
+        "name": "Underneath the Mistletoe",
+        "releaseDate": "2017-12-15",
+        "kind": "music-videos",
+        "artistId": "28721078",
+        "artistUrl": "https://music.apple.com/gb/artist/sia/28721078",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/32/81/36/32813655-a98c-ee5a-e496-68a4250d6242/USATV1702877.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/underneath-the-mistletoe/1325113745"
+      },
+      {
+        "artistName": "Don Toliver",
+        "id": "6844315058",
+        "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+        "releaseDate": "2026-12-07",
+        "kind": "music-videos",
+        "artistId": "1237012992",
+        "artistUrl": "https://music.apple.com/gb/artist/don-toliver/1237012992",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-Hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+      },
+      {
+        "artistName": "Chuck Berry",
+        "id": "1535184864",
+        "name": "Run Rudolph Run",
+        "releaseDate": "2020-10-16",
+        "kind": "music-videos",
+        "artistId": "343170",
+        "artistUrl": "https://music.apple.com/gb/artist/chuck-berry/343170",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/88/10/57/8810576a-cc5c-eb07-6583-bef41694db80/20UMGIM86351.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/run-rudolph-run/1535184864"
+      },
+      {
+        "artistName": "Alanis Morissette",
+        "id": "6833718335",
+        "name": "To an Empath at Christmas Time",
+        "releaseDate": "2026-11-13",
+        "kind": "music-videos",
+        "artistId": "1092859",
+        "artistUrl": "https://music.apple.com/gb/artist/alanis-morissette/1092859",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/46/74/7a4674bc-7ec4-ea1f-6520-9e4d5eda113c/Jobf3134327-c395-4ac4-9d98-0807ff231183-253342976-PreviewImage_preview_image_237633_video_sdr-Time1794447914221.png/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/to-an-empath-at-christmas-time/6833718335"
+      },
+      {
+        "artistName": "ROSÉ & Bruno Mars",
+        "id": "1774570775",
+        "name": "APT.",
+        "releaseDate": "2024-10-18",
+        "kind": "music-videos",
+        "artistId": "1406242696",
+        "artistUrl": "https://music.apple.com/gb/artist/ros%C3%A9/1406242696",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/75/b1/1675b15b-501a-3b70-b599-45976fdc1975/USATV2404158.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/apt/1774570775"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "6794133272",
+        "name": "Animal",
+        "releaseDate": "2026-07-24",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/21/13/b32113f6-6557-55ed-8999-77e18ad69764/26UMGIM90645.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/animal/6794133272"
+      },
+      {
+        "artistName": "Zara Larsson",
+        "id": "6822572226",
+        "name": "Blue Moon",
+        "releaseDate": "2026-10-15",
+        "kind": "music-videos",
+        "artistId": "570372593",
+        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/50/1d/1d/501d1dc5-4bf5-d7fb-4fe0-2c3aee4a7eeb/1968748392700101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/blue-moon/6822572226"
+      },
+      {
+        "artistName": "Zara Larsson",
+        "id": "1130027642",
+        "name": "Lush Life",
+        "releaseDate": "2016-07-05",
+        "kind": "music-videos",
+        "artistId": "570372593",
+        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video50/v4/ea/6a/4e/ea6a4e2f-5619-3d3e-30d4-a4a87e2d873a/8864459908980101VIC.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/lush-life/1130027642"
+      },
+      {
+        "artistName": "Olivia Rodrigo & Chappell Roan",
+        "id": "6822977928",
+        "name": "expectations",
+        "releaseDate": "2026-10-16",
         "kind": "music-videos",
         "artistId": "979458609",
         "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/75/54/bc/7554bc2a-b95d-7ee1-e7ca-1f59044c7988/26UM1IM19530.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/expectations/6822977928"
+      },
+      {
+        "artistName": "Wham!",
+        "id": "1451626310",
+        "name": "Last Christmas (Pudding Remix)",
+        "releaseDate": "2016-11-29",
+        "kind": "music-videos",
+        "artistId": "548421",
+        "artistUrl": "https://music.apple.com/gb/artist/wham/548421",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/c8/85/f3c88544-82de-0a85-6fa7-67aefa0d1a68/8864462465120101VIC.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/last-christmas-pudding-remix/1451626310"
+      },
+      {
+        "artistName": "Boards of Canada",
+        "id": "1890015662",
+        "name": "Inferno",
+        "releaseDate": "2026-04-24",
+        "kind": "music-videos",
+        "artistId": "2989314",
+        "artistUrl": "https://music.apple.com/gb/artist/boards-of-canada/2989314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/47/e8/e7/47e8e733-96cb-fa2f-ef3c-6789bf928120/5056818808906_GBBPW2602610.jpg/100x74mv.jpg",
+        "genres": [
+          {
+            "name": "Electronic"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/inferno/1890015662"
+      },
+      {
+        "artistName": "Brenda Lee",
+        "id": "1713829699",
+        "name": "Rockin’ Around the Christmas Tree",
+        "releaseDate": "2023-11-03",
+        "kind": "music-videos",
+        "artistId": "99320",
+        "artistUrl": "https://music.apple.com/gb/artist/brenda-lee/99320",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/bf/d9/aebfd9ac-21b6-925f-4d0d-66fdb5e25fdf/23UM1IM14797.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/rockin-around-the-christmas-tree/1713829699"
+      },
+      {
+        "artistName": "Jonas Brothers",
+        "id": "1490641634",
+        "name": "Like It's Christmas (Lyric Video)",
+        "releaseDate": "2019-12-06",
+        "kind": "music-videos",
+        "artistId": "114342891",
+        "artistUrl": "https://music.apple.com/gb/artist/jonas-brothers/114342891",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d1/52/4e/d1524eb1-afe8-d9d7-d3a6-903f107a592a/19UM1IM08750.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/like-its-christmas-lyric-video/1490641634"
+      },
+      {
+        "artistName": "Ed Sheeran & Elton John",
+        "id": "1598304299",
+        "name": "Merry Christmas",
+        "releaseDate": "2021-12-03",
+        "kind": "music-videos",
+        "artistId": "183313439",
+        "artistUrl": "https://music.apple.com/gb/artist/ed-sheeran/183313439",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/6b/1f/29/6b1f29f0-681f-b8ca-377b-2d9b2d87cd21/GB1302101652.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/merry-christmas/1598304299"
+      },
+      {
+        "artistName": "Kelly Clarkson",
+        "id": "1282459559",
+        "name": "Underneath the Tree",
+        "releaseDate": "2013-12-03",
+        "kind": "music-videos",
+        "artistId": "316265",
+        "artistUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/ca/b7/f3/cab7f3fa-cf06-13df-afb0-385bca954bd3/8864443450880101VIC.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/underneath-the-tree/1282459559"
+      },
+      {
+        "artistName": "Ella Fitzgerald",
+        "id": "1535113733",
+        "name": "Frosty The Snowman",
+        "releaseDate": "2020-10-16",
+        "kind": "music-videos",
+        "artistId": "73568",
+        "artistUrl": "https://music.apple.com/gb/artist/ella-fitzgerald/73568",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/b4/7a/a3/b47aa32d-d4f5-dd55-5824-6439805eadb9/20UMGIM79496.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/frosty-the-snowman/1535113733"
+      },
+      {
+        "artistName": "Tommy Lee Sparta & Trippie Redd",
+        "id": "1846180565",
+        "name": "Murderer",
+        "releaseDate": "2025-10-14",
+        "kind": "music-videos",
+        "artistId": "564794863",
+        "artistUrl": "https://music.apple.com/gb/artist/tommy-lee-sparta/564794863",
         "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4e/1d/fc/4e1dfcaa-8e1c-e303-19f6-0b54587bd890/26UMGIM62987.crop.jpg/100x60mv.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/09/94/8d099467-73c7-6e8b-cfe3-33f1202920c4/Job573a7dd5-15d9-477a-bccb-36473d6d7d1a-206033477-PreviewImage_preview_image_10000_video_sdr-Time1760471130857.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Modern Dancehall"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/murderer/1846180565"
+      },
+      {
+        "artistName": "Frank Sinatra",
+        "id": "1486272088",
+        "name": "Jingle Bells",
+        "releaseDate": "2019-11-06",
+        "kind": "music-videos",
+        "artistId": "171366",
+        "artistUrl": "https://music.apple.com/gb/artist/frank-sinatra/171366",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7d/74/97/7d7497db-0004-e432-b0a0-ba996214d9df/19UMGIM91145.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/jingle-bells/1486272088"
+      },
+      {
+        "artistName": "Kylie Minogue",
+        "id": "1045026773",
+        "name": "It's the Most Wonderful Time of the Year",
+        "releaseDate": "2015-11-13",
+        "kind": "music-videos",
+        "artistId": "465031",
+        "artistUrl": "https://music.apple.com/gb/artist/kylie-minogue/465031",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f4/5f/66/f45f66f4-130b-36e3-394b-0021d861f22c/dj.fdzkiwtp.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/the-cure/1896774040"
+        "url": "https://music.apple.com/gb/music-video/its-the-most-wonderful-time-of-the-year/1045026773"
       },
       {
-        "artistName": "SIENNA SPIRO",
-        "id": "6843046936",
-        "name": "The End Of The World (From “Avengers: Doomsday”)",
-        "releaseDate": "2026-12-04",
+        "artistName": "DJ Goja, Jason Derulo & Melody",
+        "id": "6784685970",
+        "name": "Mi Chico (Jason Derulo x Melody Version)",
+        "releaseDate": "2026-06-26",
         "kind": "music-videos",
-        "artistId": "1745678083",
-        "artistUrl": "https://music.apple.com/gb/artist/sienna-spiro/1745678083",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b1/14/3e/b1143e21-9f05-c954-e20e-472304065942/26UM1IM51333.crop.jpg/100x67mv.jpg",
+        "artistId": "1165237812",
+        "artistUrl": "https://music.apple.com/gb/artist/dj-goja/1165237812",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/bb/0d/4a/bb0d4a2c-1efa-9507-0cda-01de24b7c691/712132053594_cover.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro-Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/mi-chico-jason-derulo-x-melody-version/6784685970"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "6779088157",
+        "name": "stupid song",
+        "releaseDate": "2026-06-12",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/11/73/f1/1173f162-6f91-a6c2-a03d-0a6fadef6540/26UMGIM71578.crop.jpg/100x60mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/the-end-of-the-world-from-avengers-doomsday/6843046936"
+        "url": "https://music.apple.com/gb/music-video/stupid-song/6779088157"
       },
       {
-        "artistName": "Laufey",
-        "id": "1776847042",
-        "name": "Santa Baby",
-        "releaseDate": "2024-11-01",
+        "artistName": "Beyoncé & Walter Williams",
+        "id": "1437689281",
+        "name": "He Still Loves Me",
+        "releaseDate": "2003-01-01",
         "kind": "music-videos",
-        "artistId": "1504424880",
-        "artistUrl": "https://music.apple.com/gb/artist/laufey/1504424880",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/cd/1d/c3/cd1dc33c-5ea4-80ac-ae68-a1de4a468a68/198846861876_1_1.jpg/100x56mv.jpg",
+        "artistId": "1419227",
+        "artistUrl": "https://music.apple.com/gb/artist/beyonc%C3%A9/1419227",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ba/2c/b9/ba2cb905-4e97-f74c-848d-0ba975a2f0e7/dj.asmzthiu.jpg/100x75mv.jpg",
         "genres": [
           {
-            "name": "Jazz"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/santa-baby/1776847042"
+        "url": "https://music.apple.com/gb/music-video/he-still-loves-me/1437689281"
+      },
+      {
+        "artistName": "Culture Shock",
+        "id": "1445864601",
+        "name": "Ex'd Up",
+        "releaseDate": "2011-01-01",
+        "kind": "music-videos",
+        "artistId": "79427524",
+        "artistUrl": "https://music.apple.com/gb/artist/culture-shock/79427524",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/e3/bc/6b/e3bc6b57-a316-18e9-817c-ceda82a71617/12UMGIM00312_1_1.jpg/100x49mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/exd-up/1445864601"
       },
       {
         "artistName": "Ariana Grande",
@@ -1143,20 +1189,84 @@
         "url": "https://music.apple.com/gb/music-video/santa-tell-me/1445128989"
       },
       {
-        "artistName": "Kehlani",
-        "id": "1885055435",
-        "name": "Folded",
-        "releaseDate": "2026-03-17",
+        "artistName": "Michael Jackson",
+        "id": "273048822",
+        "name": "Thriller",
+        "releaseDate": "1983-12-02",
         "kind": "music-videos",
-        "artistId": "690126399",
-        "artistUrl": "https://music.apple.com/gb/artist/kehlani/690126399",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/70/59/c0/7059c05e-95f5-69b2-4a03-d4072424c97e/USATV2502437.sca1.jpg/100x56mv.jpg",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/gb/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/cd/bd/9d/cdbd9d6e-0de3-c7e9-ef53-2bfe64c42705/dj.uwxtpbco.jpg/100x72mv.jpg",
         "genres": [
           {
-            "name": "R&B/Soul"
+            "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/folded/1885055435"
+        "url": "https://music.apple.com/gb/music-video/thriller/273048822"
+      },
+      {
+        "artistName": "Paul McCartney",
+        "id": "1491399008",
+        "name": "Wonderful Christmastime",
+        "releaseDate": "1979-01-01",
+        "kind": "music-videos",
+        "artistId": "12224",
+        "artistUrl": "https://music.apple.com/gb/artist/paul-mccartney/12224",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/e4/cb/be/e4cbbe5d-a0ae-4d68-b835-087bc4be66da/19UM1IM12017.crop.jpg/100x77mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/wonderful-christmastime/1491399008"
+      },
+      {
+        "artistName": "John Legend",
+        "id": "1444692966",
+        "name": "Have Yourself a Merry Little Christmas (feat. Esperanza Spalding)",
+        "releaseDate": "2018-11-29",
+        "kind": "music-videos",
+        "artistId": "16586443",
+        "artistUrl": "https://music.apple.com/gb/artist/john-legend/16586443",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/2e/5e/d2/2e5ed2a0-f0bc-12ce-77f1-97667f194559/8864474477720101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas: Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/have-yourself-a-merry-little-christmas-feat/1444692966"
+      },
+      {
+        "artistName": "Katy Perry",
+        "id": "1452876526",
+        "name": "Roar",
+        "releaseDate": "2014-02-14",
+        "kind": "music-videos",
+        "artistId": "64387566",
+        "artistUrl": "https://music.apple.com/gb/artist/katy-perry/64387566",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ec/fb/f9/ecfbf95e-332d-25f4-c365-6210edf66fae/13UAAIM70800.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/roar/1452876526"
+      },
+      {
+        "artistName": "Mimi Webb",
+        "id": "1717654063",
+        "name": "Back Home For Christmas",
+        "releaseDate": "2023-11-28",
+        "kind": "music-videos",
+        "artistId": "1294518981",
+        "artistUrl": "https://music.apple.com/gb/artist/mimi-webb/1294518981",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/fd/62/20/fd62206e-a4ba-82c1-d59e-bc10abb127c4/1968715835650101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/back-home-for-christmas/1717654063"
       },
       {
         "artistName": "LE SSERAFIM, ILLIT & KATSEYE",
@@ -1176,263 +1286,36 @@
         "url": "https://music.apple.com/gb/music-video/iconic-by-mistake/6778364150"
       },
       {
-        "artistName": "Freya Skye",
-        "id": "6812109440",
-        "name": "bad taste",
-        "releaseDate": "2026-09-17",
+        "artistName": "Coldplay",
+        "id": "999655281",
+        "name": "Christmas Lights",
+        "releaseDate": "2010-12-01",
         "kind": "music-videos",
-        "artistId": "1541643053",
-        "artistUrl": "https://music.apple.com/gb/artist/freya-skye/1541643053",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e9/8d/19/e98d1915-7f11-0d88-ccf9-4d678178b846/26UM1IM18244.crop.jpg/100x56mv.jpg",
+        "artistId": "471744",
+        "artistUrl": "https://music.apple.com/gb/artist/coldplay/471744",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video5/v4/c6/4d/27/c64d2766-e6ba-23be-a3cd-fa1e10a752d4/GB0401000197.sca1.jpg/100x56mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "Rock"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/bad-taste/6812109440"
+        "url": "https://music.apple.com/gb/music-video/christmas-lights/999655281"
       },
       {
-        "artistName": "Zara Larsson",
-        "id": "1822361454",
-        "name": "Midnight Sun",
-        "releaseDate": "2025-06-24",
+        "artistName": "Bleachers",
+        "id": "1780861328",
+        "name": "Merry Christmas, Please Don't Call",
+        "releaseDate": "2024-11-28",
         "kind": "music-videos",
-        "artistId": "570372593",
-        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c6/27/be/c627bea8-41c3-7573-784b-5f790b231dd6/1968731771750101.jpg/100x56mv.jpg",
+        "artistId": "824434533",
+        "artistUrl": "https://music.apple.com/gb/artist/bleachers/824434533",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/df/b1/38dfb1fa-f40d-3838-ac33-f31d289f6c84/Job575ee11e-27af-4884-ab47-ef6ffa9e85b4-180121271-PreviewImage_preview_image_1500_video_sdr-Time1732134625411.png/100x61mv.jpg",
         "genres": [
           {
-            "name": "Pop"
+            "name": "Alternative"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/midnight-sun/1822361454"
-      },
-      {
-        "artistName": "Cher Lloyd",
-        "id": "568187153",
-        "name": "Oath (feat. Becky G)",
-        "releaseDate": "2012-10-04",
-        "kind": "music-videos",
-        "artistId": "396747750",
-        "artistUrl": "https://music.apple.com/gb/artist/cher-lloyd/396747750",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/48/41/00/484100e5-d701-a522-201b-ca5c2af931ce/8864436678220101VIC.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/oath-feat-becky-g/568187153"
-      },
-      {
-        "artistName": "Post Malone & Swae Lee",
-        "id": "1468538206",
-        "name": "Sunflower (Spider-Man: Into the Spider-Verse)",
-        "releaseDate": "2018-10-18",
-        "kind": "music-videos",
-        "artistId": "966309175",
-        "artistUrl": "https://music.apple.com/gb/artist/post-malone/966309175",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/5d/86/415d869b-1dca-cfaa-6c8e-634934223e9b/18UMGIM70286.crop.jpg/100x42mv.jpg",
-        "genres": [
-          {
-            "name": "Soundtrack"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/sunflower-spider-man-into-the-spider-verse/1468538206"
-      },
-      {
-        "artistName": "PinkPantheress",
-        "id": "1869889319",
-        "name": "Stateside (with Zara Larsson)",
-        "releaseDate": "2026-01-16",
-        "kind": "music-videos",
-        "artistId": "1552521489",
-        "artistUrl": "https://music.apple.com/gb/artist/pinkpantheress/1552521489",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/9f/7c/a1/9f7ca165-42ea-464d-97d3-a3fca2299929/GB0402600026.sca1.jpg/100x54mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/stateside-with-zara-larsson/1869889319"
-      },
-      {
-        "artistName": "Wham!",
-        "id": "1451626310",
-        "name": "Last Christmas (Pudding Remix)",
-        "releaseDate": "2016-11-29",
-        "kind": "music-videos",
-        "artistId": "548421",
-        "artistUrl": "https://music.apple.com/gb/artist/wham/548421",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f3/c8/85/f3c88544-82de-0a85-6fa7-67aefa0d1a68/8864462465120101VIC.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/last-christmas-pudding-remix/1451626310"
-      },
-      {
-        "artistName": "Ella Langley",
-        "id": "1890296972",
-        "name": "Choosin' Texas",
-        "releaseDate": "2026-04-01",
-        "kind": "music-videos",
-        "artistId": "1384373733",
-        "artistUrl": "https://music.apple.com/gb/artist/ella-langley/1384373733",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fe/ae/38/feae38f0-d5a9-8329-e9f7-bc7a4cdc0f81/1968742526420101.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Country"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/choosin-texas/1890296972"
-      },
-      {
-        "artistName": "Burna Boy",
-        "id": "6845359306",
-        "name": "Last Last Medley (Apple Music Live)",
-        "releaseDate": "2026-12-16",
-        "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/72/a8/df/72a8df9c-0703-80d7-bf01-25d25e4331a1/USATV2611816.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-fusion"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/last-last-medley-apple-music-live/6845359306"
-      },
-      {
-        "artistName": "A2O & A2O LITE",
-        "id": "6823010734",
-        "name": "NEON",
-        "releaseDate": "2026-10-13",
-        "kind": "music-videos",
-        "artistId": "1794043761",
-        "artistUrl": "https://music.apple.com/gb/artist/a2o/1794043761",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/54/59/d7545916-d807-5d2f-cd74-df48791092dc/Jobcbee5db0-8b5c-4ba1-b95a-69f25de302ee-248935753-PreviewImage_preview_image_218300_video_sdr-Time1792039285081.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "K-Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/neon/6823010734"
-      },
-      {
-        "artistName": "Michael Jackson",
-        "id": "273048822",
-        "name": "Thriller",
-        "releaseDate": "1983-12-02",
-        "kind": "music-videos",
-        "artistId": "32940",
-        "artistUrl": "https://music.apple.com/gb/artist/michael-jackson/32940",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/cd/bd/9d/cdbd9d6e-0de3-c7e9-ef53-2bfe64c42705/dj.uwxtpbco.jpg/100x72mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/thriller/273048822"
-      },
-      {
-        "artistName": "Olivia Rodrigo",
-        "id": "1894040601",
-        "name": "drop dead",
-        "releaseDate": "2026-04-17",
-        "kind": "music-videos",
-        "artistId": "979458609",
-        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/da/47/5b/da475b1b-9bb9-2161-e261-1888f8bb06e1/26UMGIM44496.crop.jpg/100x67mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/drop-dead/1894040601"
-      },
-      {
-        "artistName": "Burna Boy",
-        "id": "6845359037",
-        "name": "For My Hand (Apple Music Live)",
-        "releaseDate": "2026-12-16",
-        "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3e/56/8e/3e568e57-6481-ab19-72cf-d878a04bf4c6/USATV2611805.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-fusion"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/for-my-hand-apple-music-live/6845359037"
-      },
-      {
-        "artistName": "Burna Boy",
-        "id": "6845359034",
-        "name": "Love (Apple Music Live)",
-        "releaseDate": "2026-12-16",
-        "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/e6/14/8f/e6148f8a-55ba-8c1f-fcda-a3013807c956/USATV2611804.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-fusion"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/love-apple-music-live/6845359034"
-      },
-      {
-        "artistName": "Darlene Love",
-        "id": "1384118999",
-        "name": "All Alone On Christmas",
-        "releaseDate": "1992-01-01",
-        "kind": "music-videos",
-        "artistId": "16326345",
-        "artistUrl": "https://music.apple.com/gb/artist/darlene-love/16326345",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/f0/de/97/f0de97a3-97f6-d733-53af-6b016c5fa193/dj.naoimafv.jpg/100x77mv.jpg",
-        "genres": [
-          {
-            "name": "Christmas: R&B"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/all-alone-on-christmas/1384118999"
-      },
-      {
-        "artistName": "Lil Durk",
-        "id": "1771970494",
-        "name": "Turn Up A Notch",
-        "releaseDate": "2024-10-04",
-        "kind": "music-videos",
-        "artistId": "541282483",
-        "artistUrl": "https://music.apple.com/gb/artist/lil-durk/541282483",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/68/ed/16/68ed161e-475e-09b9-fe52-830625c0a0c1/1968725251820118.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Rap"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/turn-up-a-notch/1771970494"
-      },
-      {
-        "artistName": "Horror Skunx",
-        "id": "6791510301",
-        "name": "It's me, It's Verity",
-        "releaseDate": "2026-07-17",
-        "kind": "music-videos",
-        "artistId": "1556081615",
-        "artistUrl": "https://music.apple.com/gb/artist/horror-skunx/1556081615",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8d/54/e4/8d54e4fd-5b63-2d3f-9886-a6780b3df8c2/Job5601895a-d6d9-472c-b733-1986f56ab741-235658114-PreviewImage_preview_image_15000_video_sdr-Time1784218177332.png/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/its-me-its-verity/6791510301"
+        "url": "https://music.apple.com/gb/music-video/merry-christmas-please-dont-call/1780861328"
       },
       {
         "artistName": "KATSEYE",
@@ -1451,132 +1334,100 @@
         "url": "https://music.apple.com/gb/music-video/hootie-frutti/6817987915"
       },
       {
-        "artistName": "BTS",
-        "id": "1868862608",
-        "name": "ARMYRANG²",
-        "releaseDate": "2026-03-20",
+        "artistName": "Shaggy",
+        "id": "1711894753",
+        "name": "Holiday in Jamaica (feat. Ne-Yo & DING DONG)",
+        "releaseDate": "2020-11-20",
         "kind": "music-videos",
-        "artistId": "883131348",
-        "artistUrl": "https://music.apple.com/gb/artist/bts/883131348",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a5/57/70/a5577093-bcd8-700e-2c74-f793d2a81bc7/Job1d038e96-962f-43b2-8591-4e1f35d0236e-214073447-PreviewImage_preview_image_45000_video_sdr-Time1768358006611.png/100x56mv.jpg",
+        "artistId": "68616",
+        "artistUrl": "https://music.apple.com/gb/artist/shaggy/68616",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/1d/f0/91/1df09192-8c93-062e-486b-e96e27338ab0/4050538660142_1920.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Reggae"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/holiday-in-jamaica-feat-ne-yo-ding-dong/1711894753"
+      },
+      {
+        "artistName": "Bobby Helms",
+        "id": "1486464845",
+        "name": "Jingle Bell Rock",
+        "releaseDate": "2019-11-11",
+        "kind": "music-videos",
+        "artistId": "1579400",
+        "artistUrl": "https://music.apple.com/gb/artist/bobby-helms/1579400",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/52/e7/ab/52e7ab43-f7c9-9fc7-b07d-5d5f29d80f43/19UMGIM91112.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/jingle-bell-rock/1486464845"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1845446611",
+        "name": "The Fate of Ophelia",
+        "releaseDate": "2025-10-03",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/gb/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fe/d9/a8/fed9a8ad-13fc-7408-a739-2d80d3714876/25UM1IM51274.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/armyrang/1868862608"
+        "url": "https://music.apple.com/gb/music-video/the-fate-of-ophelia/1845446611"
       },
       {
-        "artistName": "Wham!",
-        "id": "1490490092",
-        "name": "Last Christmas",
-        "releaseDate": "2019-12-13",
+        "artistName": "A2O & A2O LITE",
+        "id": "6823010734",
+        "name": "NEON",
+        "releaseDate": "2026-10-13",
         "kind": "music-videos",
-        "artistId": "548421",
-        "artistUrl": "https://music.apple.com/gb/artist/wham/548421",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/14/2c/53/142c53fe-e12b-8d17-cc94-355d8f29c9d5/8864481271540101VIC.jpg/100x56mv.jpg",
+        "artistId": "1794043761",
+        "artistUrl": "https://music.apple.com/gb/artist/a2o/1794043761",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/54/59/d7545916-d807-5d2f-cd74-df48791092dc/Jobcbee5db0-8b5c-4ba1-b95a-69f25de302ee-248935753-PreviewImage_preview_image_218300_video_sdr-Time1792039285081.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "K-Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/neon/6823010734"
+      },
+      {
+        "artistName": "Post Malone & Swae Lee",
+        "id": "1468538206",
+        "name": "Sunflower (Spider-Man: Into the Spider-Verse)",
+        "releaseDate": "2018-10-18",
+        "kind": "music-videos",
+        "artistId": "966309175",
+        "artistUrl": "https://music.apple.com/gb/artist/post-malone/966309175",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/41/5d/86/415d869b-1dca-cfaa-6c8e-634934223e9b/18UMGIM70286.crop.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Soundtrack"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/sunflower-spider-man-into-the-spider-verse/1468538206"
+      },
+      {
+        "artistName": "Zara Larsson",
+        "id": "1822361454",
+        "name": "Midnight Sun",
+        "releaseDate": "2025-06-24",
+        "kind": "music-videos",
+        "artistId": "570372593",
+        "artistUrl": "https://music.apple.com/gb/artist/zara-larsson/570372593",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c6/27/be/c627bea8-41c3-7573-784b-5f790b231dd6/1968731771750101.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Pop"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/last-christmas/1490490092"
-      },
-      {
-        "artistName": "JYT",
-        "id": "6842687255",
-        "name": "Which One",
-        "releaseDate": "2026-12-10",
-        "kind": "music-videos",
-        "artistId": "1058722413",
-        "artistUrl": "https://music.apple.com/gb/artist/jyt/1058722413",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/43/bf/8743bf07-2675-3db9-8d93-5fb3a4223466/26UM1IM53991.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/which-one/6842687255"
-      },
-      {
-        "artistName": "KATSEYE",
-        "id": "6794459205",
-        "name": "Animal (behind the closed doors)",
-        "releaseDate": "2026-07-24",
-        "kind": "music-videos",
-        "artistId": "1754284416",
-        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f7/30/59/f7305934-c829-c50c-2a63-6f0c2c7c5691/26UMGIM92622.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/animal-behind-the-closed-doors/6794459205"
-      },
-      {
-        "artistName": "PARTYNEXTDOOR",
-        "id": "1738703505",
-        "name": "F o r  C e r t a i n",
-        "releaseDate": "2024-04-26",
-        "kind": "music-videos",
-        "artistId": "666648192",
-        "artistUrl": "https://music.apple.com/gb/artist/partynextdoor/666648192",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c4/af/15/c4af1573-0118-cdb8-e234-7a411c28fd74/dj.frqomqho.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "R&B/Soul"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/f-o-r-c-e-r-t-a-i-n/1738703505"
-      },
-      {
-        "artistName": "Bill Nighy",
-        "id": "1446013245",
-        "name": "Christmas Is All Around",
-        "releaseDate": "2005-01-01",
-        "kind": "music-videos",
-        "artistId": "14738486",
-        "artistUrl": "https://music.apple.com/gb/artist/bill-nighy/14738486",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/18/ad/b0/dj.lfhboxkn.tif/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/christmas-is-all-around/1446013245"
-      },
-      {
-        "artistName": "Ariana Grande",
-        "id": "1896838804",
-        "name": "hate that i made you love me",
-        "releaseDate": "2026-05-29",
-        "kind": "music-videos",
-        "artistId": "412778295",
-        "artistUrl": "https://music.apple.com/gb/artist/ariana-grande/412778295",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/35/2f/38352f69-e1aa-6237-1d0c-069e6f021179/26UMGIM66505.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Pop"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/hate-that-i-made-you-love-me/1896838804"
-      },
-      {
-        "artistName": "Greg Lake",
-        "id": "1709160895",
-        "name": "I Believe in Father Christmas",
-        "releaseDate": "2020-11-12",
-        "kind": "music-videos",
-        "artistId": "858368",
-        "artistUrl": "https://music.apple.com/gb/artist/greg-lake/858368",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/44/5c/29/445c296d-c93a-97e8-1474-ecd559c0b990/4050538185621_640.jpg/100x75mv.jpg",
-        "genres": [
-          {
-            "name": "Rock"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/i-believe-in-father-christmas/1709160895"
+        "url": "https://music.apple.com/gb/music-video/midnight-sun/1822361454"
       },
       {
         "artistName": "Harry Styles",
@@ -1595,53 +1446,198 @@
         "url": "https://music.apple.com/gb/music-video/coming-up-roses/6826449413"
       },
       {
-        "artistName": "Taylor Swift",
-        "id": "1896866486",
-        "name": "I Knew It, I Knew You (From \"Toy Story 5\")",
-        "releaseDate": "2026-06-05",
+        "artistName": "Bing Crosby",
+        "id": "1487966700",
+        "name": "White Christmas",
+        "releaseDate": "2019-11-15",
         "kind": "music-videos",
-        "artistId": "159260351",
-        "artistUrl": "https://music.apple.com/gb/artist/taylor-swift/159260351",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/58/a3/b9/58a3b992-023d-b014-b766-d4cc264d46cb/26UMGIM69957.crop.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Country"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/i-knew-it-i-knew-you-from-toy-story-5/1896866486"
-      },
-      {
-        "artistName": "Burna Boy",
-        "id": "6845359040",
-        "name": "wgft (Apple Music Live)",
-        "releaseDate": "2026-12-16",
-        "kind": "music-videos",
-        "artistId": "591899010",
-        "artistUrl": "https://music.apple.com/gb/artist/burna-boy/591899010",
-        "contentAdvisoryRating": "Explict",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1a/fe/12/1afe120b-acf1-8978-255b-2baf573ea140/USATV2611806.sca1.jpg/100x56mv.jpg",
-        "genres": [
-          {
-            "name": "Afro-fusion"
-          }
-        ],
-        "url": "https://music.apple.com/gb/music-video/wgft-apple-music-live/6845359040"
-      },
-      {
-        "artistName": "Brenda Lee",
-        "id": "1713829699",
-        "name": "Rockin’ Around the Christmas Tree",
-        "releaseDate": "2023-11-03",
-        "kind": "music-videos",
-        "artistId": "99320",
-        "artistUrl": "https://music.apple.com/gb/artist/brenda-lee/99320",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/ae/bf/d9/aebfd9ac-21b6-925f-4d0d-66fdb5e25fdf/23UM1IM14797.crop.jpg/100x56mv.jpg",
+        "artistId": "25687",
+        "artistUrl": "https://music.apple.com/gb/artist/bing-crosby/25687",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/ed/6d/79/ed6d794b-c175-88d3-8df5-7801dcb9f871/19UMGIM99388.crop.jpg/100x56mv.jpg",
         "genres": [
           {
             "name": "Christmas"
           }
         ],
-        "url": "https://music.apple.com/gb/music-video/rockin-around-the-christmas-tree/1713829699"
+        "url": "https://music.apple.com/gb/music-video/white-christmas/1487966700"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1896774040",
+        "name": "the cure",
+        "releaseDate": "2026-05-22",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4e/1d/fc/4e1dfcaa-8e1c-e303-19f6-0b54587bd890/26UMGIM62987.crop.jpg/100x60mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/the-cure/1896774040"
+      },
+      {
+        "artistName": "Burl Ives",
+        "id": "1486665441",
+        "name": "A Holly Jolly Christmas",
+        "releaseDate": "2019-11-08",
+        "kind": "music-videos",
+        "artistId": "355906",
+        "artistUrl": "https://music.apple.com/gb/artist/burl-ives/355906",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/c6/93/0c/c6930c5b-1c74-ccda-e4d0-7e7f7d99cfd5/19UMGIM91070.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/a-holly-jolly-christmas/1486665441"
+      },
+      {
+        "artistName": "Kelly Clarkson",
+        "id": "1587397214",
+        "name": "Christmas Isn't Canceled (Just You) [Lyric Video]",
+        "releaseDate": "2021-09-23",
+        "kind": "music-videos",
+        "artistId": "316265",
+        "artistUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/98/cc/cb/98cccb45-80c9-f913-1446-64e752caf9df/USATV2103380.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/christmas-isnt-canceled-just-you-lyric-video/1587397214"
+      },
+      {
+        "artistName": "KATSEYE",
+        "id": "6817987913",
+        "name": "Animal",
+        "releaseDate": "2026-10-14",
+        "kind": "music-videos",
+        "artistId": "1754284416",
+        "artistUrl": "https://music.apple.com/gb/artist/katseye/1754284416",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5b/14/af/5b14af40-31a4-7d67-b582-7d63813ca7dd/26UMGIM90645.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/animal/6817987913"
+      },
+      {
+        "artistName": "ADÉLA",
+        "id": "6795693956",
+        "name": "Ain't In LA",
+        "releaseDate": "2026-07-22",
+        "kind": "music-videos",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/gb/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fe/6d/70/fe6d7082-c69d-5fdc-fe96-2def50b0d898/26UMGIM99337.crop.jpg/100x69mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/aint-in-la/6795693956"
+      },
+      {
+        "artistName": "Michael Bublé & Carly Pearce",
+        "id": "1781527423",
+        "name": "Maybe This Christmas",
+        "releaseDate": "2024-11-24",
+        "kind": "music-videos",
+        "artistId": "799597",
+        "artistUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bb/79/fb/bb79fb9f-8df7-67ed-acd6-d8fec1acb4f5/USREV2400611.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/maybe-this-christmas/1781527423"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "6816242260",
+        "name": "stupid song (acoustic)",
+        "releaseDate": "2026-09-28",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8a/02/33/8a02338f-9efd-2e56-284c-83bc121130a4/26UM1IM19515.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/stupid-song-acoustic/6816242260"
+      },
+      {
+        "artistName": "JYT",
+        "id": "6842687255",
+        "name": "Which One",
+        "releaseDate": "2026-12-10",
+        "kind": "music-videos",
+        "artistId": "1058722413",
+        "artistUrl": "https://music.apple.com/gb/artist/jyt/1058722413",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/43/bf/8743bf07-2675-3db9-8d93-5fb3a4223466/26UM1IM53991.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/which-one/6842687255"
+      },
+      {
+        "artistName": "Sia",
+        "id": "1318848985",
+        "name": "Candy Cane Lane",
+        "releaseDate": "2017-12-02",
+        "kind": "music-videos",
+        "artistId": "28721078",
+        "artistUrl": "https://music.apple.com/gb/artist/sia/28721078",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/10/89/fa/1089fabc-0b2b-7f41-89e5-76eff2c07ea6/USATV1702875.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Christmas"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/candy-cane-lane/1318848985"
+      },
+      {
+        "artistName": "Perrie",
+        "id": "1780337319",
+        "name": "Christmas Magic",
+        "releaseDate": "2024-11-18",
+        "kind": "music-videos",
+        "artistId": "1729865272",
+        "artistUrl": "https://music.apple.com/gb/artist/perrie/1729865272",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/83/49/5c/83495cab-a37f-a090-9eea-c5570555f6f7/1968726279920101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/christmas-magic/1780337319"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1894040601",
+        "name": "drop dead",
+        "releaseDate": "2026-04-17",
+        "kind": "music-videos",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/da/47/5b/da475b1b-9bb9-2161-e261-1888f8bb06e1/26UMGIM44496.crop.jpg/100x67mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/gb/music-video/drop-dead/1894040601"
       }
     ]
   }
