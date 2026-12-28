@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 114342891,
+      "trackId": 1490641634,
+      "artistName": "Jonas Brothers",
+      "trackName": "Like It's Christmas",
+      "trackCensoredName": "Like It's Christmas (Lyric Video)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/jonas-brothers/114342891?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/like-its-christmas-lyric-video/1490641634?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d1/52/4e/d1524eb1-afe8-d9d7-d3a6-903f107a592a/19UM1IM08750.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d1/52/4e/d1524eb1-afe8-d9d7-d3a6-903f107a592a/19UM1IM08750.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d1/52/4e/d1524eb1-afe8-d9d7-d3a6-903f107a592a/19UM1IM08750.crop.jpg/100x100bb.jpg",
+      "releaseDate": "2019-12-06T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

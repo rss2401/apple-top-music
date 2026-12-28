@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 445782702,
+      "collectionId": 6849080951,
+      "amgArtistId": 2801399,
+      "artistName": "Bonez MC & RAF Camora",
+      "collectionName": "TANNEN AUS PLASTIK 2 - EP",
+      "collectionCensoredName": "TANNEN AUS PLASTIK 2 - EP",
+      "artistViewUrl": "https://music.apple.com/de/artist/bonez-mc/445782702?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/tannen-aus-plastik-2-ep/6849080951?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/76/d1/2976d125-eac3-1d02-0511-944a691288aa/26UM1IM59060.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/76/d1/2976d125-eac3-1d02-0511-944a691288aa/26UM1IM59060.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 2.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 5,
+      "copyright": "Distributed by VERTIGO; ℗ 2026 187 Strassenbande",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-22T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

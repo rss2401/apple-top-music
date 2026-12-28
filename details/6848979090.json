@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1413572916,
+      "collectionId": 6848977358,
+      "trackId": 6848979090,
+      "artistName": "Baby Keem",
+      "collectionName": "Apple Music Live",
+      "trackName": "Dramatic Girl",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "Dramatic Girl (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/dramatic-girl-apple-music-live/6848979090?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/dramatic-girl-apple-music-live/6848979090?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/46/ab/89/46ab8916-df31-3fa0-31d9-6dd07cf410fe/1968751155330136.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/46/ab/89/46ab8916-df31-3fa0-31d9-6dd07cf410fe/1968751155330136.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/46/ab/89/46ab8916-df31-3fa0-31d9-6dd07cf410fe/1968751155330136.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 40,
+      "trackNumber": 36,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "嘻哈/说唱"
+    }
+  ]
+}

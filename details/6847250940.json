@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1470990708,
+      "trackId": 6847250940,
+      "artistName": "KUMMER",
+      "trackName": "DER LETZTE SONG (feat. Nina Chuba)",
+      "trackCensoredName": "DER LETZTE SONG (feat. Nina Chuba) [ALLES WIRD GUT]",
+      "artistViewUrl": "https://music.apple.com/de/artist/kummer/1470990708?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/der-letzte-song-feat-nina-chuba-alles-wird-gut/6847250940?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/ff/fe/36/fffe360b-d6fa-1b56-4204-c829a3936aea/mzvf_12118552732599184724.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a2/d9/e3/a2d9e317-3f44-cb54-c4d2-adb209fa5527/Joba5296976-2fbb-447c-88fa-5319f2ca131c-259140020-PreviewImage_preview_image_10000_video_sdr-Time1797276173610.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a2/d9/e3/a2d9e317-3f44-cb54-c4d2-adb209fa5527/Joba5296976-2fbb-447c-88fa-5319f2ca131c-259140020-PreviewImage_preview_image_10000_video_sdr-Time1797276173610.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a2/d9/e3/a2d9e317-3f44-cb54-c4d2-adb209fa5527/Joba5296976-2fbb-447c-88fa-5319f2ca131c-259140020-PreviewImage_preview_image_10000_video_sdr-Time1797276173610.png/100x100bb.jpg",
+      "collectionPrice": 1.19,
+      "trackPrice": 1.19,
+      "releaseDate": "2026-12-11T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 170646,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

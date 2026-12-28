@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1489812168,
+      "trackId": 6823775832,
+      "artistName": "TIF",
+      "trackName": "PEACE & LOVE",
+      "trackCensoredName": "PEACE & LOVE",
+      "artistViewUrl": "https://music.apple.com/fr/artist/tif/1489812168?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/peace-love/6823775832?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/ea/f2/d1/eaf2d18e-7768-ab67-c137-87e582599d36/mzvf_13115988422433137384.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/87/de/8087de2f-5298-7168-5fc8-10d36ce6a01e/FREOI2600321.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/87/de/8087de2f-5298-7168-5fc8-10d36ce6a01e/FREOI2600321.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/80/87/de/8087de2f-5298-7168-5fc8-10d36ce6a01e/FREOI2600321.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-10-07T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 445846,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1093405,
+      "collectionId": 6848379261,
+      "amgArtistId": 202299,
+      "artistName": "Fatboy Slim",
+      "collectionName": "Everybody Loves A Mixtape, Vol. 19: Covers (DJ Mix)",
+      "collectionCensoredName": "Everybody Loves A Mixtape, Vol. 19: Covers (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/fatboy-slim/1093405?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/everybody-loves-a-mixtape-vol-19-covers-dj-mix/6848379261?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/ed/eb/e4edebeb-d99d-6f6f-92ad-77d0cc86757f/e7e274c8-1b46-401c-9dcf-b8c5cdd61880.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/ed/eb/e4edebeb-d99d-6f6f-92ad-77d0cc86757f/e7e274c8-1b46-401c-9dcf-b8c5cdd61880.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 18,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-12-25T08:00:00Z",
+      "primaryGenreName": "House"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1367223441,
+      "trackId": 6850687164,
+      "artistName": "Mous-K & Lagui",
+      "trackName": "Gandhi",
+      "trackCensoredName": "Gandhi",
+      "artistViewUrl": "https://music.apple.com/fr/artist/mous-k/1367223441?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/gandhi/6850687164?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/f2/9c/ab/f29cab2b-1c87-e675-8701-14140888c7c7/mzvf_8505882145172442930.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/60/08/6f6008ae-852e-7101-07e1-e298c1d99f21/FR6P12602971.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/60/08/6f6008ae-852e-7101-07e1-e298c1d99f21/FR6P12602971.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/60/08/6f6008ae-852e-7101-07e1-e298c1d99f21/FR6P12602971.jpg/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "explicit",
+      "trackTimeMillis": 177024,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

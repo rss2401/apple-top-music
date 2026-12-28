@@ -1,0 +1,40 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1373310295,
+      "collectionId": 6841199519,
+      "trackId": 6841200398,
+      "artistName": "RK & Leto",
+      "collectionName": "TOP BOY II",
+      "trackName": "BAD WOMAN",
+      "collectionCensoredName": "TOP BOY II",
+      "trackCensoredName": "BAD WOMAN",
+      "collectionArtistName": "RK",
+      "artistViewUrl": "https://music.apple.com/fr/artist/rk/1373310295?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/bad-woman/6841199519?i=6841200398&uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/album/bad-woman/6841199519?i=6841200398&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/be/73/fdbe738f-bc37-dab3-c17b-4f22689da06d/mzaf_1830742845642359776.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "trackPrice": 0.99,
+      "releaseDate": "2026-12-11T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 2,
+      "discNumber": 2,
+      "trackCount": 11,
+      "trackNumber": 6,
+      "trackTimeMillis": 140233,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

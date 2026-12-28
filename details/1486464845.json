@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1579400,
+      "trackId": 1486464845,
+      "artistName": "Bobby Helms",
+      "trackName": "Jingle Bell Rock",
+      "trackCensoredName": "Jingle Bell Rock",
+      "artistViewUrl": "https://music.apple.com/gb/artist/bobby-helms/1579400?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/jingle-bell-rock/1486464845?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/8c/f8/83/8cf88321-f359-4d5a-5713-d9b42c3b6182/mzvf_1085904402069457582.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/52/e7/ab/52e7ab43-f7c9-9fc7-b07d-5d5f29d80f43/19UMGIM91112.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/52/e7/ab/52e7ab43-f7c9-9fc7-b07d-5d5f29d80f43/19UMGIM91112.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/52/e7/ab/52e7ab43-f7c9-9fc7-b07d-5d5f29d80f43/19UMGIM91112.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2019-11-11T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 145363,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1763234087,
+      "collectionId": 6817811006,
+      "trackId": 6817811187,
+      "artistName": "North Node",
+      "collectionName": "Moonstone - EP",
+      "trackName": "Moonstone",
+      "collectionCensoredName": "Moonstone - EP",
+      "trackCensoredName": "Moonstone",
+      "artistViewUrl": "https://music.apple.com/gb/artist/north-node/1763234087?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/moonstone/6817811006?i=6817811187&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/moonstone/6817811006?i=6817811187&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/1a/71/db1a718e-57a0-b73d-28a4-2cbf7125b399/mzaf_420269472429158203.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/52/f7/b252f739-3ab9-41bd-d579-174d9d79726c/5059449465005.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/52/f7/b252f739-3ab9-41bd-d579-174d9d79726c/5059449465005.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/52/f7/b252f739-3ab9-41bd-d579-174d9d79726c/5059449465005.png/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 0.79,
+      "releaseDate": "2026-10-26T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 5,
+      "trackNumber": 1,
+      "trackTimeMillis": 216000,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Ambient",
+      "isStreamable": true
+    }
+  ]
+}

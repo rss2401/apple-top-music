@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 465031,
+      "collectionId": 1045026532,
+      "trackId": 1045026773,
+      "artistName": "Kylie Minogue",
+      "collectionName": "Kylie Christmas",
+      "trackName": "It's the Most Wonderful Time of the Year",
+      "collectionCensoredName": "Kylie Christmas (Deluxe Bonus Video Edition)",
+      "trackCensoredName": "It's the Most Wonderful Time of the Year",
+      "artistViewUrl": "https://music.apple.com/gb/artist/kylie-minogue/465031?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/music-video/its-the-most-wonderful-time-of-the-year/1045026773?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/its-the-most-wonderful-time-of-the-year/1045026773?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f4/5f/66/f45f66f4-130b-36e3-394b-0021d861f22c/dj.fdzkiwtp.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f4/5f/66/f45f66f4-130b-36e3-394b-0021d861f22c/dj.fdzkiwtp.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/f4/5f/66/f45f66f4-130b-36e3-394b-0021d861f22c/dj.fdzkiwtp.jpg/100x100bb.jpg",
+      "releaseDate": "2015-11-13T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 22,
+      "trackNumber": 17,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

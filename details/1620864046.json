@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 858368,
+      "collectionId": 1620864045,
+      "trackId": 1620864046,
+      "artistName": "Greg Lake",
+      "collectionName": "I Believe in Father Christmas - Single",
+      "trackName": "I Believe in Father Christmas",
+      "collectionCensoredName": "I Believe in Father Christmas - Single",
+      "trackCensoredName": "I Believe in Father Christmas",
+      "artistViewUrl": "https://music.apple.com/gb/artist/greg-lake/858368?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/i-believe-in-father-christmas/1620864045?i=1620864046&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/i-believe-in-father-christmas/1620864045?i=1620864046&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/88/63/fc88635b-121a-a083-27f7-6457f0d00915/mzaf_3466057492686766827.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/e7/36/63e7368b-b15d-ba05-cd6a-a8cc203968ac/4050538184914.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/e7/36/63e7368b-b15d-ba05-cd6a-a8cc203968ac/4050538184914.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/e7/36/63e7368b-b15d-ba05-cd6a-a8cc203968ac/4050538184914.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1975-01-01T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 212107,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas",
+      "isStreamable": true
+    }
+  ]
+}

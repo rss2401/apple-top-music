@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 799597,
+      "trackId": 1590827179,
+      "artistName": "Michael Bublé",
+      "trackName": "Let It Snow! (10th Anniversary)",
+      "trackCensoredName": "Let It Snow! (10th Anniversary)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/let-it-snow-10th-anniversary/1590827179?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/3b/8b/5e/3b8b5e35-5a41-97f3-4c1e-a1c8200b082a/mzvf_12554094648453933389.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/42/f0/95/42f095d3-4bb5-a28f-4f93-db8edaa82644/USREV2100184.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/42/f0/95/42f095d3-4bb5-a28f-4f93-db8edaa82644/USREV2100184.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/42/f0/95/42f095d3-4bb5-a28f-4f93-db8edaa82644/USREV2100184.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2021-10-15T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 172180,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

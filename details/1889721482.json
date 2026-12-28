@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 883131348,
+      "trackId": 1889721482,
+      "artistName": "BTS",
+      "trackName": "2.0",
+      "trackCensoredName": "2.0",
+      "artistViewUrl": "https://music.apple.com/de/artist/bts/883131348?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/2-0/1889721482?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/97/52/db/9752dbc7-895f-ecbc-6ddb-a65b62da69d4/mzvf_14380309290896751696.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/1f/e2/d51fe24b-07d1-7550-9064-4a5b67cc7610/Job51ede8fb-5a37-4774-9304-099710456bde-223399107-PreviewImage_preview_image_18433_video_sdr-Time1775012040661.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/1f/e2/d51fe24b-07d1-7550-9064-4a5b67cc7610/Job51ede8fb-5a37-4774-9304-099710456bde-223399107-PreviewImage_preview_image_18433_video_sdr-Time1775012040661.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d5/1f/e2/d51fe24b-07d1-7550-9064-4a5b67cc7610/Job51ede8fb-5a37-4774-9304-099710456bde-223399107-PreviewImage_preview_image_18433_video_sdr-Time1775012040661.png/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-04-01T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 229782,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

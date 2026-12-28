@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 370412270,
+      "collectionId": 6842391930,
+      "amgArtistId": 2827300,
+      "artistName": "A-Lin",
+      "collectionName": "You",
+      "collectionCensoredName": "You",
+      "artistViewUrl": "https://music.apple.com/cn/artist/a-lin/370412270?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/you/6842391930?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/5d/a3/775da335-6e92-09be-be4a-fdd3321ee341/196875041818.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/5d/a3/775da335-6e92-09be-be4a-fdd3321ee341/196875041818.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "℗ 2026 KOYO ENTERTAINMENT CO., LTD under exclusive license to Sony Music Entertainment Taiwan Ltd.",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-22T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

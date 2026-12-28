@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 68360813,
+      "collectionId": 6839147878,
+      "amgArtistId": 320499,
+      "artistName": "郑秀文",
+      "collectionName": "Power of Love",
+      "collectionCensoredName": "Power of Love",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E9%83%91%E7%A7%80%E6%96%87/68360813?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/power-of-love/6839147878?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/70/6e/3e706eb5-1ef6-e723-5450-c717e8e60110/1200220547524.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/70/6e/3e706eb5-1ef6-e723-5450-c717e8e60110/1200220547524.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 7,
+      "copyright": "℗ 2026 Media Asia Music Ltd.",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "primaryGenreName": "粤语流行"
+    }
+  ]
+}

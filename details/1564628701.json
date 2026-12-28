@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1560435334,
+      "collectionId": 1564628701,
+      "artistName": "Sons De Pluie",
+      "collectionName": "Pluie et Orage",
+      "collectionCensoredName": "Pluie et Orage",
+      "artistViewUrl": "https://music.apple.com/fr/artist/sons-de-pluie/1560435334?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/pluie-et-orage/1564628701?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/41/81/9d4181b3-0acb-8722-db11-af0f7baf5705/195999948522.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/41/81/9d4181b3-0acb-8722-db11-af0f7baf5705/195999948522.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 50,
+      "copyright": "℗ 2021 Sons De Pluie",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-04-15T07:00:00Z",
+      "primaryGenreName": "New age"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 451953510,
+      "collectionId": 6847645217,
+      "artistName": "Omer Adam",
+      "collectionName": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+      "collectionCensoredName": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+      "artistViewUrl": "https://music.apple.com/fr/artist/omer-adam/451953510?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/%D7%9B%D7%9C-%D7%A7%D7%A9%D7%A8-%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%AA%D7%95%D7%90%D7%A8-%D7%91%D7%90%D7%9C%D7%91%D7%95%D7%9D-%D7%96%D7%94-%D7%9C%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-%D7%9E%D7%A7%D7%A8%D7%99-%D7%91%D7%94%D7%97%D7%9C%D7%98/6847645217?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/3c/c3/ed3cc376-6187-8d22-d0a2-cd3feaa38962/7290125211020.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/3c/c3/ed3cc376-6187-8d22-d0a2-cd3feaa38962/7290125211020.png/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 13,
+      "copyright": "℗ 2026 P.A.I LTD",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-27T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

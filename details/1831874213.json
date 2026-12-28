@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 799597,
+      "collectionId": 1831874210,
+      "trackId": 1831874213,
+      "artistName": "Michael Bublé",
+      "collectionName": "Christmas (Deluxe 10th Anniversary Edition)",
+      "trackName": "Santa Claus Is Coming to Town",
+      "collectionCensoredName": "Christmas (Deluxe 10th Anniversary Edition)",
+      "trackCensoredName": "Santa Claus Is Coming to Town",
+      "artistViewUrl": "https://music.apple.com/de/artist/michael-bubl%C3%A9/799597?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/santa-claus-is-coming-to-town/1831874210?i=1831874213&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/santa-claus-is-coming-to-town/1831874210?i=1831874213&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/44/88/8d44889e-c85e-76e6-31b0-b9468753db4c/mzaf_11721961430607741331.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2011-10-14T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 26,
+      "trackNumber": 2,
+      "trackTimeMillis": 171807,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Musik zum Fest",
+      "isStreamable": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1413572916,
+      "collectionId": 6848977358,
+      "trackId": 6848979068,
+      "artistName": "Baby Keem",
+      "collectionName": "Apple Music Live",
+      "trackName": "lost souls",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "lost souls (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/lost-souls-apple-music-live/6848979068?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/lost-souls-apple-music-live/6848979068?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f9/71/bd/f971bd52-b868-0f29-23fe-26a87895d8ad/1968751155330131.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f9/71/bd/f971bd52-b868-0f29-23fe-26a87895d8ad/1968751155330131.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f9/71/bd/f971bd52-b868-0f29-23fe-26a87895d8ad/1968751155330131.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 40,
+      "trackNumber": 31,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "嘻哈/说唱",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

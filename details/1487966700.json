@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 25687,
+      "trackId": 1487966700,
+      "artistName": "Bing Crosby",
+      "trackName": "White Christmas",
+      "trackCensoredName": "White Christmas",
+      "artistViewUrl": "https://music.apple.com/gb/artist/bing-crosby/25687?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/white-christmas/1487966700?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/88/c9/be/88c9be49-808d-94c3-92bd-50fb8b20c7b2/mzvf_4532657543851280490.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/ed/6d/79/ed6d794b-c175-88d3-8df5-7801dcb9f871/19UMGIM99388.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/ed/6d/79/ed6d794b-c175-88d3-8df5-7801dcb9f871/19UMGIM99388.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/ed/6d/79/ed6d794b-c175-88d3-8df5-7801dcb9f871/19UMGIM99388.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2019-11-15T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 185087,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

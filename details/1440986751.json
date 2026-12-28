@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 54657,
+      "collectionId": 1440985929,
+      "trackId": 1440986751,
+      "artistName": "Elton John",
+      "collectionName": "iTunes Festival: London 2013 – EP",
+      "trackName": "Hey Ahab",
+      "collectionCensoredName": "iTunes Festival: London 2013 – EP",
+      "trackCensoredName": "Hey Ahab (Live)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/elton-john/54657?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/hey-ahab-live/1440986751?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/hey-ahab-live/1440986751?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/1f/1c/f6/1f1cf66a-b0dd-1a30-fce5-7ab677bc51d5/dj.rxcjzcjd.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/1f/1c/f6/1f1cf66a-b0dd-1a30-fce5-7ab677bc51d5/dj.rxcjzcjd.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/v4/1f/1c/f6/1f1cf66a-b0dd-1a30-fce5-7ab677bc51d5/dj.rxcjzcjd.jpg/100x100bb.jpg",
+      "releaseDate": "2013-11-22T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 9,
+      "trackNumber": 8,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "摇滚"
+    }
+  ]
+}

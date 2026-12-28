@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1492604670,
+      "collectionId": 6842235308,
+      "artistName": "Ado",
+      "collectionName": "Ado's Utattemita Album 2",
+      "collectionCensoredName": "Ado's Utattemita Album 2",
+      "artistViewUrl": "https://music.apple.com/jp/artist/ado/1492604670?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/ados-utattemita-album-2/6842235308?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 1528,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "A Capitol Records release; ℗ 2026 UNIVERSAL MUSIC LLC",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-23T08:00:00Z",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

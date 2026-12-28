@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 6788500953,
+      "collectionId": 6815137282,
+      "trackId": 6815137303,
+      "artistName": "Miroa",
+      "collectionName": "Remain",
+      "trackName": "Remain (Sleep)",
+      "collectionCensoredName": "Remain",
+      "trackCensoredName": "Remain (Sleep)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/miroa/6788500953?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/remain-sleep/6815137282?i=6815137303&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/remain-sleep/6815137282?i=6815137303&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/99/24/319924cf-1223-8c9e-fe7b-327d8694a269/mzaf_17021128709422325443.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/65/8e/9a658ef4-1ca0-95da-e830-35b694becad5/859747105338_cover.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/65/8e/9a658ef4-1ca0-95da-e830-35b694becad5/859747105338_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/65/8e/9a658ef4-1ca0-95da-e830-35b694becad5/859747105338_cover.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "trackPrice": 0.79,
+      "releaseDate": "2026-09-29T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 13,
+      "trackNumber": 4,
+      "trackTimeMillis": 201785,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "New Age",
+      "isStreamable": true
+    }
+  ]
+}

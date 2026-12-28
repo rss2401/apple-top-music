@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 271256,
+      "collectionId": 1440890708,
+      "amgArtistId": 905792,
+      "artistName": "Drake",
+      "collectionName": "More Life",
+      "collectionCensoredName": "More Life",
+      "artistViewUrl": "https://music.apple.com/us/artist/drake/271256?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/more-life/1440890708?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/97/d0/7197d021-de0f-9548-3f31-40b8294d3242/17UMGIM85032.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/97/d0/7197d021-de0f-9548-3f31-40b8294d3242/17UMGIM85032.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 22,
+      "copyright": "℗ 2017 Young Money Entertainment/Cash Money Records",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2017-03-18T07:00:00Z",
+      "primaryGenreName": "Hip-Hop/Rap"
+    }
+  ]
+}

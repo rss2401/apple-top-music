@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 120785706,
+      "trackId": 6850717896,
+      "artistName": "Helene Fischer",
+      "trackName": "WAS HAST DU MIT MIR GEMACHT",
+      "trackCensoredName": "WAS HAST DU MIT MIR GEMACHT (Live beim The Voice Of Germany Halbfinale 2026)",
+      "artistViewUrl": "https://music.apple.com/de/artist/helene-fischer/120785706?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/was-hast-du-mit-mir-gemacht-live-beim-the-voice/6850717896?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/aa/f5/74/aaf5740c-c88f-f9b9-39e9-d99110effed4/mzvf_10083387146392148543.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/44/67/c7446705-8360-ab52-5d79-dbaacdffb574/26UM1IM55519.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/44/67/c7446705-8360-ab52-5d79-dbaacdffb574/26UM1IM55519.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/44/67/c7446705-8360-ab52-5d79-dbaacdffb574/26UM1IM55519.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2026-12-22T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 158656,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Schlager"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1039356043,
+      "collectionId": 6832519088,
+      "trackId": 6832519406,
+      "artistName": "Gazo & Freeze Corleone",
+      "collectionName": "CODE NOIR",
+      "trackName": "PALANTIR",
+      "collectionCensoredName": "CODE NOIR",
+      "trackCensoredName": "PALANTIR",
+      "artistViewUrl": "https://music.apple.com/fr/artist/gazo/1039356043?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/palantir/6832519088?i=6832519406&uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/album/palantir/6832519088?i=6832519406&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/ab/e0/22abe0e9-4bff-67a0-07f7-4b1b06b6cc10/mzaf_236046958346489349.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/35/33/3c3533a7-7700-001c-a5cb-c82d145ab7d5/711641154471.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-25T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 9,
+      "trackNumber": 3,
+      "trackTimeMillis": 196363,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

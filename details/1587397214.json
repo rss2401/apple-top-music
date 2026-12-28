@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 316265,
+      "trackId": 1587397214,
+      "artistName": "Kelly Clarkson",
+      "trackName": "Christmas Isn't Canceled (Just You) [Lyric Video]",
+      "trackCensoredName": "Christmas Isn't Canceled (Just You) [Lyric Video]",
+      "artistViewUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/christmas-isnt-canceled-just-you-lyric-video/1587397214?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/98/cc/cb/98cccb45-80c9-f913-1446-64e752caf9df/USATV2103380.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/98/cc/cb/98cccb45-80c9-f913-1446-64e752caf9df/USATV2103380.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/98/cc/cb/98cccb45-80c9-f913-1446-64e752caf9df/USATV2103380.sca1.jpg/100x100bb.jpg",
+      "releaseDate": "2021-09-23T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

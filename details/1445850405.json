@@ -1,0 +1,53 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 320569549,
+      "trackId": 1445850405,
+      "artistName": "Justin Bieber",
+      "trackName": "Mistletoe",
+      "trackCensoredName": "Mistletoe",
+      "artistViewUrl": "https://music.apple.com/de/artist/justin-bieber/320569549?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/mistletoe/1445850405?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video112/v4/e3/4c/8e/e34c8ed3-3394-f9c1-0a7c-f0a0a0c79391/mzvf_7630441583334793304.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2011-01-01T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 183128,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Musik zum Fest"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 320569549,
+      "trackId": 1445850405,
+      "artistName": "Justin Bieber",
+      "trackName": "Mistletoe",
+      "trackCensoredName": "Mistletoe",
+      "artistViewUrl": "https://music.apple.com/gb/artist/justin-bieber/320569549?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/mistletoe/1445850405?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video112/v4/e3/4c/8e/e34c8ed3-3394-f9c1-0a7c-f0a0a0c79391/mzvf_7630441583334793304.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/a5/f2/36/a5f2363a-bed9-6892-9549-96ab359d6468/dj.gjxvanre.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2011-01-01T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 183128,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

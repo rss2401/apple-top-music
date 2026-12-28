@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 16326351,
+      "trackId": 1537605406,
+      "artistName": "The Ronettes",
+      "trackName": "Sleigh Ride",
+      "trackCensoredName": "Sleigh Ride",
+      "artistViewUrl": "https://music.apple.com/gb/artist/the-ronettes/16326351?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/sleigh-ride/1537605406?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/18/22/60/182260e5-300d-2925-9f21-c944af10c95e/8864487403220101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/18/22/60/182260e5-300d-2925-9f21-c944af10c95e/8864487403220101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/18/22/60/182260e5-300d-2925-9f21-c944af10c95e/8864487403220101.jpg/100x100bb.jpg",
+      "releaseDate": "2020-11-19T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas: R&B"
+    }
+  ]
+}

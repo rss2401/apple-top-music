@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1579021180,
+      "collectionId": 6838641661,
+      "artistName": "BE:FIRST",
+      "collectionName": "BE:FIRST Stadium Live 2026 We are the \"BE:ST\"",
+      "collectionCensoredName": "BE:FIRST Stadium Live 2026 We are the \"BE:ST\"",
+      "artistViewUrl": "https://music.apple.com/jp/artist/be-first/1579021180?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/be-first-stadium-live-2026-we-are-the-be-st/6838641661?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/16/e7/2416e7af-421a-1354-1681-1bc1242055bd/ANTCD-A0000021476.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/16/e7/2416e7af-421a-1354-1681-1bc1242055bd/ANTCD-A0000021476.jpg/100x100bb.jpg",
+      "collectionPrice": 4074,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 39,
+      "copyright": "℗ 2026 AVEX MUSIC CREATIVE INC.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-09-30T07:00:00Z",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

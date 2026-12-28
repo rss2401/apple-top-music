@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 883131348,
+      "trackId": 1891237219,
+      "artistName": "BTS",
+      "trackName": "Hooligan",
+      "trackCensoredName": "Hooligan",
+      "artistViewUrl": "https://music.apple.com/de/artist/bts/883131348?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/hooligan/1891237219?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/e1/48/7b/e1487b8a-dd9c-089b-bdfd-912caa6eda3f/mzvf_17444013600926891126.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/d9/c8/ffd9c8b8-66c5-70dd-749a-20696523527e/Job34056cd3-a207-4009-8558-29c13c62e75d-224097816-PreviewImage_preview_image_209933_video_sdr-Time1775535019004.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/d9/c8/ffd9c8b8-66c5-70dd-749a-20696523527e/Job34056cd3-a207-4009-8558-29c13c62e75d-224097816-PreviewImage_preview_image_209933_video_sdr-Time1775535019004.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/d9/c8/ffd9c8b8-66c5-70dd-749a-20696523527e/Job34056cd3-a207-4009-8558-29c13c62e75d-224097816-PreviewImage_preview_image_209933_video_sdr-Time1775535019004.png/100x100bb.jpg",
+      "collectionPrice": 2.49,
+      "trackPrice": 2.49,
+      "releaseDate": "2026-04-07T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 237248,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

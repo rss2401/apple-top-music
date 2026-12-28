@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1413572916,
+      "collectionId": 6848977358,
+      "trackId": 6848978890,
+      "artistName": "Baby Keem",
+      "collectionName": "Apple Music Live",
+      "trackName": "booman",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "booman (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/booman-apple-music-live/6848978890?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/booman-apple-music-live/6848978890?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6f/8a/8b/6f8a8bbb-110b-f3d6-5ffe-c0c16528704e/1968751155330126.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6f/8a/8b/6f8a8bbb-110b-f3d6-5ffe-c0c16528704e/1968751155330126.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6f/8a/8b/6f8a8bbb-110b-f3d6-5ffe-c0c16528704e/1968751155330126.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 40,
+      "trackNumber": 26,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "嘻哈/说唱",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

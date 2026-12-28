@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1546181214,
+      "collectionId": 6850182010,
+      "artistName": "单依纯",
+      "collectionName": "独白 - EP",
+      "collectionCensoredName": "独白 - EP",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E7%8B%AC%E7%99%BD-ep/6850182010?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/53/08a453a8-ffd6-266e-2531-0414b22e853c/196875121268.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/53/08a453a8-ffd6-266e-2531-0414b22e853c/196875121268.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 4,
+      "copyright": "℗ 2026 Shan Yichun studio x RCA Records China",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-20T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

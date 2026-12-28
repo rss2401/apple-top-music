@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 316265,
+      "trackId": 774656543,
+      "artistName": "Kelly Clarkson",
+      "trackName": "Silent Night (feat. Reba McEntire & Trisha Yearwood)",
+      "trackCensoredName": "Silent Night (feat. Reba McEntire & Trisha Yearwood)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/kelly-clarkson/316265?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/silent-night-feat-reba-mcentire-trisha-yearwood/774656543?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video125/v4/69/88/2e/69882e3c-b441-f95d-970a-a204a2fe1f62/mzvf_5888494954568676170.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/73/33/02/73330269-a762-49bf-762f-4f6219dfc5f7/8864443755350101VIC.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/73/33/02/73330269-a762-49bf-762f-4f6219dfc5f7/8864443755350101VIC.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/73/33/02/73330269-a762-49bf-762f-4f6219dfc5f7/8864443755350101VIC.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2013-12-12T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 260627,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 991663287,
+      "trackId": 1891292557,
+      "artistName": "アイナ・ジ・エンド",
+      "trackName": "革命道中 - On The Way",
+      "trackCensoredName": "革命道中 - On The Way",
+      "artistViewUrl": "https://music.apple.com/jp/artist/%E3%82%A2%E3%82%A4%E3%83%8A-%E3%82%B8-%E3%82%A8%E3%83%B3%E3%83%89/991663287?uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/music-video/%E9%9D%A9%E5%91%BD%E9%81%93%E4%B8%AD-on-the-way/1891292557?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/ff/a4/80/ffa48016-9f7a-d8b6-42a8-a80cd0f57d02/mzvf_10360280918875789395.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/17/2b/ee172b09-4ada-b2ab-e34d-b72e84f4abc5/Kakumei_retake.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/17/2b/ee172b09-4ada-b2ab-e34d-b72e84f4abc5/Kakumei_retake.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ee/17/2b/ee172b09-4ada-b2ab-e34d-b72e84f4abc5/Kakumei_retake.jpg/100x100bb.jpg",
+      "collectionPrice": 407,
+      "trackPrice": 407,
+      "releaseDate": "2025-07-03T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 218304,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

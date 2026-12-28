@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 68616,
+      "trackId": 1711894753,
+      "artistName": "Shaggy",
+      "trackName": "Holiday in Jamaica (feat. Ne-Yo & DING DONG)",
+      "trackCensoredName": "Holiday in Jamaica (feat. Ne-Yo & DING DONG)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/shaggy/68616?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/holiday-in-jamaica-feat-ne-yo-ding-dong/1711894753?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/c6/a7/14/c6a7140c-ec12-d3fe-421a-c46f959ffe67/mzvf_7376360694465844529.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/1d/f0/91/1df09192-8c93-062e-486b-e96e27338ab0/4050538660142_1920.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/1d/f0/91/1df09192-8c93-062e-486b-e96e27338ab0/4050538660142_1920.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/1d/f0/91/1df09192-8c93-062e-486b-e96e27338ab0/4050538660142_1920.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2020-11-20T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 183348,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Reggae"
+    }
+  ]
+}

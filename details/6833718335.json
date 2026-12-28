@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1092859,
+      "trackId": 6833718335,
+      "artistName": "Alanis Morissette",
+      "trackName": "To an Empath at Christmas Time",
+      "trackCensoredName": "To an Empath at Christmas Time",
+      "artistViewUrl": "https://music.apple.com/gb/artist/alanis-morissette/1092859?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/to-an-empath-at-christmas-time/6833718335?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/45/98/75/4598759b-ec28-bdd5-e96a-049832203b1a/mzvf_15769152037366360702.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/46/74/7a4674bc-7ec4-ea1f-6520-9e4d5eda113c/Jobf3134327-c395-4ac4-9d98-0807ff231183-253342976-PreviewImage_preview_image_237633_video_sdr-Time1794447914221.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/46/74/7a4674bc-7ec4-ea1f-6520-9e4d5eda113c/Jobf3134327-c395-4ac4-9d98-0807ff231183-253342976-PreviewImage_preview_image_237633_video_sdr-Time1794447914221.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/46/74/7a4674bc-7ec4-ea1f-6520-9e4d5eda113c/Jobf3134327-c395-4ac4-9d98-0807ff231183-253342976-PreviewImage_preview_image_237633_video_sdr-Time1794447914221.png/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2026-11-13T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 251755,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

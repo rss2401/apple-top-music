@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 343170,
+      "trackId": 1535184864,
+      "artistName": "Chuck Berry",
+      "trackName": "Run Rudolph Run",
+      "trackCensoredName": "Run Rudolph Run",
+      "artistViewUrl": "https://music.apple.com/gb/artist/chuck-berry/343170?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/run-rudolph-run/1535184864?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/09/18/1e/09181e12-efd0-f75a-9d07-b85293072447/mzvf_14047653408297214719.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/88/10/57/8810576a-cc5c-eb07-6583-bef41694db80/20UMGIM86351.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/88/10/57/8810576a-cc5c-eb07-6583-bef41694db80/20UMGIM86351.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/88/10/57/8810576a-cc5c-eb07-6583-bef41694db80/20UMGIM86351.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2020-10-16T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 177385,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

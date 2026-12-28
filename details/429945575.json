@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 894337,
+      "collectionId": 429945575,
+      "amgArtistId": 4909,
+      "artistName": "George Michael",
+      "collectionName": "Ladies & Gentlemen",
+      "collectionCensoredName": "Ladies & Gentlemen",
+      "artistViewUrl": "https://music.apple.com/gb/artist/george-michael/894337?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/ladies-gentlemen/429945575?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 29,
+      "copyright": "℗ This compilation (P) 2011 Sony Music Entertainment UK Limited",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "1998-11-09T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1413572916,
+      "collectionId": 6848977358,
+      "trackId": 6848978895,
+      "artistName": "Baby Keem",
+      "collectionName": "Apple Music Live",
+      "trackName": "Circus Circus Free$tyle",
+      "collectionCensoredName": "Apple Music Live",
+      "trackCensoredName": "Circus Circus Free$tyle (Apple Music Live)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/baby-keem/1413572916?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/music-video/circus-circus-free%24tyle-apple-music-live/6848978895?uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/music-video/circus-circus-free%24tyle-apple-music-live/6848978895?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bc/32/c8/bc32c80f-e4b8-1efd-9bd3-64576dd305d1/1968751155330128.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bc/32/c8/bc32c80f-e4b8-1efd-9bd3-64576dd305d1/1968751155330128.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bc/32/c8/bc32c80f-e4b8-1efd-9bd3-64576dd305d1/1968751155330128.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-18T08:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 40,
+      "trackNumber": 28,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "嘻哈/说唱",
+      "contentAdvisoryRating": "Explicit"
+    }
+  ]
+}

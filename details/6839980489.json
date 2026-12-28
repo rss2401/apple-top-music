@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1473262421,
+      "collectionId": 6839980487,
+      "trackId": 6839980489,
+      "artistName": "Sampagne",
+      "collectionName": "365 - Single",
+      "trackName": "365",
+      "collectionCensoredName": "365 - Single",
+      "trackCensoredName": "365",
+      "artistViewUrl": "https://music.apple.com/de/artist/sampagne/1473262421?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/365/6839980487?i=6839980489&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/365/6839980487?i=6839980489&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/c0/76/42c0762f-25f6-c2d9-8a4f-5aa9d234b477/mzaf_8148742371893140644.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-11-12T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 125359,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop",
+      "isStreamable": true
+    }
+  ]
+}

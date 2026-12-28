@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 799597,
+      "trackId": 1781527423,
+      "artistName": "Michael Bublé & Carly Pearce",
+      "trackName": "Maybe This Christmas",
+      "trackCensoredName": "Maybe This Christmas",
+      "artistViewUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/maybe-this-christmas/1781527423?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/fd/b3/a6/fdb3a6e8-e502-0a16-e98f-7fffc4e9f214/mzvf_355465907984320548.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bb/79/fb/bb79fb9f-8df7-67ed-acd6-d8fec1acb4f5/USREV2400611.sca1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bb/79/fb/bb79fb9f-8df7-67ed-acd6-d8fec1acb4f5/USREV2400611.sca1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/bb/79/fb/bb79fb9f-8df7-67ed-acd6-d8fec1acb4f5/USREV2400611.sca1.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2024-11-24T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 213312,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

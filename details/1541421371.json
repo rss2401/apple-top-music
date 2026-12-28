@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 16326345,
+      "trackId": 1541421371,
+      "artistName": "Darlene Love",
+      "trackName": "Christmas (Baby Please Come Home)",
+      "trackCensoredName": "Christmas (Baby Please Come Home)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/darlene-love/16326345?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/christmas-baby-please-come-home/1541421371?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/01/45/af/0145aff1-f513-fcd9-994c-c52923238a3a/8864487364790101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/01/45/af/0145aff1-f513-fcd9-994c-c52923238a3a/8864487364790101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/01/45/af/0145aff1-f513-fcd9-994c-c52923238a3a/8864487364790101.jpg/100x100bb.jpg",
+      "releaseDate": "2020-11-25T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas: R&B"
+    }
+  ]
+}

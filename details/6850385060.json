@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 152742627,
+      "collectionId": 6850385060,
+      "amgArtistId": 799751,
+      "artistName": "Sub Focus",
+      "collectionName": "Sub Culture 2026 (DJ Mix)",
+      "collectionCensoredName": "Sub Culture 2026 (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/sub-focus/152742627?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/sub-culture-2026-dj-mix/6850385060?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/b6/67/3fb66725-0de4-bb65-04df-34833450449c/841c5a3f-df75-4fe2-b828-086e2cfb4214.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/b6/67/3fb66725-0de4-bb65-04df-34833450449c/841c5a3f-df75-4fe2-b828-086e2cfb4214.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 28,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-12-25T08:00:00Z",
+      "primaryGenreName": "Jungle/Drum'n'bass"
+    }
+  ]
+}

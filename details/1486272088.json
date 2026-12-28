@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 171366,
+      "trackId": 1486272088,
+      "artistName": "Frank Sinatra",
+      "trackName": "Jingle Bells",
+      "trackCensoredName": "Jingle Bells",
+      "artistViewUrl": "https://music.apple.com/gb/artist/frank-sinatra/171366?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/jingle-bells/1486272088?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video123/v4/35/a1/61/35a16123-8b55-58dc-1f7a-78a8a5d4a5d8/mzvf_8011620222922980060.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7d/74/97/7d7497db-0004-e432-b0a0-ba996214d9df/19UMGIM91145.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7d/74/97/7d7497db-0004-e432-b0a0-ba996214d9df/19UMGIM91145.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/7d/74/97/7d7497db-0004-e432-b0a0-ba996214d9df/19UMGIM91145.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2019-11-06T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 125182,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Christmas"
+    }
+  ]
+}

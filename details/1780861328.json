@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 824434533,
+      "trackId": 1780861328,
+      "artistName": "Bleachers",
+      "trackName": "Merry Christmas, Please Don't Call",
+      "trackCensoredName": "Merry Christmas, Please Don't Call",
+      "artistViewUrl": "https://music.apple.com/gb/artist/bleachers/824434533?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/merry-christmas-please-dont-call/1780861328?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/97/ef/a4/97efa4e0-a1aa-d642-f4d8-ea1200c9493e/mzvf_15838799532694781311.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/df/b1/38dfb1fa-f40d-3838-ac33-f31d289f6c84/Job575ee11e-27af-4884-ab47-ef6ffa9e85b4-180121271-PreviewImage_preview_image_1500_video_sdr-Time1732134625411.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/df/b1/38dfb1fa-f40d-3838-ac33-f31d289f6c84/Job575ee11e-27af-4884-ab47-ef6ffa9e85b4-180121271-PreviewImage_preview_image_1500_video_sdr-Time1732134625411.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/38/df/b1/38dfb1fa-f40d-3838-ac33-f31d289f6c84/Job575ee11e-27af-4884-ab47-ef6ffa9e85b4-180121271-PreviewImage_preview_image_1500_video_sdr-Time1732134625411.png/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2024-11-28T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 199467,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Alternative"
+    }
+  ]
+}

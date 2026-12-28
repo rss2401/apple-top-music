@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1597714972,
+      "collectionId": 6844823008,
+      "artistName": "Patti蔡宥绮",
+      "collectionName": "始終年輕",
+      "collectionCensoredName": "始終年輕",
+      "artistViewUrl": "https://music.apple.com/cn/artist/patti%E8%94%A1%E5%AE%A5%E7%BB%AE/1597714972?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E5%A7%8B%E7%B5%82%E5%B9%B4%E8%BC%95/6844823008?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/67/3d/5e673d37-e73e-ecc1-e710-6cf9ef18938a/4710149728548_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/67/3d/5e673d37-e73e-ecc1-e710-6cf9ef18938a/4710149728548_cover.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 10,
+      "copyright": "℗ 2026 Rock Records Co., Ltd. & JFJ PRODUCTIONS CORP. LIMITED",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2026-12-25T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}
