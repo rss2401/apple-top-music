@@ -1,0 +1,821 @@
+{
+  "feed": {
+    "title": "Top-Playlists",
+    "id": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/playlists.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/playlists.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "de",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 12:57:48 +0000",
+    "results": [
+      {
+        "id": "pl.48935975f2ab4160a47b68c07ff358c3",
+        "name": "Silvester-Countdown",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/d8/70/43d87048-54a8-8994-379e-e28d5d04d7c4/cb440deb-9de0-4d30-a696-b8e05a66bbb2.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvester-countdown/pl.48935975f2ab4160a47b68c07ff358c3"
+      },
+      {
+        "id": "pl.61249db9e803437ca864fdad5a65a847",
+        "name": "Silvester Party Hits & Klassiker 2026 Throwback Classics",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/jY-zpkHIaETbj1Y11RnScA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvester-party-hits-klassiker-2026-throwback-classics/pl.61249db9e803437ca864fdad5a65a847"
+      },
+      {
+        "id": "pl.af4d982795c6472ea48579eb147cd726",
+        "name": "80er Hits Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/49/20/92/4920924a-bc44-f21a-cc29-c5fe17e831e1/f14c8283-6786-4f67-ba1b-4d7087cb5fd2.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/80er-hits-essentials/pl.af4d982795c6472ea48579eb147cd726"
+      },
+      {
+        "id": "pl.e594d6fcfc484e40974bb30c5a8755c7",
+        "name": "Silvester Party Hits 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/0zk_G6dNfGGapN0MEmGnAw/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvester-party-hits-2026/pl.e594d6fcfc484e40974bb30c5a8755c7"
+      },
+      {
+        "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
+        "name": "Silvester-Dinner-Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ef/aa/78/efaa78b0-13a0-0579-1b7e-ebd0693abe4b/3c2e3c8c-26a8-4123-a202-a499dba1715a.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvester-dinner-party/pl.aa7d95d6eb4f45d3879bd7ca1ea515ff"
+      },
+      {
+        "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+        "name": "Today's Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/dd/89/df/dd89dfa0-1c48-f559-ce7c-1a3ef4cc546f/a5951596-7d38-4d67-9206-f3dfac1d9395.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
+      },
+      {
+        "id": "pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2",
+        "name": "90er Hits Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e4/80/38/e480387f-b925-12ed-2b5a-6fe1f2862588/c0f92b08-b008-4b5e-a4f2-799bdf8922ab.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/90er-hits-essentials/pl.0d70b7c9be8e4e0b95ebbf5578aaf7a2"
+      },
+      {
+        "id": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+        "name": "Weihnachtshits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/weihnachtshits/pl.6ea68024aeae49ca9e81eaac6ef929cf"
+      },
+      {
+        "id": "pl.88bc653184544ac5a3c88b4e92f8199d",
+        "name": "Pure Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0a/8f/73/0a8f73fb-3f50-083d-fb31-2956888f72c7/U0MtTVMtQVVUK0RFVS1QdXJlX1BhcnR5LUFEQU1fSUQ9MTI5MDEyODk0OC5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/pure-party/pl.88bc653184544ac5a3c88b4e92f8199d"
+      },
+      {
+        "id": "pl.f0060687085844c1a67cbff9110c68bd",
+        "name": "Neue Deutsche Welle Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9a/d3/48/9ad3488a-06d1-434a-a3eb-b1f20427915f/24e4709d-1657-41bf-8089-1bd12243ef5f.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/neue-deutsche-welle-essentials/pl.f0060687085844c1a67cbff9110c68bd"
+      },
+      {
+        "id": "pl.39fafa0105d9450489c6f3f56dd490a5",
+        "name": "90er Silvester Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-S3-US-Std-Image-000002/v4/08/5a/78/085a7894-cfc2-c145-9862-ebbf9a7f8151/image/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/90er-silvester-party/pl.39fafa0105d9450489c6f3f56dd490a5"
+      },
+      {
+        "id": "pl.b477839538364c8db8f3950e13731ecc",
+        "name": "Party Starters",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/18/f1/49/18f14963-04bc-575b-58cd-5691a8b88b9a/U0MtTVMtV1ctUGFydHlfU3RhcnRlcnMtQURBTV9JRD0xMjA5ODMxMDA3LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/party-starters/pl.b477839538364c8db8f3950e13731ecc"
+      },
+      {
+        "id": "pl.7c2586ab6d1646099b5b0772bff86747",
+        "name": "Ballermann Hits 2026 | Malle Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/M5CVS3_1FpeQM71-Tk1Vzg/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/ballermann-hits-2026-malle-party/pl.7c2586ab6d1646099b5b0772bff86747"
+      },
+      {
+        "id": "pl.d398088b5b114e038297c05d152ba1e4",
+        "name": "Die besten Songs 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/40/e4/52/40e452bb-1e38-dfa4-d2fc-2705fb5691dd/a9f67a89-13f7-479a-a309-59f7c8baffcf.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/die-besten-songs-2026/pl.d398088b5b114e038297c05d152ba1e4"
+      },
+      {
+        "id": "pl.4e00049190354efcb44c5aa5979a0c4f",
+        "name": "Good Vibes Only",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d7/af/f1/d7aff16d-c5db-0820-cec6-619473be7f84/U0NHT09EIFZJQkVTTkwucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/good-vibes-only/pl.4e00049190354efcb44c5aa5979a0c4f"
+      },
+      {
+        "id": "pl.bd55c25265aa4de8b3fc3e0960751846",
+        "name": "Chill House",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/c6/af/9a/c6af9a03-1028-06f5-e3a3-ce4cde616d6b/U0MtTVMtV1ctQ2hpbGxfSG91c2UtQURBTV9JRD0xMDgzNjkzNjA5LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/chill-house/pl.bd55c25265aa4de8b3fc3e0960751846"
+      },
+      {
+        "id": "pl.7f08a5bbe32e414e9e2b7701c705ade5",
+        "name": "Schlager‑Hits: 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/00/55/b9/0055b9ff-8416-8e69-dab9-6127e3d7ae95/6b49131c-1331-40a0-832c-e6e32ecdf01a.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/schlager-hits-2026/pl.7f08a5bbe32e414e9e2b7701c705ade5"
+      },
+      {
+        "id": "pl.b0e04e25887741ea845e1d5c88397fd4",
+        "name": "Christmas Classics",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/7c/51/2a/7c512a2c-85dc-0b31-7c65-9661a4b1cf36/dfba94c8-75c8-42d9-ae23-31ddd13573fe.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/christmas-classics/pl.b0e04e25887741ea845e1d5c88397fd4"
+      },
+      {
+        "id": "pl.cb4d1c09a2df4230a78d0395fe1f8fde",
+        "name": "Piano Chill",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/47/7c/dc477c6f-9029-bd1c-8e89-87b04042a55b/U0MtTVMtV1ctUGlhbm9fQ2hpbGwtQURBTV9JRD0xMDcyODMxMzA0LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/piano-chill/pl.cb4d1c09a2df4230a78d0395fe1f8fde"
+      },
+      {
+        "id": "pl.4fe671d3bd994738ace5ae974daebc10",
+        "name": "Happy Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/44/c0/bc44c09a-3239-a82a-4d82-9b9cf7947bcb/U0MtTVMtV1ctSGFwcHlfSGl0cy1BREFNX0lEPTExMjQ1ODEzMTAucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/happy-hits/pl.4fe671d3bd994738ace5ae974daebc10"
+      },
+      {
+        "id": "pl.e50ccee7318043eaaf8e8e28a2a55114",
+        "name": "00er Hits Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/96/db/0f/96db0f38-6e3e-dde9-04c8-1fecdcd6c982/faed4460-6bb7-4a5b-af9e-376ce11cda1e.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/00er-hits-essentials/pl.e50ccee7318043eaaf8e8e28a2a55114"
+      },
+      {
+        "id": "pl.914196c8783d46a5ba46f38eda448a43",
+        "name": "HYPED",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/61/6e/18/616e1867-1950-bed3-8ab2-d7c610b5e791/ae551a19-1079-4922-80dd-93d060f76c50.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/hyped/pl.914196c8783d46a5ba46f38eda448a43"
+      },
+      {
+        "id": "pl.108399ca5f594fe0b16db7f2a535a49f",
+        "name": "Schlager Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/83/8e/09/838e09c9-f2b8-1fe1-2f41-5a5ecbe5d238/d89ece6f-4e4c-4ea8-a0a0-095455329897.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/schlager-essentials/pl.108399ca5f594fe0b16db7f2a535a49f"
+      },
+      {
+        "id": "pl.dcc30348803d4d2ab81642c87d933e90",
+        "name": "Jazz Soul Café",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cb/61/17/cb61171b-d0da-46ca-1a19-9616a661859d/U0MtTVMtV1ctSmF6el9Tb3VsX0NhZmVfLUFEQU1fSUQ9OTkxNDExMTM2LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/jazz-soul-caf%C3%A9/pl.dcc30348803d4d2ab81642c87d933e90"
+      },
+      {
+        "id": "pl.6a236667fbc046a49b48ea9cf4e8b639",
+        "name": "Dinner Party Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b0/ae/09/b0ae09c7-1415-ed98-ecfc-9051f946323b/ae4d8ced-66eb-4c71-bb97-6b9e210a659d.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/dinner-party-essentials/pl.6a236667fbc046a49b48ea9cf4e8b639"
+      },
+      {
+        "id": "pl.211ce63ed60a4f67af8e7a4328c89866",
+        "name": "Schlager-Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5f/00/72/5f0072a5-5f91-1373-7641-f83ce5f8a025/6cd0a3ad-bcb3-4781-8ef7-4bd623cb7a99.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/schlager-hits/pl.211ce63ed60a4f67af8e7a4328c89866"
+      },
+      {
+        "id": "pl.2efd34ba530f4cb1b779df9ad4a4d753",
+        "name": "BRAVO Hits Party 90er",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-037-Image000001/v4/5a/f1/21/5af121c5-f030-5f1e-2f7c-ad9e5bec7e3d/image/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/bravo-hits-party-90er/pl.2efd34ba530f4cb1b779df9ad4a4d753"
+      },
+      {
+        "id": "pl.3de89e62aa3340038e08fa325c3f3f01",
+        "name": "Viral Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/28/90/1b289039-e1da-acd3-0902-1f3491832202/d033c562-4216-40c1-bd5a-b823a5285f25.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/viral-hits/pl.3de89e62aa3340038e08fa325c3f3f01"
+      },
+      {
+        "id": "pl.2abd6cd4bf8f40e3a7cca0c5c76127d1",
+        "name": "Deutschrap 100",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/76/4f/f0/764ff069-5b5e-7af9-776a-599d176ed5f9/ecbb3fe0-5592-4c6b-9543-5914ded2f70a.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deutschrap-100/pl.2abd6cd4bf8f40e3a7cca0c5c76127d1"
+      },
+      {
+        "id": "pl.0d4bd76546e942d98bdfeedb5bad207d",
+        "name": "80er Silvester Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-S3-US-Std-Image-000001/v4/60/37/79/603779c1-365a-f87c-e6a9-6ecde31b9391/image/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/80er-silvester-party/pl.0d4bd76546e942d98bdfeedb5bad207d"
+      },
+      {
+        "id": "pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "name": "Eurodance Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a4/03/4b/a4034b33-f415-a085-601c-7f1e1a7f5ba4/b657fe9b-f9aa-4719-bc2b-9fb6a43cecb0.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7"
+      },
+      {
+        "id": "pl.46bf6d7a51aa48b6a27b37267d293f7f",
+        "name": "The Lounge",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/eb/4e/80/eb4e80d2-ee5d-211b-2663-c00243b1e149/U0MtTVMtV1ctVGhlX0xvdW5nZS1BREFNX0lEPTExMjQyMTIyODAucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/the-lounge/pl.46bf6d7a51aa48b6a27b37267d293f7f"
+      },
+      {
+        "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+        "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+      },
+      {
+        "id": "pl.7525e7e5e04f44269ce48ae05d39d209",
+        "name": "LoFi Sunday",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/a8/79/88/a8798897-8b4a-3bd1-b4ef-a1be8a36175d/d74a81a0-36b2-4b90-bbd8-bd1b0d851f71.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/lofi-sunday/pl.7525e7e5e04f44269ce48ae05d39d209"
+      },
+      {
+        "id": "pl.28397407efb24386ad02df00ddc70700",
+        "name": "Deep House 2027",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/kAmJk0hGFV5FfgBQOxJRng/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deep-house-2027/pl.28397407efb24386ad02df00ddc70700"
+      },
+      {
+        "id": "pl.6b1b5dfda067443481265436811002f1",
+        "name": "10er Hits Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/73/06/d6/7306d678-6674-0b27-1808-78850c5f9a56/4c71f702-5350-4d27-a203-6c03efe5df27.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/10er-hits-essentials/pl.6b1b5dfda067443481265436811002f1"
+      },
+      {
+        "id": "pl.f82cc7b59e854221973a767ebca401a7",
+        "name": "BRAVO Hits Party 2000er",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-037-Image000001/v4/4a/31/ed/4a31ed39-5851-c861-ac18-05ce0b8c6596/image/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/bravo-hits-party-2000er/pl.f82cc7b59e854221973a767ebca401a7"
+      },
+      {
+        "id": "pl.e38da4897365487198f7cbd7594ac23c",
+        "name": "TECHNO MIX 2026 | Techno Rave Remix",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/I9GScSzsnwJFn4yi7-IYAg/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/techno-mix-2026-techno-rave-remix/pl.e38da4897365487198f7cbd7594ac23c"
+      },
+      {
+        "id": "pl.8842025aab5a4ae9ad13bb3f5ee7516b",
+        "name": "Pop-Hits: 2000",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/94/4a/79/944a790c-66d2-721d-333f-da34957d6c09/21b6b75a-0f83-4763-8e16-03e2d63ef0a0.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/pop-hits-2000/pl.8842025aab5a4ae9ad13bb3f5ee7516b"
+      },
+      {
+        "id": "pl.c684d47c46924bcdbc4a065dd370a8d5",
+        "name": "80er Rock Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c9/7f/53/c97f53bb-4bc9-7251-f7a8-66634b270889/e3c5d190-ada5-431f-b8e8-66a480410945.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/80er-rock-essentials/pl.c684d47c46924bcdbc4a065dd370a8d5"
+      },
+      {
+        "id": "pl.1a6dc0df90434d6081cc8463b45f00d8",
+        "name": "Brown Noise",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/45/46/62/45466238-1fbb-e858-7f17-6cce70688758/c80eddd6-79dd-43f1-8b29-8064440dee28.png/100x25cc.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/brown-noise/pl.1a6dc0df90434d6081cc8463b45f00d8"
+      },
+      {
+        "id": "pl.f7bb7285a0ee443ba3608082d5d57d3f",
+        "name": "Wohnzimmerparty",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/74/dc/a7/74dca7d2-9ba9-cf64-629b-af8a09aaa094/U0MtTVMtREVVLUxpdmluZ19Sb29tX0RhbmNlX1BhcnR5LUFEQU1fSUQ9MTUwMzU3MDUzNC5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/wohnzimmerparty/pl.f7bb7285a0ee443ba3608082d5d57d3f"
+      },
+      {
+        "id": "pl.10fc76a3edc14e759deb60535854e339",
+        "name": "Gute Laune",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8a/da/4f/8ada4f14-1b1b-eb01-789e-a2d2043528ce/3c77927f-66b3-4de2-b5c0-ea83d2943b0f.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/gute-laune/pl.10fc76a3edc14e759deb60535854e339"
+      },
+      {
+        "id": "pl.27f88e5d6448461cae924a4a8d08ac52",
+        "name": "Today’s Hits: Best-of 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6e/cf/9c/6ecf9c16-8f6e-9b59-f01f-a108723b026f/fc6a0bc9-2302-4afd-9d48-40bf0a189d90.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/todays-hits-best-of-2026/pl.27f88e5d6448461cae924a4a8d08ac52"
+      },
+      {
+        "id": "pl.497c618698b145b187d8530a45e33f00",
+        "name": "80er & 90er | 80s Party Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Shu4Pz_6t6KLa5EBo4uMpA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/80er-90er-80s-party-hits/pl.497c618698b145b187d8530a45e33f00"
+      },
+      {
+        "id": "pl.02b98f9d97e54709be8272fc297636a4",
+        "name": "Dance Pop Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/85/36/76/8536760e-818a-655e-9d89-4930c2a7d46f/1d7ce116-2691-410a-bb1e-310a326db3b6.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/dance-pop-hits/pl.02b98f9d97e54709be8272fc297636a4"
+      },
+      {
+        "id": "pl.0bc7c2a86ae846849aa6853797d41328",
+        "name": "Ibiza House 2026 by Kontor",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/KDkau-kZksN52ag8eFMrow/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/ibiza-house-2026-by-kontor/pl.0bc7c2a86ae846849aa6853797d41328"
+      },
+      {
+        "id": "pl.e5afef10eb2544d0a38880fd8e2c9a27",
+        "name": "Pop-Hits: 2010",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/45/64/93/45649347-9b1e-aa33-9ea5-74d45a5e3c15/21c80383-5d49-4509-a518-a84f535cb4f5.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/pop-hits-2010/pl.e5afef10eb2544d0a38880fd8e2c9a27"
+      },
+      {
+        "id": "pl.acafd73ce54f4e7c931dc0ab555bfd5f",
+        "name": "Deutschpop (Deluxe)",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9b/95/c6/9b95c6e5-527c-e0d8-8a77-937ddcf2469b/c81264d5-f7c3-48dc-ae98-8004c340f463.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deutschpop-deluxe/pl.acafd73ce54f4e7c931dc0ab555bfd5f"
+      },
+      {
+        "id": "pl.a93b56ecacd949a8a8c5561b11ec3805",
+        "name": "Schlager Party 2026 | Alle Hits & Klassiker",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/CiNhoIo1tZBlSYxov2_Qgg/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/schlager-party-2026-alle-hits-klassiker/pl.a93b56ecacd949a8a8c5561b11ec3805"
+      },
+      {
+        "id": "pl.522581bf8c264bafa742e75df9772078",
+        "name": "Acoustic Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/61/f7/74/61f774a0-09a3-3958-66bf-bd8b5e916fbf/U0MtTVMtV1ctQWNvdXN0aWNfSGl0cy1BREFNX0lEPTExNjIwODg4MDkucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/acoustic-hits/pl.522581bf8c264bafa742e75df9772078"
+      },
+      {
+        "id": "pl.0517aeb362b74fdea181a8737986ce86",
+        "name": "Relaxed / Remixed",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/cf/2f/bd/cf2fbdb7-9dae-6d3a-9fdc-3a4c85345e93/U0MtTVMtV1ctUmVsYXhlZF9SZW1peGVkLUFEQU1fSUQ9OTkxNDEwOTIyLnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/relaxed-remixed/pl.0517aeb362b74fdea181a8737986ce86"
+      },
+      {
+        "id": "pl.3d3179789360417ab9c837d6c4755f3d",
+        "name": "Vorglühen: Schlager",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b2/76/36/b2763641-d6f6-e429-02db-03cee5951f8a/U0MtTVMtV1ctVm9yZ2x1X2hlbl9TY2hsYWdlci1BREFNX0lEPTk5MTQxMTExMi5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/vorgl%C3%BChen-schlager/pl.3d3179789360417ab9c837d6c4755f3d"
+      },
+      {
+        "id": "pl.674abcd261d04582b58d6388394cd047",
+        "name": "Hip-Hop/R&B Throwback",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f3/ff/37/f3ff3768-3089-ae2f-f5d1-c89599b84313/U0MtTVMtV1ctSGlwLUhvcF9SX0JfVGhyb3diYWNrLUFEQU1fSUQ9MTExMjk3MjQzMC5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/hip-hop-r-b-throwback/pl.674abcd261d04582b58d6388394cd047"
+      },
+      {
+        "id": "pl.d8848ee60b8b4b1680fcf3645242691c",
+        "name": "Morgenkaffee",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/b0/97/1c/b0971cd1-6116-d321-8005-c13eced5cc6b/71fe5893-c365-4fc6-ad54-bb3e1e67a066.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/morgenkaffee/pl.d8848ee60b8b4b1680fcf3645242691c"
+      },
+      {
+        "id": "pl.4efd73feeea64f7ab8d28a77998d1fbc",
+        "name": "Vorglühen: Rock",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/32/c3/19/32c3198d-a778-5986-48fe-f23702bcc93a/U0MtTVMtV1ctVm9yZ2x1X2hlbl9Sb2NrLUFEQU1fSUQ9OTg2MTUyMjE4LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/vorgl%C3%BChen-rock/pl.4efd73feeea64f7ab8d28a77998d1fbc"
+      },
+      {
+        "id": "pl.ad0ee1557e3e4feba314fd70f7982766",
+        "name": "Pure Workout",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/6d/56/85/6d5685d4-d8bd-d19a-5f8b-8226c1b384dd/f9dedde7-b559-40e4-b8fb-64ca89e2cbbd.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/pure-workout/pl.ad0ee1557e3e4feba314fd70f7982766"
+      },
+      {
+        "id": "pl.ae12fec18a8b471788ee5956ac67b95a",
+        "name": "Rock Classics",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/66/a0/b8/66a0b8cc-fbe8-a9b2-ae31-bbfd7668c7e6/U0MtTVMtV1ctUm9ja19DbGFzc2ljcy1BREFNX0lEPTE0Mzk4NDA5MzQucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/rock-classics/pl.ae12fec18a8b471788ee5956ac67b95a"
+      },
+      {
+        "id": "pl.b4e64491abae4afeb3bac7bb16d2da86",
+        "name": "Chill House 2027",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/odOfoCCLGWSFtY6JdnSB_w/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/chill-house-2027/pl.b4e64491abae4afeb3bac7bb16d2da86"
+      },
+      {
+        "id": "pl.6bf4415b83ce4f3789614ac4c3675740",
+        "name": "danceXL",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/11/d9/26/11d926d5-5dcd-bb64-af0f-42f59bdad757/f6f08e63-3e5c-43e2-8f59-939536e6c6d4.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740"
+      },
+      {
+        "id": "pl.2af2eb86663c449c9432816ddb273ba0",
+        "name": "Kinderdisco",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/b9/f4/60/b9f4608f-5cd4-c24d-d7a3-6a6e585e1eb0/1c4f9c23-9459-4e21-b7c4-92ba30f20f6c.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/kinderdisco/pl.2af2eb86663c449c9432816ddb273ba0"
+      },
+      {
+        "id": "pl.c96a981234f7435ab561de32a674e9c6",
+        "name": "Lounge (Bar & Café)",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/vnYwO_M1OKAMi9x4UmbU3g/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/lounge-bar-caf%C3%A9/pl.c96a981234f7435ab561de32a674e9c6"
+      },
+      {
+        "id": "pl.88cf86bb7a8f4b5d9feb7e393e5bbc73",
+        "name": "Disco Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7a/a5/f4/7aa5f4ae-ddf2-a327-d148-86ff7dc8fc94/c0c2cab9-931e-466d-9fbb-9e6146505570.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/disco-essentials/pl.88cf86bb7a8f4b5d9feb7e393e5bbc73"
+      },
+      {
+        "id": "pl.c11cc10bbcad44a8842f7d9567634647",
+        "name": "ABBA Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/100x100SC.FPESS05.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647"
+      },
+      {
+        "id": "pl.62dd8cae644a4e19ac12e50ab9c568e9",
+        "name": "Club Bangers 🪩 Party Throwback Hits",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/GFDOlAAQwLFAM6S3VF22yw/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/club-bangers-party-throwback-hits/pl.62dd8cae644a4e19ac12e50ab9c568e9"
+      },
+      {
+        "id": "pl.2e69eda9c8af461e8924dfebbcdf9794",
+        "name": "Jazz House",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/38/04/543804ee-a0d4-fa98-ff0b-1d2ca79daa4c/86c52429-5bfb-437f-9c86-e5df59fba985.png/100x25cc.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/jazz-house/pl.2e69eda9c8af461e8924dfebbcdf9794"
+      },
+      {
+        "id": "pl.e3efbb43ec894c6899232b0122f68e6a",
+        "name": "Silvesterfeier",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e6/71/a7e6719f-7d66-aa78-8ee0-5fc363a39a19/e53c8dcf-8411-4b77-a49a-f22053def164.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvesterfeier/pl.e3efbb43ec894c6899232b0122f68e6a"
+      },
+      {
+        "id": "pl.127c3f10ac684cc5a73c68f75604180e",
+        "name": "APRES SKI PARTY HITS 2027",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PcAw2NETlxmz6Cr97cSBPQ/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/apres-ski-party-hits-2027/pl.127c3f10ac684cc5a73c68f75604180e"
+      },
+      {
+        "id": "pl.64788b51063c47eabeb47e1953441e9e",
+        "name": "Today’s Country: Best-of 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/58/32/5d/58325d38-4f76-afd0-e7b6-c4798f7bb9c8/3167c5ab-801c-4e90-9135-6f9d57cde97f.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/todays-country-best-of-2026/pl.64788b51063c47eabeb47e1953441e9e"
+      },
+      {
+        "id": "pl.b5e8dbe8a706496496e1292466839207",
+        "name": "Acoustic Chill",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c5/51/38/c5513893-6092-3ab0-9a1d-e8e8001feeef/119b050f-feb9-472f-81ee-96fd6643fe9e.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/acoustic-chill/pl.b5e8dbe8a706496496e1292466839207"
+      },
+      {
+        "id": "pl.6db5f7b47286460e9928d09d9ac0be69",
+        "name": "Top-Hits Run",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a2/fd/7b/a2fd7bc6-05ef-47f9-7c29-81244c68881a/contsched.gaoyqjgq.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/top-hits-run/pl.6db5f7b47286460e9928d09d9ac0be69"
+      },
+      {
+        "id": "pl.55ed78b022fb48ea982c9bc5d0ac197d",
+        "name": "Deutschpop Deluxe: 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/83/9b/1b839bb1-1a92-7db4-0333-7a392bc08acb/b3e3bf21-20d0-4d19-8ffc-60b14541935f.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deutschpop-deluxe-2026/pl.55ed78b022fb48ea982c9bc5d0ac197d"
+      },
+      {
+        "id": "pl.6b9e0b740c9c48999b0c4679835716ab",
+        "name": "Hits Remixed",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/f3/2b/0a/f32b0a40-ddaf-bc44-debf-634b68171de4/abaef4a6-85c7-4a49-9dc7-c075d81e9608.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/hits-remixed/pl.6b9e0b740c9c48999b0c4679835716ab"
+      },
+      {
+        "id": "pl.99e8d19470de40d98e226ec241d6afc9",
+        "name": "Deep House",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/72/b3/dd72b312-7483-7060-7675-6de8c0b510ef/U0MtTVMtV1ctRGVlcF9Ib3VzZV9IYXZlbi1BZGFtX0lEPTE1MjMyNTA5MjYucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deep-house/pl.99e8d19470de40d98e226ec241d6afc9"
+      },
+      {
+        "id": "pl.f475b81eaf7546ffb8ffd20889f37032",
+        "name": "Michael Jackson Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/0f/c1/4a/0fc14ab9-c39f-2998-c322-eaa5150f4213/2227190d-5956-482e-9b74-8938608da2cf_ami-identity-4b367186a2afafa6edb19b6265cb8a50-2024-08-29T13-50-11.539Z_cropped.png/100x100SC.FPESS05.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/michael-jackson-essentials/pl.f475b81eaf7546ffb8ffd20889f37032"
+      },
+      {
+        "id": "pl.a1ca2d1f2c9d4fd9aa6220b22b9967f8",
+        "name": "LINKIN PARK Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/ba/91/04/ba91045f-f613-c7a2-e1da-3195779b40a0/ami-identity-640bb7a837fee9170cc487c37709e42e-2026-03-08T16-34-26.425Z_cropped.png/100x100SC.FPESS05.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/linkin-park-essentials/pl.a1ca2d1f2c9d4fd9aa6220b22b9967f8"
+      },
+      {
+        "id": "pl.f4409b830e284601a61d0775f2993883",
+        "name": "Silvester 2026: Soulection",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9d/3f/d5/9d3fd5d4-95ab-9e60-ae49-a715ffd38712/5934faea-2690-4802-be55-e276654fbc0f.png/100x25cc.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/silvester-2026-soulection/pl.f4409b830e284601a61d0775f2993883"
+      },
+      {
+        "id": "pl.63271312c084419891982eab46cc68ac",
+        "name": "Jazz Chill",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/90/48/90/90489014-9b8e-8f85-6c80-49bc69c5673c/U0MtTVMtV1ctSmF6el9DaGlsbC1BREFNX0lEPTExMjQ2NzgwMjMucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/jazz-chill/pl.63271312c084419891982eab46cc68ac"
+      },
+      {
+        "id": "pl.f54198ad42404535be13eabf3835fb22",
+        "name": "BEATstrumentals",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/9f/84/eb/9f84eb27-41eb-87e2-72fa-4cce2381884d/U0MtTVMtV1ctQkVBVHN0cnVtZW50YWxzLnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/beatstrumentals/pl.f54198ad42404535be13eabf3835fb22"
+      },
+      {
+        "id": "pl.1a7fd42205674dd282d106f533f4bea6",
+        "name": "Rock-Klassiker",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/aa/97/e4/aa97e4d9-7294-2b00-4285-1625c83497c6/56be3b39-6dfa-46b6-a45b-76a89d4ed6da.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/rock-klassiker/pl.1a7fd42205674dd282d106f533f4bea6"
+      },
+      {
+        "id": "pl.d69197f8058943f8a3bc0a96cca4cb72",
+        "name": "House Music 2025",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/iNAfY4Ea00YzWOF9lfbBlA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/house-music-2025/pl.d69197f8058943f8a3bc0a96cca4cb72"
+      },
+      {
+        "id": "pl.ccaa62620fe9487094ab84dee86cf150",
+        "name": "80er Schlager Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5b/24/6f/5b246f5c-8ed1-7157-cd8e-e1ee6c391120/ed0b6967-ce0f-44ac-8981-19c3693cf68f.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/80er-schlager-essentials/pl.ccaa62620fe9487094ab84dee86cf150"
+      },
+      {
+        "id": "pl.0b42b4ce31584d949e6a0603f3777e6e",
+        "name": "Coldplay Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/63/94/ac/6394acdd-a223-049c-e373-5a3597c3858e/9947797f-59c5-420d-9c1d-81be5a7b5889_ami-identity-627a3a5a7feb2fd65e55602f252c9aa8-2024-06-17T12-11-33.334Z_cropped.png/100x100SC.FPESS05.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/coldplay-essentials/pl.0b42b4ce31584d949e6a0603f3777e6e"
+      },
+      {
+        "id": "pl.5ee8333dbe944d9f9151e97d92d1ead9",
+        "name": "A-List Pop",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fa/80/07/fa800761-dd73-31dd-7e5f-272b6738d8f4/c775b7fc-beac-4f6d-8069-4bb643b635e5.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/a-list-pop/pl.5ee8333dbe944d9f9151e97d92d1ead9"
+      },
+      {
+        "id": "pl.c2ab8af2e9e74576b3bb45d62819d5cd",
+        "name": "Entspannende Klassik",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features116/v4/48/f5/fd/48f5fd9c-34db-169f-0587-a1cf17862129/6d32ff0c-0476-4267-8826-b1337f52880d.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/entspannende-klassik/pl.c2ab8af2e9e74576b3bb45d62819d5cd"
+      },
+      {
+        "id": "pl.0f29c223a14643da89ea07b7025c07fd",
+        "name": "Kindergartenspaß",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/bd/52/c9/bd52c98f-6f1f-0672-4c65-0532cdb60a4a/1de08b23-0759-4000-9a7e-5882ff800132.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/kindergartenspa%C3%9F/pl.0f29c223a14643da89ea07b7025c07fd"
+      },
+      {
+        "id": "pl.362466561d0e4e72a3401b6cf4954ae1",
+        "name": "Kinderlieder - Die Hits 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Pb7mJW4kn18ox3nLiK2H6g/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/kinderlieder-die-hits-2026/pl.362466561d0e4e72a3401b6cf4954ae1"
+      },
+      {
+        "id": "pl.eb761878939f4e4b9fd73573f2aae244",
+        "name": "Hits 2026 | Aktuelle Charts und die besten Songs 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/MiWTF_wPogZSi5_V8xhcUA/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/hits-2026-aktuelle-charts-und-die-besten-songs-2026/pl.eb761878939f4e4b9fd73573f2aae244"
+      },
+      {
+        "id": "pl.5c7a6dfe62c647849e9679dae0b6b560",
+        "name": "90er R&B Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1a/fc/d4/1afcd411-c07c-9577-086e-5017cad3f4c0/2297ed19-52eb-4103-8b5b-265b97194276.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/90er-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560"
+      },
+      {
+        "id": "pl.ff8a923eaa9f46af90a9636a73679985",
+        "name": "Deutschrap 100: 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0d/87/bd/0d87bdd1-b75b-3e57-3185-ecdde20cd4d6/bd3b0435-d43a-4c4b-ae74-686e8fe98c97.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/deutschrap-100-2026/pl.ff8a923eaa9f46af90a9636a73679985"
+      },
+      {
+        "id": "pl.d33b5bd820cf47ffb87889db225bd943",
+        "name": "Crooners und Cocktails",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8a/d4/0a/8ad40a34-75e5-b3a1-8455-fd2f418ea353/U0MtTVMtV1ctQ3Jvb25lcnNfYW5kX0NvY2t0YWlscy1BREFNX0lEPTE0NTc2MzE0OTAucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/crooners-und-cocktails/pl.d33b5bd820cf47ffb87889db225bd943"
+      },
+      {
+        "id": "pl.abe8ba42278f4ef490e3a9fc5ec8e8c5",
+        "name": "Rap Life",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f5/20/2a/f5202a32-fcdc-4f6a-bc03-a49806bed897/e02ae1ea-30ef-43a7-97e6-db4d26bbee56.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/rap-life/pl.abe8ba42278f4ef490e3a9fc5ec8e8c5"
+      },
+      {
+        "id": "pl.002491e4d4af40c086262e51c2ed510f",
+        "name": "Grand Theft Auto VI: The Official Playlist",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/93/d1/7e/93d17ec0-20b5-79e9-ecc3-fd48275a80ad/f8d4732b-5ff0-4bd2-8b05-53c5e92f6608.png/100x25cc.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/grand-theft-auto-vi-the-official-playlist/pl.002491e4d4af40c086262e51c2ed510f"
+      },
+      {
+        "id": "pl.2a0b1ea7704842f4b956e959067b8389",
+        "name": "Zeit für mich",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/0a/9a/e1/0a9ae10b-c36d-0ec8-e12b-a5453e457f2b/U0MtTVMtV1ctSW5fTXlfUm9vbS1BREFNX0lEPTExNDQ1NzA1MjkucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/zeit-f%C3%BCr-mich/pl.2a0b1ea7704842f4b956e959067b8389"
+      },
+      {
+        "id": "pl.cbefd5b0db0e4d9698da967311cb811c",
+        "name": "Smooth Jazz Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/95/11/17/95111794-3b6f-6f93-28af-8078648d8296/55b7ad0a-62e8-470a-bffa-710ffb662d01.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/smooth-jazz-essentials/pl.cbefd5b0db0e4d9698da967311cb811c"
+      },
+      {
+        "id": "pl.095674e8aa794e8bb39a175d0274f1d3",
+        "name": "A‑List Pop: 2026",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4a/3a/78/4a3a78fc-0d44-2ed8-c965-93f57b6d780f/baeeb606-6316-4fab-bd0a-edba23ab79eb.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/a-list-pop-2026/pl.095674e8aa794e8bb39a175d0274f1d3"
+      },
+      {
+        "id": "pl.463c885fdf8b4745881901cc4b912357",
+        "name": "All Day Dance Party",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/64/3b/a9/643ba9e2-5c89-c300-ab3a-83bd5ee6457c/U0MtTVMtV1ctQWxsX0RheV9EYW5jZV9QYXJ0eS1BREFNX0lEPTEwNzM3NjI1MzYucG5n.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/all-day-dance-party/pl.463c885fdf8b4745881901cc4b912357"
+      },
+      {
+        "id": "pl.f9545ab42a264337b3706c409d637d08",
+        "name": "Partyschlager Essentials",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/46/f1/3e/46f13e76-7a6b-bcc0-a920-6767fe920ed4/ca059745-665d-4448-9a87-ca182d43cc9a.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/partyschlager-essentials/pl.f9545ab42a264337b3706c409d637d08"
+      },
+      {
+        "id": "pl.20616d7fe4f34efaab168aee85358c59",
+        "name": "Neu in: Deutschrap",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features112/v4/de/4a/e7/de4ae7cd-3793-27fe-eac9-e4f49c4f98de/47162302-2ef0-4b27-9aef-3e1beef8926a.png/100x100SC.DN02.jpg?l=de-DE",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/neu-in-deutschrap/pl.20616d7fe4f34efaab168aee85358c59"
+      },
+      {
+        "id": "pl.bf7a3cbca49644d8a33f09c1285aef5c",
+        "name": "Lofi Girl - beats to relax/study to",
+        "kind": "playlists",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/_2CZ3wyeQ5U43evArQtOLQ/100x100bb.jpg",
+        "genres": [],
+        "url": "https://music.apple.com/de/playlist/lofi-girl-beats-to-relax-study-to/pl.bf7a3cbca49644d8a33f09c1285aef5c"
+      }
+    ]
+  }
+}

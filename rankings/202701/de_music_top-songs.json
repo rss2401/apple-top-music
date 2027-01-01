@@ -1,0 +1,2521 @@
+{
+  "feed": {
+    "title": "Top-Titel",
+    "id": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/songs.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/de/music/most-played/100/songs.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "de",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 12:57:47 +0000",
+    "results": [
+      {
+        "artistName": "The Killers",
+        "id": "1526194192",
+        "name": "Mr. Brightside",
+        "releaseDate": "2003-09-29",
+        "kind": "songs",
+        "artistId": "6483093",
+        "artistUrl": "https://music.apple.com/de/artist/the-killers/6483093",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/mr-brightside/1526194184?i=1526194192"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "6822497774",
+        "name": "Housewife",
+        "releaseDate": "2026-10-15",
+        "kind": "songs",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/de/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/housewife/6822497770?i=6822497774"
+      },
+      {
+        "artistName": "HUGEL, Imael Angel & Ultra Naté",
+        "id": "6769070199",
+        "name": "Movin' To The Sun",
+        "releaseDate": "2026-05-22",
+        "kind": "songs",
+        "artistId": "978839124",
+        "artistUrl": "https://music.apple.com/de/artist/hugel/978839124",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "7",
+            "name": "Electronic",
+            "url": "https://itunes.apple.com/de/genre/id7"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/movin-to-the-sun/6769069923?i=6769070199"
+      },
+      {
+        "artistName": "ADÉLA",
+        "id": "6792884101",
+        "name": "Ain't In LA",
+        "releaseDate": "2026-07-23",
+        "kind": "songs",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/de/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/aint-in-la/6792883860?i=6792884101"
+      },
+      {
+        "artistName": "Black Eyed Peas",
+        "id": "1440769310",
+        "name": "I Gotta Feeling",
+        "releaseDate": "2009-06-03",
+        "kind": "songs",
+        "artistId": "360391",
+        "artistUrl": "https://music.apple.com/de/artist/black-eyed-peas/360391",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/i-gotta-feeling/1440768902?i=1440769310"
+      },
+      {
+        "artistName": "Ashe",
+        "id": "6795697687",
+        "name": "Stop The Wedding!",
+        "releaseDate": "2026-08-07",
+        "kind": "songs",
+        "artistId": "1234718215",
+        "artistUrl": "https://music.apple.com/de/artist/ashe/1234718215",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/stop-the-wedding/6795697684?i=6795697687"
+      },
+      {
+        "artistName": "Alex Warren",
+        "id": "1793663645",
+        "name": "Ordinary",
+        "releaseDate": "2024-09-26",
+        "kind": "songs",
+        "artistId": "1572671688",
+        "artistUrl": "https://music.apple.com/de/artist/alex-warren/1572671688",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/78/fb/4678fb84-d19e-f11b-93ff-4dc17660bff8/075679619075.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/ordinary/1793663382?i=1793663645"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "1706381103",
+        "name": "greedy",
+        "releaseDate": "2023-09-15",
+        "kind": "songs",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/de/artist/tate-mcrae/1446365464",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/07/92/23079247-25be-3098-ef53-78e7d0fe7406/196871341653.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/greedy/1706381100?i=1706381103"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "1833328840",
+        "name": "The Fate of Ophelia",
+        "releaseDate": "2025-10-03",
+        "kind": "songs",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/de/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/46/e0/2d46e0bc-8ab9-85dd-4b56-ee6951351034/25UM1IM19577.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/the-fate-of-ophelia/1833328839?i=1833328840"
+      },
+      {
+        "artistName": "Coldplay",
+        "id": "1122773680",
+        "name": "Viva La Vida",
+        "releaseDate": "2008-05-25",
+        "kind": "songs",
+        "artistId": "471744",
+        "artistUrl": "https://music.apple.com/de/artist/coldplay/471744",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/viva-la-vida/1122773394?i=1122773680"
+      },
+      {
+        "artistName": "Journey",
+        "id": "169003415",
+        "name": "Don't Stop Believin' (2024 Remaster)",
+        "releaseDate": "1981-06-03",
+        "kind": "songs",
+        "artistId": "486597",
+        "artistUrl": "https://music.apple.com/de/artist/journey/486597",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/71/2d/61/712d617d-f4a4-5904-1b11-d4b4b45c47c5/828768588925.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/dont-stop-believin-2024-remaster/169003304?i=169003415"
+      },
+      {
+        "artistName": "Justin Bieber",
+        "id": "1440650961",
+        "name": "Beauty and a Beat (feat. Nicki Minaj)",
+        "releaseDate": "2012-06-15",
+        "kind": "songs",
+        "artistId": "320569549",
+        "artistUrl": "https://music.apple.com/de/artist/justin-bieber/320569549",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961"
+      },
+      {
+        "artistName": "OneRepublic",
+        "id": "1440862803",
+        "name": "Counting Stars",
+        "releaseDate": "2013-06-14",
+        "kind": "songs",
+        "artistId": "260414340",
+        "artistUrl": "https://music.apple.com/de/artist/onerepublic/260414340",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/eb/26/cbeb26a5-15fd-a9e7-0eff-5ee97e28e7c7/13UMGIM15044.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/counting-stars/1440862673?i=1440862803"
+      },
+      {
+        "artistName": "Jamie Miller",
+        "id": "6794168373",
+        "name": "Babydoll",
+        "releaseDate": "2026-08-07",
+        "kind": "songs",
+        "artistId": "381183610",
+        "artistUrl": "https://music.apple.com/de/artist/jamie-miller/381183610",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/babydoll/6794168372?i=6794168373"
+      },
+      {
+        "artistName": "Michael Jackson",
+        "id": "269573364",
+        "name": "Billie Jean",
+        "releaseDate": "1982-11-29",
+        "kind": "songs",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/de/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/billie-jean/269572838?i=269573364"
+      },
+      {
+        "artistName": "Macklemore & Ryan Lewis",
+        "id": "560097694",
+        "name": "Can't Hold Us (feat. Ray Dalton)",
+        "releaseDate": "2011-08-16",
+        "kind": "songs",
+        "artistId": "543948286",
+        "artistUrl": "https://music.apple.com/de/artist/macklemore-ryan-lewis/543948286",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/c1/b5/91c1b5cc-d4f1-da61-d3dc-2dd93e6b0a7d/707541525299.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/cant-hold-us-feat-ray-dalton/560097651?i=560097694"
+      },
+      {
+        "artistName": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+        "id": "6812477273",
+        "name": "Flower In A Hurricane",
+        "releaseDate": "2026-11-20",
+        "kind": "songs",
+        "artistId": "145072812",
+        "artistUrl": "https://music.apple.com/de/artist/justice/145072812",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/flower-in-a-hurricane/6812476961?i=6812477273"
+      },
+      {
+        "artistName": "Elton John",
+        "id": "1440912993",
+        "name": "I'm Still Standing",
+        "releaseDate": "1983-05-23",
+        "kind": "songs",
+        "artistId": "54657",
+        "artistUrl": "https://music.apple.com/de/artist/elton-john/54657",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/e5/b4/45e5b409-0564-a7a3-186c-1dc116c3ffb7/06UMGIM49712.rgb.jpg/100x99bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/im-still-standing/1440912988?i=1440912993"
+      },
+      {
+        "artistName": "Helene Fischer",
+        "id": "6824513842",
+        "name": "WAS HAST DU MIT MIR GEMACHT",
+        "releaseDate": "2026-12-03",
+        "kind": "songs",
+        "artistId": "120785706",
+        "artistUrl": "https://music.apple.com/de/artist/helene-fischer/120785706",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/06/cb/a206cbe6-dc24-51d8-cee1-595e1404e0c6/26UM1IM36082.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "50000066",
+            "name": "Schlager",
+            "url": "https://itunes.apple.com/de/genre/id50000066"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/was-hast-du-mit-mir-gemacht/6824513570?i=6824513842"
+      },
+      {
+        "artistName": "Sampagne",
+        "id": "6839980489",
+        "name": "365",
+        "releaseDate": "2026-11-12",
+        "kind": "songs",
+        "artistId": "1473262421",
+        "artistUrl": "https://music.apple.com/de/artist/sampagne/1473262421",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/365/6839980487?i=6839980489"
+      },
+      {
+        "artistName": "Shakira & Burna Boy",
+        "id": "6768469976",
+        "name": "Dai Dai",
+        "releaseDate": "2026-05-14",
+        "kind": "songs",
+        "artistId": "889327",
+        "artistUrl": "https://music.apple.com/de/artist/shakira/889327",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/49/8d/61498ded-f0dc-227d-cd1d-2051b5d9f195/196874328590.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/dai-dai/6768469975?i=6768469976"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "1810796703",
+        "name": "Just Keep Watching",
+        "releaseDate": "2025-05-29",
+        "kind": "songs",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/de/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/91/da/a691dac7-4cb7-82f5-0eda-e37b96f63f55/075679610720.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/just-keep-watching/1810796698?i=1810796703"
+      },
+      {
+        "artistName": "Rihanna",
+        "id": "1441154439",
+        "name": "Don't Stop The Music",
+        "releaseDate": "2007-05-31",
+        "kind": "songs",
+        "artistId": "63346553",
+        "artistUrl": "https://music.apple.com/de/artist/rihanna/63346553",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/dont-stop-the-music/1441154435?i=1441154439"
+      },
+      {
+        "artistName": "Natasha Bedingfield",
+        "id": "430514893",
+        "name": "Unwritten",
+        "releaseDate": "2004-09-06",
+        "kind": "songs",
+        "artistId": "17768486",
+        "artistUrl": "https://music.apple.com/de/artist/natasha-bedingfield/17768486",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/dd/1c/1bdd1cf6-c75e-e174-1fda-65d320a4e178/ticket.ejbavdpq.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/unwritten/430514888?i=430514893"
+      },
+      {
+        "artistName": "Jennifer Lopez",
+        "id": "1440622264",
+        "name": "On the Floor (feat. Pitbull)",
+        "releaseDate": "2011-02-08",
+        "kind": "songs",
+        "artistId": "463009",
+        "artistUrl": "https://music.apple.com/de/artist/jennifer-lopez/463009",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/9d/f6/9d9df66b-bdee-ce42-45bd-30ac44bc536b/11UMGIM10446.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/on-the-floor-feat-pitbull/1440622252?i=1440622264"
+      },
+      {
+        "artistName": "Finn Askew",
+        "id": "6831576247",
+        "name": "Music All Over Her Body",
+        "releaseDate": "2026-09-16",
+        "kind": "songs",
+        "artistId": "1292169978",
+        "artistUrl": "https://music.apple.com/de/artist/finn-askew/1292169978",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/59/e7/ce59e7d1-d300-a6ba-4b51-9c9c12f2bde9/5064089336592.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/music-all-over-her-body/6831576064?i=6831576247"
+      },
+      {
+        "artistName": "DJ Snake & Major Lazer",
+        "id": "981598397",
+        "name": "Lean On (feat. MØ)",
+        "releaseDate": "2015-03-02",
+        "kind": "songs",
+        "artistId": "125742557",
+        "artistUrl": "https://music.apple.com/de/artist/dj-snake/125742557",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/9b/1b/3b9b1b91-2936-f79e-210b-4d01f4fed3b2/5060421561226_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "7",
+            "name": "Electronic",
+            "url": "https://itunes.apple.com/de/genre/id7"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "24",
+            "name": "Reggae",
+            "url": "https://itunes.apple.com/de/genre/id24"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/lean-on-feat-m%C3%B8/981597734?i=981598397"
+      },
+      {
+        "artistName": "Zara Larsson",
+        "id": "1201058113",
+        "name": "Lush Life",
+        "releaseDate": "2017-03-17",
+        "kind": "songs",
+        "artistId": "570372593",
+        "artistUrl": "https://music.apple.com/de/artist/zara-larsson/570372593",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/1f/c1/0c1fc188-499a-eca1-a98d-58a88189db13/886446183473.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/lush-life/1201058048?i=1201058113"
+      },
+      {
+        "artistName": "Billie Eilish",
+        "id": "1739659142",
+        "name": "BIRDS OF A FEATHER",
+        "releaseDate": "2024-05-17",
+        "kind": "songs",
+        "artistId": "1065981054",
+        "artistUrl": "https://music.apple.com/de/artist/billie-eilish/1065981054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/birds-of-a-feather/1739659134?i=1739659142"
+      },
+      {
+        "artistName": "Ariana Grande",
+        "id": "6763656876",
+        "name": "hate that i made you love me",
+        "releaseDate": "2026-05-28",
+        "kind": "songs",
+        "artistId": "412778295",
+        "artistUrl": "https://music.apple.com/de/artist/ariana-grande/412778295",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/hate-that-i-made-you-love-me/1895420989?i=6763656876"
+      },
+      {
+        "artistName": "Akim4t4",
+        "id": "6841126240",
+        "name": "Y&Y (sag nochmal)",
+        "releaseDate": "2026-12-17",
+        "kind": "songs",
+        "artistId": "1717400167",
+        "artistUrl": "https://music.apple.com/de/artist/akim4t4/1717400167",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/69/c9/0469c9b2-1e5e-31aa-8696-66423a22aaa6/26UM1IM53808.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/y-y-sag-nochmal/6841126238?i=6841126240"
+      },
+      {
+        "artistName": "Oasis",
+        "id": "1525933490",
+        "name": "Wonderwall (Remastered)",
+        "releaseDate": "1995-10-02",
+        "kind": "songs",
+        "artistId": "512633",
+        "artistUrl": "https://music.apple.com/de/artist/oasis/512633",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/2e/cb/342ecb17-ef19-816a-4ce5-e60b9ceec161/5051961073164.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/wonderwall-remastered/1525933483?i=1525933490"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1488408568",
+        "name": "Blinding Lights",
+        "releaseDate": "2019-11-29",
+        "kind": "songs",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/de/artist/the-weeknd/479756766",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/6e/bf/a66ebf79-5008-8948-b352-a790fc87446b/19UM1IM04638.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/blinding-lights/1488408555?i=1488408568"
+      },
+      {
+        "artistName": "USHER",
+        "id": "386153478",
+        "name": "Yeah! (feat. Lil Jon & Ludacris)",
+        "releaseDate": "2004-01-10",
+        "kind": "songs",
+        "artistId": "15885",
+        "artistUrl": "https://music.apple.com/de/artist/usher/15885",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/yeah-feat-lil-jon-ludacris/386153476?i=386153478"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1889992113",
+        "name": "drop dead",
+        "releaseDate": "2026-04-16",
+        "kind": "songs",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/de/artist/olivia-rodrigo/979458609",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/drop-dead/1889992111?i=1889992113"
+      },
+      {
+        "artistName": "Ellie Goulding",
+        "id": "1440845808",
+        "name": "Love Me Like You Do",
+        "releaseDate": "2015-01-07",
+        "kind": "songs",
+        "artistId": "338264227",
+        "artistUrl": "https://music.apple.com/de/artist/ellie-goulding/338264227",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/7a/13/fd7a1394-5ce1-6da6-93ad-977533762a1f/15UMGIM00463.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "16",
+            "name": "Soundtracks",
+            "url": "https://itunes.apple.com/de/genre/id16"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/love-me-like-you-do/1440845197?i=1440845808"
+      },
+      {
+        "artistName": "David Guetta & Bebe Rexha",
+        "id": "1640751223",
+        "name": "I'm Good (Blue)",
+        "releaseDate": "2022-08-26",
+        "kind": "songs",
+        "artistId": "5557599",
+        "artistUrl": "https://music.apple.com/de/artist/david-guetta/5557599",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/10/07/f9/1007f9e3-9815-38a2-66ae-c1952b1688e9/5054197324338.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/im-good-blue/1640751219?i=1640751223"
+      },
+      {
+        "artistName": "Katy Perry",
+        "id": "716341216",
+        "name": "The One That Got Away",
+        "releaseDate": "2010-08-24",
+        "kind": "songs",
+        "artistId": "64387566",
+        "artistUrl": "https://music.apple.com/de/artist/katy-perry/64387566",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/3a/a3/cf3aa3ef-731b-6b77-1277-eaa9975ee27e/13UABIM57790.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/the-one-that-got-away/716340563?i=716341216"
+      },
+      {
+        "artistName": "Rihanna",
+        "id": "1441154437",
+        "name": "Umbrella (feat. JAŸ-Z)",
+        "releaseDate": "2007-03-29",
+        "kind": "songs",
+        "artistId": "63346553",
+        "artistUrl": "https://music.apple.com/de/artist/rihanna/63346553",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/umbrella-feat-ja%C3%BF-z/1441154435?i=1441154437"
+      },
+      {
+        "artistName": "Michael Jackson",
+        "id": "269573341",
+        "name": "Beat It",
+        "releaseDate": "1982-11-29",
+        "kind": "songs",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/de/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/beat-it/269572838?i=269573341"
+      },
+      {
+        "artistName": "Vicky Leandros",
+        "id": "1440923428",
+        "name": "Ich liebe das Leben",
+        "releaseDate": "1975-01-01",
+        "kind": "songs",
+        "artistId": "13073926",
+        "artistUrl": "https://music.apple.com/de/artist/vicky-leandros/13073926",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/f5/75/38f5753e-22e0-a17a-ab54-c42952ebd93d/00731454249324.rgb.jpg/100x99bb.jpg",
+        "genres": [
+          {
+            "genreId": "50000066",
+            "name": "Schlager",
+            "url": "https://itunes.apple.com/de/genre/id50000066"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "19",
+            "name": "Weltweit",
+            "url": "https://itunes.apple.com/de/genre/id19"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/ich-liebe-das-leben/1440923422?i=1440923428"
+      },
+      {
+        "artistName": "The Police",
+        "id": "1440674160",
+        "name": "Every Breath You Take (Remastered 2003)",
+        "releaseDate": "1983-05-30",
+        "kind": "songs",
+        "artistId": "93818",
+        "artistUrl": "https://music.apple.com/de/artist/the-police/93818",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/every-breath-you-take-remastered-2003/1440673959?i=1440674160"
+      },
+      {
+        "artistName": "Dua Lipa",
+        "id": "1537651675",
+        "name": "Levitating",
+        "releaseDate": "2020-03-27",
+        "kind": "songs",
+        "artistId": "1031397873",
+        "artistUrl": "https://music.apple.com/de/artist/dua-lipa/1031397873",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/66/f9/9966f925-4722-a08c-c7f0-64f2f92a43c8/20UMGIM01607.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/levitating/1537651455?i=1537651675"
+      },
+      {
+        "artistName": "KAROL G, Judeline & rusowsky",
+        "id": "6796864754",
+        "name": "BbY WOW",
+        "releaseDate": "2026-08-05",
+        "kind": "songs",
+        "artistId": "290814601",
+        "artistUrl": "https://music.apple.com/de/artist/karol-g/290814601",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "12",
+            "name": "Latin",
+            "url": "https://itunes.apple.com/de/genre/id12"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/bby-wow/6796864741?i=6796864754"
+      },
+      {
+        "artistName": "Lost Frequencies & Calum Scott",
+        "id": "1576395046",
+        "name": "Where Are You Now",
+        "releaseDate": "2021-08-18",
+        "kind": "songs",
+        "artistId": "877792512",
+        "artistUrl": "https://music.apple.com/de/artist/lost-frequencies/877792512",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/79/2a/25792aaa-fe16-c718-27fa-c3b1781780fb/886449449668.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/where-are-you-now/1576395044?i=1576395046"
+      },
+      {
+        "artistName": "LINKIN PARK",
+        "id": "590431785",
+        "name": "In the End",
+        "releaseDate": "2000-10-24",
+        "kind": "songs",
+        "artistId": "148662",
+        "artistUrl": "https://music.apple.com/de/artist/linkin-park/148662",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/in-the-end/590431776?i=590431785"
+      },
+      {
+        "artistName": "ABBA",
+        "id": "1422648513",
+        "name": "Dancing Queen",
+        "releaseDate": "1976-01-01",
+        "kind": "songs",
+        "artistId": "372976",
+        "artistUrl": "https://music.apple.com/de/artist/abba/372976",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/dancing-queen/1422648512?i=1422648513"
+      },
+      {
+        "artistName": "USHER",
+        "id": "923691611",
+        "name": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+        "releaseDate": "2010-07-12",
+        "kind": "songs",
+        "artistId": "15885",
+        "artistUrl": "https://music.apple.com/de/artist/usher/15885",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/2d/20742d10-aae0-7a0c-0509-e8f611be5787/884977705362.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/dj-got-us-fallin-in-love-feat-pitbull/923691585?i=923691611"
+      },
+      {
+        "artistName": "Carly Rae Jepsen",
+        "id": "1443468457",
+        "name": "Call Me Maybe",
+        "releaseDate": "2011-09-20",
+        "kind": "songs",
+        "artistId": "284363062",
+        "artistUrl": "https://music.apple.com/de/artist/carly-rae-jepsen/284363062",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/28/60/82/28608207-9b1e-958b-2fed-e3c07c6b279f/12UMGIM48508.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/call-me-maybe/1443468161?i=1443468457"
+      },
+      {
+        "artistName": "Alex Warren",
+        "id": "1879983789",
+        "name": "FEVER DREAM",
+        "releaseDate": "2026-06-05",
+        "kind": "songs",
+        "artistId": "1572671688",
+        "artistUrl": "https://music.apple.com/de/artist/alex-warren/1572671688",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/f7/65/bef765dc-cf56-c979-976e-2e133040793f/075679588937.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/fever-dream/1879983782?i=1879983789"
+      },
+      {
+        "artistName": "Pashanim",
+        "id": "6850137719",
+        "name": "liegen bleiben freestyle",
+        "releaseDate": "2026-12-28",
+        "kind": "songs",
+        "artistId": "1455932742",
+        "artistUrl": "https://music.apple.com/de/artist/pashanim/1455932742",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/liegen-bleiben-freestyle/6850137355?i=6850137719"
+      },
+      {
+        "artistName": "Shaboozey",
+        "id": "1737085899",
+        "name": "A Bar Song (Tipsy)",
+        "releaseDate": "2024-04-12",
+        "kind": "songs",
+        "artistId": "914125510",
+        "artistUrl": "https://music.apple.com/de/artist/shaboozey/914125510",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/b5/bc/97b5bca2-6238-2421-4f0d-1f7a39d5d9d4/197342550925_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/a-bar-song-tipsy/1737085577?i=1737085899"
+      },
+      {
+        "artistName": "Nelly Furtado",
+        "id": "1442463848",
+        "name": "Promiscuous (feat. Timbaland)",
+        "releaseDate": "2006-04-25",
+        "kind": "songs",
+        "artistId": "1260160",
+        "artistUrl": "https://music.apple.com/de/artist/nelly-furtado/1260160",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/promiscuous-feat-timbaland/1442463545?i=1442463848"
+      },
+      {
+        "artistName": "Adele",
+        "id": "403037877",
+        "name": "Rolling In the Deep",
+        "releaseDate": "2010-11-29",
+        "kind": "songs",
+        "artistId": "262836961",
+        "artistUrl": "https://music.apple.com/de/artist/adele/262836961",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/df/0a/f8df0ac9-ae76-9dae-86d3-4e913fc54fb1/634904152062.png/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "15",
+            "name": "R&B/Soul",
+            "url": "https://itunes.apple.com/de/genre/id15"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/rolling-in-the-deep/403037872?i=403037877"
+      },
+      {
+        "artistName": "Gracie Abrams",
+        "id": "1773474483",
+        "name": "That’s So True",
+        "releaseDate": "2024-10-18",
+        "kind": "songs",
+        "artistId": "1450554836",
+        "artistUrl": "https://music.apple.com/de/artist/gracie-abrams/1450554836",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/78/81/26788143-5e5f-0813-2480-ecf4280ef221/24UM1IM07082.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/thats-so-true/1773473685?i=1773474483"
+      },
+      {
+        "artistName": "DJ Snake",
+        "id": "1440867817",
+        "name": "Let Me Love You (feat. Justin Bieber)",
+        "releaseDate": "2016-08-05",
+        "kind": "songs",
+        "artistId": "125742557",
+        "artistUrl": "https://music.apple.com/de/artist/dj-snake/125742557",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/6d/64/386d64d2-c311-4ea5-0841-99658f6f7253/16UMGIM39232.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/let-me-love-you-feat-justin-bieber/1440867448?i=1440867817"
+      },
+      {
+        "artistName": "Wir sind Helden",
+        "id": "723380341",
+        "name": "Von hier an blind",
+        "releaseDate": "2005-01-01",
+        "kind": "songs",
+        "artistId": "15024435",
+        "artistUrl": "https://music.apple.com/de/artist/wir-sind-helden/15024435",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/66/fc/4a66fc5a-3230-84e8-e43d-e6d59cdf2714/13UACIM70246.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/von-hier-an-blind/723379901?i=723380341"
+      },
+      {
+        "artistName": "Rihanna",
+        "id": "1440895995",
+        "name": "S&M",
+        "releaseDate": "2010-01-01",
+        "kind": "songs",
+        "artistId": "63346553",
+        "artistUrl": "https://music.apple.com/de/artist/rihanna/63346553",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c6/b1/6c/c6b16cd1-5580-a214-8745-c4f6faa490d6/16UMGIM59220.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/s-m/1440895867?i=1440895995"
+      },
+      {
+        "artistName": "RAYE",
+        "id": "1838737598",
+        "name": "WHERE IS MY HUSBAND!",
+        "releaseDate": "2025-09-19",
+        "kind": "songs",
+        "artistId": "261686",
+        "artistUrl": "https://music.apple.com/de/artist/raye/261686",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/10/8a/69108a18-55ec-d774-a653-90b2242733db/199538765458.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/where-is-my-husband/1838737596?i=1838737598"
+      },
+      {
+        "artistName": "Toto",
+        "id": "185717604",
+        "name": "Africa",
+        "releaseDate": "1982-04-08",
+        "kind": "songs",
+        "artistId": "462614",
+        "artistUrl": "https://music.apple.com/de/artist/toto/462614",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/africa/185716551?i=185717604"
+      },
+      {
+        "artistName": "Miley Cyrus",
+        "id": "1702906535",
+        "name": "Flowers",
+        "releaseDate": "2023-01-12",
+        "kind": "songs",
+        "artistId": "137057909",
+        "artistUrl": "https://music.apple.com/de/artist/miley-cyrus/137057909",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/40/d8/c440d88a-2bcd-5d10-e814-e482271134f4/196871387361.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/flowers/1702906527?i=1702906535"
+      },
+      {
+        "artistName": "Teddy Swims",
+        "id": "1889361602",
+        "name": "Mr. Know It All",
+        "releaseDate": "2026-09-18",
+        "kind": "songs",
+        "artistId": "1462541757",
+        "artistUrl": "https://music.apple.com/de/artist/teddy-swims/1462541757",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/fb/0b/7efb0b1b-8e34-5bd0-99ee-eafc83b8d5c7/054391217349.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/mr-know-it-all/1889361601?i=1889361602"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "6814997425",
+        "name": "Patient Zero",
+        "releaseDate": "2026-09-24",
+        "kind": "songs",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/de/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/patient-zero/6814997249?i=6814997425"
+      },
+      {
+        "artistName": "Timbaland",
+        "id": "1440748894",
+        "name": "The Way I Are (feat. Keri Hilson & D.O.E.)",
+        "releaseDate": "2007-04-02",
+        "kind": "songs",
+        "artistId": "3342627",
+        "artistUrl": "https://music.apple.com/de/artist/timbaland/3342627",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/100x99bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/the-way-i-are-feat-keri-hilson-d-o-e/1440748593?i=1440748894"
+      },
+      {
+        "artistName": "KAMRAD",
+        "id": "1811331297",
+        "name": "Be Mine",
+        "releaseDate": "2025-04-28",
+        "kind": "songs",
+        "artistId": "1156469544",
+        "artistUrl": "https://music.apple.com/de/artist/kamrad/1156469544",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/2b/d4/882bd4b3-0315-f37b-ffbd-345f1c8eb011/4262517410079.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/be-mine/1811331296?i=1811331297"
+      },
+      {
+        "artistName": "Lady Gaga & Bruno Mars",
+        "id": "1762656732",
+        "name": "Die With A Smile",
+        "releaseDate": "2024-08-16",
+        "kind": "songs",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/de/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/ae/f2/11aef294-f57c-bab9-c9fc-529162984e62/24UMGIM85348.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/die-with-a-smile/1762656724?i=1762656732"
+      },
+      {
+        "artistName": "Ed Sheeran",
+        "id": "1193700923",
+        "name": "Shape of You",
+        "releaseDate": "2017-01-06",
+        "kind": "songs",
+        "artistId": "183313439",
+        "artistUrl": "https://music.apple.com/de/artist/ed-sheeran/183313439",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/03/4c/20034cdb-b2b1-74a7-2ec0-521ccf471bbd/190295851286.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "10",
+            "name": "Singer-Songwriter:innen",
+            "url": "https://itunes.apple.com/de/genre/id10"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/shape-of-you/1193700802?i=1193700923"
+      },
+      {
+        "artistName": "Katy Perry",
+        "id": "715853402",
+        "name": "Hot 'n' Cold",
+        "releaseDate": "2008-06-17",
+        "kind": "songs",
+        "artistId": "64387566",
+        "artistUrl": "https://music.apple.com/de/artist/katy-perry/64387566",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/ea/05/94ea0539-88ed-ac59-1b75-cd1aa36a3520/13UABIM50388.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/hot-n-cold/715853053?i=715853402"
+      },
+      {
+        "artistName": "Olivia Rodrigo",
+        "id": "1889992123",
+        "name": "the cure",
+        "releaseDate": "2026-05-22",
+        "kind": "songs",
+        "artistId": "979458609",
+        "artistUrl": "https://music.apple.com/de/artist/olivia-rodrigo/979458609",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/the-cure/1889992111?i=1889992123"
+      },
+      {
+        "artistName": "LACAZETTE & Juju",
+        "id": "6844284371",
+        "name": "HER",
+        "releaseDate": "2026-12-18",
+        "kind": "songs",
+        "artistId": "1745696072",
+        "artistUrl": "https://music.apple.com/de/artist/lacazette/1745696072",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/d8/70/34d870cc-0510-5c79-4e05-f97fa49f34a7/cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/her/6844284369?i=6844284371"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1476727864",
+        "name": "Poker Face",
+        "releaseDate": "2008-08-19",
+        "kind": "songs",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/de/artist/lady-gaga/277293880",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/poker-face/1476727669?i=1476727864"
+      },
+      {
+        "artistName": "Britney Spears",
+        "id": "273143820",
+        "name": "...Baby One More Time",
+        "releaseDate": "1998-09-29",
+        "kind": "songs",
+        "artistId": "217005",
+        "artistUrl": "https://music.apple.com/de/artist/britney-spears/217005",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/73/28/5173280b-9b5e-c5e4-d3f8-a2612d044543/888880423368.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/baby-one-more-time/273143723?i=273143820"
+      },
+      {
+        "artistName": "Bon Jovi",
+        "id": "1422955211",
+        "name": "Livin' On a Prayer",
+        "releaseDate": "1986-08-18",
+        "kind": "songs",
+        "artistId": "122782",
+        "artistUrl": "https://music.apple.com/de/artist/bon-jovi/122782",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/40/16/3e/40163e24-6985-b785-d4ea-cbae07d74812/06UMGIM05422.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "1153",
+            "name": "Metal",
+            "url": "https://itunes.apple.com/de/genre/id1153"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/livin-on-a-prayer/1422954626?i=1422955211"
+      },
+      {
+        "artistName": "Backstreet Boys",
+        "id": "533020725",
+        "name": "Everybody (Backstreet's Back) [Radio Edit]",
+        "releaseDate": "1997-06-30",
+        "kind": "songs",
+        "artistId": "217039",
+        "artistUrl": "https://music.apple.com/de/artist/backstreet-boys/217039",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ac/53/e6/ac53e697-0950-c70c-30eb-da54d8fad9f3/dj.zlkkztnc.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/everybody-backstreets-back-radio-edit/533020724?i=533020725"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1476727861",
+        "name": "Just Dance (feat. Colby O'Donis)",
+        "releaseDate": "2008-04-08",
+        "kind": "songs",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/de/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/just-dance-feat-colby-odonis/1476727669?i=1476727861"
+      },
+      {
+        "artistName": "sombr",
+        "id": "1786481197",
+        "name": "back to friends",
+        "releaseDate": "2024-12-27",
+        "kind": "songs",
+        "artistId": "1589842503",
+        "artistUrl": "https://music.apple.com/de/artist/sombr/1589842503",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d5/ad/5dd5ad1b-fabf-9218-77f0-3adbfd5328ac/054391237118.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/back-to-friends/1786481196?i=1786481197"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1440818663",
+        "name": "Paparazzi",
+        "releaseDate": "2008-08-19",
+        "kind": "songs",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/de/artist/lady-gaga/277293880",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/68/28/a66828c0-3fe3-5419-374d-ad98739f3166/08UMGIM13954.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/paparazzi/1440818588?i=1440818663"
+      },
+      {
+        "artistName": "Oimara",
+        "id": "1792241771",
+        "name": "Wackelkontakt",
+        "releaseDate": "2024-08-01",
+        "kind": "songs",
+        "artistId": "1386256018",
+        "artistUrl": "https://music.apple.com/de/artist/oimara/1386256018",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/27/62/cb276245-ecff-2d1b-384e-9e4e0af583c9/25UMGIM06426.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/wackelkontakt/1792241770?i=1792241771"
+      },
+      {
+        "artistName": "OutKast",
+        "id": "1774799818",
+        "name": "Hey Ya!",
+        "releaseDate": "2003-09-23",
+        "kind": "songs",
+        "artistId": "289550",
+        "artistUrl": "https://music.apple.com/de/artist/outkast/289550",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/ae/6a/71ae6a46-99a6-e9d8-d7f3-41c0f2df45c4/196872579123.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/hey-ya/1774798661?i=1774799818"
+      },
+      {
+        "artistName": "Roy Bianco & Die Abbrunzati Boys",
+        "id": "1594379970",
+        "name": "Bella Napoli",
+        "releaseDate": "2022-04-08",
+        "kind": "songs",
+        "artistId": "1501937719",
+        "artistUrl": "https://music.apple.com/de/artist/roy-bianco-die-abbrunzati-boys/1501937719",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/fd/0e/66fd0eef-7d0c-8bff-b079-e5319d41757e/21UM1IM27773.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/bella-napoli/1594379952?i=1594379970"
+      },
+      {
+        "artistName": "Nirvana",
+        "id": "1440783625",
+        "name": "Smells Like Teen Spirit",
+        "releaseDate": "1991-09-10",
+        "kind": "songs",
+        "artistId": "112018",
+        "artistUrl": "https://music.apple.com/de/artist/nirvana/112018",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/smells-like-teen-spirit/1440783617?i=1440783625"
+      },
+      {
+        "artistName": "Rihanna",
+        "id": "1443062143",
+        "name": "We Found Love (feat. Calvin Harris)",
+        "releaseDate": "2011-09-11",
+        "kind": "songs",
+        "artistId": "63346553",
+        "artistUrl": "https://music.apple.com/de/artist/rihanna/63346553",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/we-found-love-feat-calvin-harris/1443061797?i=1443062143"
+      },
+      {
+        "artistName": "Miley Cyrus",
+        "id": "1445007713",
+        "name": "Party In the U.S.A.",
+        "releaseDate": "2009-08-11",
+        "kind": "songs",
+        "artistId": "137057909",
+        "artistUrl": "https://music.apple.com/de/artist/miley-cyrus/137057909",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/29/3e/1f293e38-987a-9a77-d004-c866acebdac1/09BVMIM00838.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/party-in-the-u-s-a/1445007710?i=1445007713"
+      },
+      {
+        "artistName": "Temper City",
+        "id": "1877803360",
+        "name": "Self Aware",
+        "releaseDate": "2026-02-15",
+        "kind": "songs",
+        "artistId": "1872869285",
+        "artistUrl": "https://music.apple.com/de/artist/temper-city/1872869285",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/63/6e/ba636e4b-5c9a-e89c-87d3-1a9ab7773644/1084252.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/self-aware/1877803357?i=1877803360"
+      },
+      {
+        "artistName": "Harry Styles",
+        "id": "1615585008",
+        "name": "As It Was",
+        "releaseDate": "2022-03-31",
+        "kind": "songs",
+        "artistId": "471260289",
+        "artistUrl": "https://music.apple.com/de/artist/harry-styles/471260289",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/as-it-was/1615584999?i=1615585008"
+      },
+      {
+        "artistName": "Olivia Dean",
+        "id": "1817609509",
+        "name": "Man I Need",
+        "releaseDate": "2025-09-26",
+        "kind": "songs",
+        "artistId": "1487253329",
+        "artistUrl": "https://music.apple.com/de/artist/olivia-dean/1487253329",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/man-i-need/1817609404?i=1817609509"
+      },
+      {
+        "artistName": "Vance Joy",
+        "id": "1022164261",
+        "name": "Riptide",
+        "releaseDate": "2013-03-22",
+        "kind": "songs",
+        "artistId": "594135753",
+        "artistUrl": "https://music.apple.com/de/artist/vance-joy/594135753",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7a/1c/65/7a1c6571-34e9-bb77-32be-90c72ba003c0/075679920355.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/riptide/1022164257?i=1022164261"
+      },
+      {
+        "artistName": "Disco Lines & Tinashe",
+        "id": "1818761158",
+        "name": "No Broke Boys",
+        "releaseDate": "2025-06-06",
+        "kind": "songs",
+        "artistId": "1462793893",
+        "artistUrl": "https://music.apple.com/de/artist/disco-lines/1462793893",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/c9/d3/7ac9d3d9-519a-3e67-ff4b-77de2458e0b9/075679605375.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/no-broke-boys/1818761033?i=1818761158"
+      },
+      {
+        "artistName": "Ofenbach & Quarterhead",
+        "id": "1509338235",
+        "name": "Head Shoulders Knees & Toes (feat. Norma Jean Martine)",
+        "releaseDate": "2020-05-08",
+        "kind": "songs",
+        "artistId": "451785386",
+        "artistUrl": "https://music.apple.com/de/artist/ofenbach/451785386",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/d5/36/dad536e0-4851-fb69-1079-56516826fc34/190295222116.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "7",
+            "name": "Electronic",
+            "url": "https://itunes.apple.com/de/genre/id7"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/head-shoulders-knees-toes-feat-norma-jean-martine/1509338234?i=1509338235"
+      },
+      {
+        "artistName": "Marc Eggers, Aditotoro & Paul Frege",
+        "id": "1880096511",
+        "name": "Mon Amour",
+        "releaseDate": "2026-03-06",
+        "kind": "songs",
+        "artistId": "573569562",
+        "artistUrl": "https://music.apple.com/de/artist/marc-eggers/573569562",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/d2/c3/ead2c366-b58f-04e2-a0c3-90fb7c11d8bc/26UMGIM22843.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "50000066",
+            "name": "Schlager",
+            "url": "https://itunes.apple.com/de/genre/id50000066"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/mon-amour/1880096510?i=1880096511"
+      },
+      {
+        "artistName": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+        "id": "1820264150",
+        "name": "Golden",
+        "releaseDate": "2025-06-19",
+        "kind": "songs",
+        "artistId": "1478164763",
+        "artistUrl": "https://music.apple.com/de/artist/huntr-x/1478164763",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "51",
+            "name": "K-Pop",
+            "url": "https://itunes.apple.com/de/genre/id51"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/golden/1820264137?i=1820264150"
+      },
+      {
+        "artistName": "David Guetta",
+        "id": "726390516",
+        "name": "Titanium (feat. Sia)",
+        "releaseDate": "2011-08-08",
+        "kind": "songs",
+        "artistId": "5557599",
+        "artistUrl": "https://music.apple.com/de/artist/david-guetta/5557599",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f0/a4/2c/f0a42c10-829c-8b84-7ac2-271f45d4687e/dj.zykhivrk.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "7",
+            "name": "Electronic",
+            "url": "https://itunes.apple.com/de/genre/id7"
+          },
+          {
+            "genreId": "21",
+            "name": "Rock",
+            "url": "https://itunes.apple.com/de/genre/id21"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/titanium-feat-sia/726390068?i=726390516"
+      },
+      {
+        "artistName": "Rosa Linn",
+        "id": "1746247823",
+        "name": "SNAP",
+        "releaseDate": "2022-03-19",
+        "kind": "songs",
+        "artistId": "1580652660",
+        "artistUrl": "https://music.apple.com/de/artist/rosa-linn/1580652660",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/b6/5b/dbb65bfe-d7ba-fa7a-2939-8efe303f06c1/196589359971.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "20",
+            "name": "Alternative",
+            "url": "https://itunes.apple.com/de/genre/id20"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/snap/1746247819?i=1746247823"
+      },
+      {
+        "artistName": "Bebe Rexha & Faithless",
+        "id": "1878015314",
+        "name": "New Religion",
+        "releaseDate": "2026-03-06",
+        "kind": "songs",
+        "artistId": "466059563",
+        "artistUrl": "https://music.apple.com/de/artist/bebe-rexha/466059563",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/99/14/1d99143b-f5ce-6a98-2992-f91a050835e3/199316500523_cover.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/new-religion/1878015313?i=1878015314"
+      },
+      {
+        "artistName": "Sophie Ellis-Bextor",
+        "id": "1443920952",
+        "name": "Murder On The Dancefloor",
+        "releaseDate": "2001-09-03",
+        "kind": "songs",
+        "artistId": "13130691",
+        "artistUrl": "https://music.apple.com/de/artist/sophie-ellis-bextor/13130691",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e2/61/b5/e261b55f-f67e-bfb6-7436-6a0069569b42/06UMGIM30293.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/murder-on-the-dancefloor/1443920798?i=1443920952"
+      },
+      {
+        "artistName": "Pashanim",
+        "id": "6850137720",
+        "name": "chanel charmant",
+        "releaseDate": "2026-12-28",
+        "kind": "songs",
+        "artistId": "1455932742",
+        "artistUrl": "https://music.apple.com/de/artist/pashanim/1455932742",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "18",
+            "name": "Hip-Hop/Rap",
+            "url": "https://itunes.apple.com/de/genre/id18"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/chanel-charmant/6850137355?i=6850137720"
+      },
+      {
+        "artistName": "Ava Max",
+        "id": "1386719031",
+        "name": "Sweet but Psycho",
+        "releaseDate": "2018-08-17",
+        "kind": "songs",
+        "artistId": "1265164818",
+        "artistUrl": "https://music.apple.com/de/artist/ava-max/1265164818",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/82/96/33/829633d2-e11f-6f2b-3f33-d4e205ff15df/075679872401.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/sweet-but-psycho/1386719029?i=1386719031"
+      },
+      {
+        "artistName": "Britney Spears",
+        "id": "267954487",
+        "name": "Oops!…I Did It Again",
+        "releaseDate": "2000-04-11",
+        "kind": "songs",
+        "artistId": "217005",
+        "artistUrl": "https://music.apple.com/de/artist/britney-spears/217005",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          },
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/oops-i-did-it-again/267954486?i=267954487"
+      },
+      {
+        "artistName": "Calvin Harris, Dua Lipa",
+        "id": "1364709436",
+        "name": "One Kiss",
+        "releaseDate": "2018-04-06",
+        "kind": "songs",
+        "artistId": "201955086",
+        "artistUrl": "https://music.apple.com/de/artist/calvin-harris/201955086",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/2a/7b/912a7bdb-c2f6-b887-9392-49728fece0df/886447044360.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "17",
+            "name": "Dance",
+            "url": "https://itunes.apple.com/de/genre/id17"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/one-kiss/1364709432?i=1364709436"
+      },
+      {
+        "artistName": "Sabrina Carpenter",
+        "id": "1740212434",
+        "name": "Espresso",
+        "releaseDate": "2024-04-11",
+        "kind": "songs",
+        "artistId": "390647681",
+        "artistUrl": "https://music.apple.com/de/artist/sabrina-carpenter/390647681",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/64/8c/cb648cf7-e7bb-bd00-efe0-d744312c29a8/24UMGIM32304.rgb.jpg/100x100bb.jpg",
+        "genres": [
+          {
+            "genreId": "14",
+            "name": "Pop",
+            "url": "https://itunes.apple.com/de/genre/id14"
+          },
+          {
+            "genreId": "34",
+            "name": "Musik",
+            "url": "https://itunes.apple.com/de/genre/id34"
+          }
+        ],
+        "url": "https://music.apple.com/de/album/espresso/1740212432?i=1740212434"
+      }
+    ]
+  }
+}

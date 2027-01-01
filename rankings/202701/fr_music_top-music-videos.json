@@ -1,0 +1,1658 @@
+{
+  "feed": {
+    "title": "Classement des vidéos",
+    "id": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/music-videos.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/fr/music/most-played/100/music-videos.json"
+      }
+    ],
+    "copyright": "Copyright © 2027 Apple Inc. All rights reserved.",
+    "country": "fr",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Fri, 1 Jan 2027 12:57:48 +0000",
+    "results": [
+      {
+        "artistName": "Shakira",
+        "id": "376383425",
+        "name": "Waka Waka (This Time for Africa) [English Version] [The Official 2010 FIFA World Cup (TM) Song] [feat. Freshlyground]",
+        "releaseDate": "2010-06-04",
+        "kind": "music-videos",
+        "artistId": "889327",
+        "artistUrl": "https://music.apple.com/fr/artist/shakira/889327",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video/90/db/27/dj.svxjlvbh.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/waka-waka-this-time-for-africa-english-version-the/376383425"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849416631",
+        "name": "Makes Me Wanna (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/e1/a2/f3e1a236-ccd4-4be1-5f08-470e73fa7a74/NYE2027_THUMBMAIL_CH01_040022.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/makes-me-wanna-live-from-nye-2027-soulection/6849416631"
+      },
+      {
+        "artistName": "Mauvais Djo",
+        "id": "6817840336",
+        "name": "4",
+        "releaseDate": "2026-09-18",
+        "kind": "music-videos",
+        "artistId": "1590123413",
+        "artistUrl": "https://music.apple.com/fr/artist/mauvais-djo/1590123413",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/83/be/9383bef2-0c5d-001a-d650-3477b6f5735c/26UM1IM20941.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afrobeat"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/4/6817840336"
+      },
+      {
+        "artistName": "Shakira & Burna Boy",
+        "id": "1896817434",
+        "name": "Dai Dai",
+        "releaseDate": "2026-05-23",
+        "kind": "music-videos",
+        "artistId": "889327",
+        "artistUrl": "https://music.apple.com/fr/artist/shakira/889327",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/99/33/b4/9933b445-a7c9-017d-efb5-a37464cd68c3/1968743286060101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop en espagnol"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/dai-dai/1896817434"
+      },
+      {
+        "artistName": "SCH",
+        "id": "1445284008",
+        "name": "Morpheus",
+        "releaseDate": "2015-11-25",
+        "kind": "music-videos",
+        "artistId": "252981331",
+        "artistUrl": "https://music.apple.com/fr/artist/sch/252981331",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video7/v4/ee/8c/28/ee8c281d-e0fe-90cf-929c-4a1199a6bccd/15UMGIM72583_1_1.jpg/100x45mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/morpheus/1445284008"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "6837352006",
+        "name": "Hong Kong (feat. 王菲季候風)",
+        "releaseDate": "2026-11-20",
+        "kind": "music-videos",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/fr/artist/the-weeknd/479756766",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ff/30/9b/ff309b03-ff7e-0116-ed5e-4cb226c8bca0/26UM1IM42912.crop.jpg/100x67mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6837352006"
+      },
+      {
+        "artistName": "GIMS",
+        "id": "1051405666",
+        "name": "Sapés comme jamais (feat. Niska)",
+        "releaseDate": "2015-10-19",
+        "kind": "music-videos",
+        "artistId": "458659054",
+        "artistUrl": "https://music.apple.com/fr/artist/gims/458659054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/d5/42/3a/d5423a77-c3e1-4dc0-7186-d93f12bf1c4f/8864455053130101VIC.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/sap%C3%A9s-comme-jamais-feat-niska/1051405666"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849417356",
+        "name": "Hot Music (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6b/6a/4b/6b6a4bae-f187-3244-7fee-8a984b762b8e/NYE2027_THUMBMAIL_CH02_015708.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/hot-music-live-from-nye-2027-soulection/6849417356"
+      },
+      {
+        "artistName": "Los del Río",
+        "id": "1516523066",
+        "name": "Macarena (Bayside Boys Remix)",
+        "releaseDate": "2019-10-11",
+        "kind": "music-videos",
+        "artistId": "28170758",
+        "artistUrl": "https://music.apple.com/fr/artist/los-del-r%C3%ADo/28170758",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6f/37/24/6f37246e-5616-6ab6-51ea-78779505a2a4/8864479507390101.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/macarena-bayside-boys-remix/1516523066"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849417848",
+        "name": "Y All Stole Them Dances (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/87/42/4a/87424a9b-fe5c-28d2-c52d-59e87830ae24/NYE2027_THUMBMAIL_CH03_005511.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/y-all-stole-them-dances-live-from-nye-2027-soulection/6849417848"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831679",
+        "name": "Street",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/4a/15/1d/4a151da7-8cc3-51b6-394f-62924864e053/19UMGIM97322.crop.jpg/100x38mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/street/1549831679"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849418524",
+        "name": "Deep Inside (Mr. V SOLE Channel Remix) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/47/d9/6f47d9c2-d054-032e-b92c-b93ea86f66d6/NYE2027_THUMBMAIL_CH04_003412.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/deep-inside-mr-v-sole-channel-remix-live-from-nye-2027/6849418524"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831868",
+        "name": "Distant (feat. Ninho)",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/97/66/9d/97669d75-764a-00c9-d53d-9814fd4e3250/20UMGIM00734.crop.jpg/100x41mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/distant-feat-ninho/1549831868"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849418962",
+        "name": "Breakfast Club (Dennis Ferrer Morning Mix) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9d/f7/ea/9df7ea62-145e-75be-ec5d-9b665a11a64d/NYE2027_THUMBMAIL_CH05_000912.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/breakfast-club-dennis-ferrer-morning-mix-live-from/6849418962"
+      },
+      {
+        "artistName": "Luis Fonsi",
+        "id": "1444879986",
+        "name": "Despacito (feat. Daddy Yankee)",
+        "releaseDate": "2017-01-13",
+        "kind": "music-videos",
+        "artistId": "102834",
+        "artistUrl": "https://music.apple.com/fr/artist/luis-fonsi/102834",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video51/v4/16/48/46/164846c8-157f-251b-8b8a-5dfc678497a8/16UMGIM84713_1_1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop en espagnol"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/despacito-feat-daddy-yankee/1444879986"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "6823265158",
+        "name": "Housewife",
+        "releaseDate": "2026-10-15",
+        "kind": "music-videos",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/fr/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/62/87/94/62879474-c631-1382-da11-1f174bc5cd05/1968748401600101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/housewife/6823265158"
+      },
+      {
+        "artistName": "Gala",
+        "id": "1770554293",
+        "name": "Freed from Desire",
+        "releaseDate": "1996-08-09",
+        "kind": "music-videos",
+        "artistId": "1082893764",
+        "artistUrl": "https://music.apple.com/fr/artist/gala/1082893764",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/30/16/ae/3016aea9-b39f-f7e7-9ad7-cd040f20ee00/8056284755954_1_01.jpg/100x59mv.jpg",
+        "genres": [
+          {
+            "name": "Dance"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/freed-from-desire/1770554293"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831870",
+        "name": "Blanche (feat. Booba)",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/ca/da/cc/cadacc06-85a1-f95e-86d2-54f230fad5c8/20UMGIM16654.crop.jpg/100x41mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/blanche-feat-booba/1549831870"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849419326",
+        "name": "Funk It! (Beats) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/10/3a/7a103ac6-4084-a0b8-24a4-a95809706c83/NYE2027_THUMBMAIL_CH06_003809.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/funk-it-beats-live-from-nye-2027-soulection/6849419326"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831872",
+        "name": "Dragovic",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/08/84/22/088422cb-6028-4e37-f952-622e2be31224/20UMGIM31555.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/dragovic/1549831872"
+      },
+      {
+        "artistName": "Doja Cat",
+        "id": "1500333920",
+        "name": "Say So",
+        "releaseDate": "2020-02-27",
+        "kind": "music-videos",
+        "artistId": "830588310",
+        "artistUrl": "https://music.apple.com/fr/artist/doja-cat/830588310",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/5e/d1/13/5ed113a0-3e6e-d20d-c0d7-2f43ed5075d6/8864482642310101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/say-so/1500333920"
+      },
+      {
+        "artistName": "Tate McRae",
+        "id": "6825033954",
+        "name": "Housewife (Live from The Victoria's Secret Fashion Show 2026)",
+        "releaseDate": "2026-10-20",
+        "kind": "music-videos",
+        "artistId": "1446365464",
+        "artistUrl": "https://music.apple.com/fr/artist/tate-mcrae/1446365464",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/fb/f9/a0/fbf9a011-d4aa-e390-1ba2-00c2fe32b212/1968749092320101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/housewife-live-from-the-victorias-secret-fashion-show-2026/6825033954"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831873",
+        "name": "Dybala (feat. Jul)",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/53/5f/ea/535fea3f-5532-5e79-8def-181a60636a0f/20UMGIM50819.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/dybala-feat-jul/1549831873"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849426450",
+        "name": "Only If I had One more (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/18/9a/c4/189ac409-8590-ad30-52f3-ff538a17508e/NYE2027_THUMBMAIL_CH07_004301.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/only-if-i-had-one-more-live-from-nye-2027-soulection/6849426450"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1549831878",
+        "name": "Prioritaire (Lyric Video)",
+        "releaseDate": "2021-01-22",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/57/4a/b9/574ab9df-bb0d-7944-4961-cfde198a07cf/20UMGIM61078.crop.jpg/100x39mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/prioritaire-lyric-video/1549831878"
+      },
+      {
+        "artistName": "Kore & Werenoi",
+        "id": "1567489299",
+        "name": "Tucibi",
+        "releaseDate": "2021-05-14",
+        "kind": "music-videos",
+        "artistId": "19394415",
+        "artistUrl": "https://music.apple.com/fr/artist/kore/19394415",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/35/d4/92/35d49206-6a7f-9257-c9a1-9fb97113dcd3/8864492439450101.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/tucibi/1567489299"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849427086",
+        "name": "Hanky Panky (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/9c/d5/279cd56e-3a98-a03c-4f33-e97df1fd475f/NYE2027_THUMBMAIL_CH08_000422.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/hanky-panky-live-from-nye-2027-soulection/6849427086"
+      },
+      {
+        "artistName": "Tommy Lee Sparta & Trippie Redd",
+        "id": "1846180565",
+        "name": "Murderer",
+        "releaseDate": "2025-10-14",
+        "kind": "music-videos",
+        "artistId": "564794863",
+        "artistUrl": "https://music.apple.com/fr/artist/tommy-lee-sparta/564794863",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/09/94/8d099467-73c7-6e8b-cfe3-33f1202920c4/Job573a7dd5-15d9-477a-bccb-36473d6d7d1a-206033477-PreviewImage_preview_image_10000_video_sdr-Time1760471130857.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Modern Dancehall"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/murderer/1846180565"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849427509",
+        "name": "Bring in the Katz (DJ Spen Remix) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/7c/e7/707ce7db-ff61-9cbd-6c89-733eeb927ccb/NYE2027_THUMBMAIL_CH09_004823.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/bring-in-the-katz-dj-spen-remix-live-from-nye-2027-soulection/6849427509"
+      },
+      {
+        "artistName": "Maes",
+        "id": "1617793249",
+        "name": "Tmax 560",
+        "releaseDate": "2022-04-15",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/c2/a9/cc/c2a9cc7c-be60-0bcc-4886-9fc1d6dc2714/21UM1IM47757.crop.jpg/100x71mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/tmax-560/1617793249"
+      },
+      {
+        "artistName": "Jamie Miller",
+        "id": "6838828360",
+        "name": "Babydoll",
+        "releaseDate": "2026-11-25",
+        "kind": "music-videos",
+        "artistId": "381183610",
+        "artistUrl": "https://music.apple.com/fr/artist/jamie-miller/381183610",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/f5/3e/cb/f53ecb2c-a811-1c86-9127-050a27c1163a/26UM1IM46955.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/babydoll/6838828360"
+      },
+      {
+        "artistName": "Drake & Don Toliver",
+        "id": "6818210123",
+        "name": "Solar Eclipse",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f4/d3/ce/f4d3ced8-8095-a64e-3029-8de8fec09d3d/26UM1IM28173.crop.jpg/100x58mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/solar-eclipse/6818210123"
+      },
+      {
+        "artistName": "Jul, SCH & Naps",
+        "id": "1528535195",
+        "name": "Bande organisée",
+        "releaseDate": "2020-08-20",
+        "kind": "music-videos",
+        "artistId": "250647018",
+        "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/d6/8e/6d/d68e6dbe-33e8-2eae-1fb5-1f3eab800cd8/3616408221793_1_01.jpg/100x37mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/bande-organis%C3%A9e/1528535195"
+      },
+      {
+        "artistName": "USA for Africa",
+        "id": "1854502148",
+        "name": "We Are The World  [Enhanced Version] [feat. Al Jarreau, Anita Pointer, B. Midler, Billy Joel, Bob Dylan, Bob Geldof, Bruce Springsteen, Cyndi Lauper, Dan Aykroyd, Daryl Hall, Diana Ross, Dionne Warwick, Harry Belafonte, Huey Lewis and the News, Jackie Jackson, James Ingram, Jeffrey Osborne, John Oates, June Pointer, Kenny Loggins, Kenny Rogers, Kim Carnes, La Toya Jackson, Lindsey Buckingham, Lionel Richie, Marlon Jackson, Michael Jackson, Paul Simon, Randy Jackson, Ray Charles, Ruth Pointer, Sheila E., Smokey Robinson, Steve Perry, Stevie Wonder, Tito Jackson, Tina Turner, Waylon Jennings & Willie Nelson]",
+        "releaseDate": "2025-11-21",
+        "kind": "music-videos",
+        "artistId": "41737861",
+        "artistUrl": "https://music.apple.com/fr/artist/usa-for-africa/41737861",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f1/62/63/f16263b4-87d5-d792-9c00-038539e5f736/dj.ykaadsxi.jpg/100x76mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/we-are-the-world-enhanced-version-feat-al-jarreau/1854502148"
+      },
+      {
+        "artistName": "Michael Jackson",
+        "id": "273048822",
+        "name": "Thriller",
+        "releaseDate": "1983-12-02",
+        "kind": "music-videos",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/fr/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/cd/bd/9d/cdbd9d6e-0de3-c7e9-ef53-2bfe64c42705/dj.uwxtpbco.jpg/100x72mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/thriller/273048822"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849428270",
+        "name": "Chez C. Untitled (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a5/41/b9/a541b99e-2055-fd8c-24dc-53c28b4fe4da/NYE2027_THUMBMAIL_CH10_004117.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/chez-c-untitled-live-from-nye-2027-soulection/6849428270"
+      },
+      {
+        "artistName": "Maes & Zkr",
+        "id": "1617793255",
+        "name": "Kalenji",
+        "releaseDate": "2022-04-15",
+        "kind": "music-videos",
+        "artistId": "1363899746",
+        "artistUrl": "https://music.apple.com/fr/artist/maes/1363899746",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/d2/ed/e8/d2ede824-d9d0-b830-2cbe-8b31abf38073/21UM1IM57733.crop.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/kalenji/1617793255"
+      },
+      {
+        "artistName": "Israel Kamakawiwo'ole",
+        "id": "1586753023",
+        "name": "Over the Rainbow",
+        "releaseDate": "2021-09-20",
+        "kind": "music-videos",
+        "artistId": "4218340",
+        "artistUrl": "https://music.apple.com/fr/artist/israel-kamakawiwoole/4218340",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video125/v4/c1/99/e4/c199e403-8449-81c3-03b6-2823128493f8/761268591326_USMAC2100027.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musiques du monde"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/over-the-rainbow/1586753023"
+      },
+      {
+        "artistName": "Roddy Ricch",
+        "id": "1501821509",
+        "name": "The Box",
+        "releaseDate": "2020-03-05",
+        "kind": "music-videos",
+        "artistId": "1212442072",
+        "artistUrl": "https://music.apple.com/fr/artist/roddy-ricch/1212442072",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/29/a7/0e/29a70ed2-c1d7-e725-6b47-e16eb7f4f438/USATV2000283.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/the-box/1501821509"
+      },
+      {
+        "artistName": "Betsy & Мария Янковская",
+        "id": "1822269185",
+        "name": "Sigma Boy",
+        "releaseDate": "2025-06-23",
+        "kind": "music-videos",
+        "artistId": "1611240891",
+        "artistUrl": "https://music.apple.com/fr/artist/betsy/1611240891",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/a2/3c/39/a23c3988-d61b-a573-8632-786c758f36c7/Jobdb927639-7efa-413c-99a0-ea0847c4b474-195532959-PreviewImage_preview_image_21000_video_sdr-Time1750684433072.png/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/sigma-boy/1822269185"
+      },
+      {
+        "artistName": "ROSÉ & Bruno Mars",
+        "id": "1774570775",
+        "name": "APT.",
+        "releaseDate": "2024-10-18",
+        "kind": "music-videos",
+        "artistId": "1406242696",
+        "artistUrl": "https://music.apple.com/fr/artist/ros%C3%A9/1406242696",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/75/b1/1675b15b-501a-3b70-b599-45976fdc1975/USATV2404158.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/apt/1774570775"
+      },
+      {
+        "artistName": "Ninho",
+        "id": "6839287734",
+        "name": "OCÉAN DE PROBLÈMES",
+        "releaseDate": "2026-11-25",
+        "kind": "music-videos",
+        "artistId": "320366644",
+        "artistUrl": "https://music.apple.com/fr/artist/ninho/320366644",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/1e/1c/551e1c70-b8ed-c5b1-2f08-91a16eecda3e/FR1A92604159.sca1.jpg/100x70mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/oc%C3%A9an-de-probl%C3%A8mes/6839287734"
+      },
+      {
+        "artistName": "KAROL G & Nicki Minaj",
+        "id": "1486943565",
+        "name": "Tusa",
+        "releaseDate": "2019-11-07",
+        "kind": "music-videos",
+        "artistId": "290814601",
+        "artistUrl": "https://music.apple.com/fr/artist/karol-g/290814601",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/44/3f/0a/443f0aaa-81c3-3ad6-b901-d70e009bae88/19UMGIM93547.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musique latine"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/tusa/1486943565"
+      },
+      {
+        "artistName": "SDM",
+        "id": "1661144093",
+        "name": "Ragnar",
+        "releaseDate": "2022-11-30",
+        "kind": "music-videos",
+        "artistId": "455690468",
+        "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/69/aa/9e/69aa9e2c-6585-dc55-4a58-d713f3bf4a33/22UM1IM31097.crop.jpg/100x54mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/ragnar/1661144093"
+      },
+      {
+        "artistName": "Drake & Qendresa",
+        "id": "6818209994",
+        "name": "Slap The City",
+        "releaseDate": "2026-05-15",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/13/39/fe/1339fed8-0d66-8aea-9e03-66680022de29/26UMGIM64084.crop.jpg/100x73mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/slap-the-city/6818209994"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849429143",
+        "name": "Three Bags Full (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/three-bags-full-live-from-nye-2027-soulection/6849429143"
+      },
+      {
+        "artistName": "Bad Bunny",
+        "id": "1875787678",
+        "name": "Super Bowl LX Halftime Show",
+        "releaseDate": "2026-02-08",
+        "kind": "music-videos",
+        "artistId": "1126808565",
+        "artistUrl": "https://music.apple.com/fr/artist/bad-bunny/1126808565",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/67/3b/cb/673bcbc9-f0a5-68a4-7975-828653ad409e/8721465676747_NL8RL2610980.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musique latine"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/super-bowl-lx-halftime-show/1875787678"
+      },
+      {
+        "artistName": "Wes",
+        "id": "1538613594",
+        "name": "Alane",
+        "releaseDate": "2017-01-11",
+        "kind": "music-videos",
+        "artistId": "544426",
+        "artistUrl": "https://music.apple.com/fr/artist/wes/544426",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/55/22/74/55227411-985f-8cbc-a685-05e247a661b0/8864455362700101.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Musiques du monde"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/alane/1538613594"
+      },
+      {
+        "artistName": "SDM",
+        "id": "1661144103",
+        "name": "Cette année-là",
+        "releaseDate": "2022-11-30",
+        "kind": "music-videos",
+        "artistId": "455690468",
+        "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/86/c6/be/86c6be70-73c4-99cf-1749-c007c0955afe/22UM1IM39905.crop.jpg/100x70mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/cette-ann%C3%A9e-l%C3%A0/1661144103"
+      },
+      {
+        "artistName": "Aya Nakamura & La Rvfleuze",
+        "id": "1896447178",
+        "name": "Sexy Nana",
+        "releaseDate": "2026-05-07",
+        "kind": "music-videos",
+        "artistId": "1042004371",
+        "artistUrl": "https://music.apple.com/fr/artist/aya-nakamura/1042004371",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a9/de/c0/a9dec007-3531-cb23-27dc-d73415b0da7d/FR1A92601418.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/sexy-nana/1896447178"
+      },
+      {
+        "artistName": "HeyKids Comptine Pour Bébé",
+        "id": "1589932892",
+        "name": "La famille tortue",
+        "releaseDate": "2020-06-30",
+        "kind": "music-videos",
+        "artistId": "1502382056",
+        "artistUrl": "https://music.apple.com/fr/artist/heykids-comptine-pour-b%C3%A9b%C3%A9/1502382056",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/54/66/ca/5466ca80-f524-f93c-40a2-fe89ab2a98c3/8720205895882_US23A1540453.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musique pour enfants"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/la-famille-tortue/1589932892"
+      },
+      {
+        "artistName": "Ménélik",
+        "id": "1129298728",
+        "name": "Bye Bye",
+        "releaseDate": "2016-06-28",
+        "kind": "music-videos",
+        "artistId": "16738607",
+        "artistUrl": "https://music.apple.com/fr/artist/m%C3%A9n%C3%A9lik/16738607",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/05/8f/23/058f236b-c72e-aeba-d187-2c3c1764e48a/SonyBMG.1129298728.00000000000009666991.CROPPED.8864459838830101VIC.jpg/100x54mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/bye-bye/1129298728"
+      },
+      {
+        "artistName": "A2O & A2O LITE",
+        "id": "6823010734",
+        "name": "NEON",
+        "releaseDate": "2026-10-13",
+        "kind": "music-videos",
+        "artistId": "1794043761",
+        "artistUrl": "https://music.apple.com/fr/artist/a2o/1794043761",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d7/54/59/d7545916-d807-5d2f-cd74-df48791092dc/Jobcbee5db0-8b5c-4ba1-b95a-69f25de302ee-248935753-PreviewImage_preview_image_218300_video_sdr-Time1792039285081.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "K-pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/neon/6823010734"
+      },
+      {
+        "artistName": "Star Academy",
+        "id": "6837355258",
+        "name": "Dans un autre monde",
+        "releaseDate": "2026-11-20",
+        "kind": "music-videos",
+        "artistId": "15160985",
+        "artistUrl": "https://music.apple.com/fr/artist/star-academy/15160985",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/26/02/29/26022919-8b0d-9164-691d-cccd0893f757/1968749536620101.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop française"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/dans-un-autre-monde/6837355258"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1495409676",
+        "name": "Blinding Lights",
+        "releaseDate": "2020-01-21",
+        "kind": "music-videos",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/fr/artist/the-weeknd/479756766",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/100x52mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/blinding-lights/1495409676"
+      },
+      {
+        "artistName": "SDM",
+        "id": "1661144110",
+        "name": "Redescends (feat. Tiakola)",
+        "releaseDate": "2022-11-30",
+        "kind": "music-videos",
+        "artistId": "455690468",
+        "artistUrl": "https://music.apple.com/fr/artist/sdm/455690468",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/06/d1/22/06d122d2-3d0c-de52-65a6-204239f29866/22UMGIM77749.crop.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/redescends-feat-tiakola/1661144110"
+      },
+      {
+        "artistName": "ADÉLA",
+        "id": "6808781322",
+        "name": "Nicole Kidman",
+        "releaseDate": "2026-09-04",
+        "kind": "music-videos",
+        "artistId": "1765924916",
+        "artistUrl": "https://music.apple.com/fr/artist/ad%C3%A9la/1765924916",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3e/75/e0/3e75e09e-1afc-4b81-3547-f45afc9db3d3/26UM1IM12551.crop.jpg/100x60mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/nicole-kidman/6808781322"
+      },
+      {
+        "artistName": "Lagui",
+        "id": "6783386635",
+        "name": "Mandat de dépôt (feat. Jul)",
+        "releaseDate": "2026-06-18",
+        "kind": "music-videos",
+        "artistId": "1850450570",
+        "artistUrl": "https://music.apple.com/fr/artist/lagui/1850450570",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b5/dc/7f/b5dc7f98-2aaf-c073-4b26-dbbe830d8521/3618113150856_1_01.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/mandat-de-d%C3%A9p%C3%B4t-feat-jul/6783386635"
+      },
+      {
+        "artistName": "Lagui",
+        "id": "6820562672",
+        "name": "Dégun",
+        "releaseDate": "2026-10-07",
+        "kind": "music-videos",
+        "artistId": "1850450570",
+        "artistUrl": "https://music.apple.com/fr/artist/lagui/1850450570",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/47/1e/78/471e78a8-d1b1-de45-8c17-d0cfe67555e4/3618117464881_1_01.jpg/100x68mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/d%C3%A9gun/6820562672"
+      },
+      {
+        "artistName": "Master KG",
+        "id": "1536989470",
+        "name": "Jerusalema (feat. Nomcebo Zikode)",
+        "releaseDate": "2020-09-11",
+        "kind": "music-videos",
+        "artistId": "1400676576",
+        "artistUrl": "https://music.apple.com/fr/artist/master-kg/1400676576",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/e6/1c/82/e61c8220-5cfb-7fc3-5270-b2bebaeba78c/FRA042000530.sca1.jpg/100x43mv.jpg",
+        "genres": [
+          {
+            "name": "Dance"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/jerusalema-feat-nomcebo-zikode/1536989470"
+      },
+      {
+        "artistName": "RnBoi & Sandra Gomes",
+        "id": "6842243384",
+        "name": "Numbers avec RnBoi",
+        "releaseDate": "2026-12-03",
+        "kind": "music-videos",
+        "artistId": "1628384979",
+        "artistUrl": "https://music.apple.com/fr/artist/rnboi/1628384979",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/03/a5/94/03a594a6-abb1-31b9-cd27-41b17fcb0514/Numbers_RnBoi_THUMBNAIL.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/numbers-avec-rnboi/6842243384"
+      },
+      {
+        "artistName": "Michael Jackson",
+        "id": "405410806",
+        "name": "Smooth Criminal (Official Video)",
+        "releaseDate": "1988-10-13",
+        "kind": "music-videos",
+        "artistId": "32940",
+        "artistUrl": "https://music.apple.com/fr/artist/michael-jackson/32940",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/da/06/84/da068416-c5f1-336b-d117-239b3b6fcdf3/dj.arovkibn.jpg/100x72mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/smooth-criminal-official-video/405410806"
+      },
+      {
+        "artistName": "Drake",
+        "id": "6818210126",
+        "name": "Quebec",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fd/8a/7a/fd8a7af2-0097-6fc2-36db-917eb5d126cb/26UM1IM28172.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/quebec/6818210126"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849430251",
+        "name": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/havent-you-heard-fitzys-fully-charged-mix-live-from/6849430251"
+      },
+      {
+        "artistName": "Britney Spears",
+        "id": "276269931",
+        "name": "Toxic",
+        "releaseDate": "2004-01-13",
+        "kind": "music-videos",
+        "artistId": "217005",
+        "artistUrl": "https://music.apple.com/fr/artist/britney-spears/217005",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/toxic/276269931"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849429646",
+        "name": "Treptow (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/09/82/8709827a-8c05-7aca-0e04-8b1b9d65d565/NYE2027_THUMBMAIL_CH12_004817.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/treptow-live-from-nye-2027-soulection/6849429646"
+      },
+      {
+        "artistName": "Taylor Swift",
+        "id": "6816241368",
+        "name": "Patient Zero",
+        "releaseDate": "2026-09-28",
+        "kind": "music-videos",
+        "artistId": "159260351",
+        "artistUrl": "https://music.apple.com/fr/artist/taylor-swift/159260351",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/02/21/39/022139aa-083d-21c1-f0b9-cb7dc630dc98/26UM1IM22083.crop.jpg/100x52mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/patient-zero/6816241368"
+      },
+      {
+        "artistName": "Silentó",
+        "id": "1445002129",
+        "name": "Watch Me (Whip / Nae Nae)",
+        "releaseDate": "2015-06-25",
+        "kind": "music-videos",
+        "artistId": "950550278",
+        "artistUrl": "https://music.apple.com/fr/artist/silent%C3%B3/950550278",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video7/v4/5a/c6/f3/5ac6f3c9-efcc-c6fb-4d8f-74e37a685150/15UMGIM32302_1_1.jpg/100x47mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/watch-me-whip-nae-nae/1445002129"
+      },
+      {
+        "artistName": "Drake",
+        "id": "6818210116",
+        "name": "High Fives",
+        "releaseDate": "2026-05-18",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/14/d4/d0/14d4d022-8634-5b94-df2e-207b11c2fb22/26UMGIM64090.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/high-fives/6818210116"
+      },
+      {
+        "artistName": "Mous-K & Lagui",
+        "id": "6850687164",
+        "name": "Gandhi",
+        "releaseDate": "2026-12-18",
+        "kind": "music-videos",
+        "artistId": "1367223441",
+        "artistUrl": "https://music.apple.com/fr/artist/mous-k/1367223441",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/60/08/6f6008ae-852e-7101-07e1-e298c1d99f21/FR6P12602971.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/gandhi/6850687164"
+      },
+      {
+        "artistName": "Coolio & L.V.",
+        "id": "1359381232",
+        "name": "Gangsta's Paradise (feat. L.V.)",
+        "releaseDate": "1995-01-01",
+        "kind": "music-videos",
+        "artistId": "625207",
+        "artistUrl": "https://music.apple.com/fr/artist/coolio/625207",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video128/v4/ee/a0/88/eea08846-af78-2ec8-c243-c383acc0c139/USTB11700233.jpg/100x74mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/gangstas-paradise-feat-l-v/1359381232"
+      },
+      {
+        "artistName": "LUIZA & Bleu Soleil",
+        "id": "1817589252",
+        "name": "Soleil Bleu",
+        "releaseDate": "2025-05-21",
+        "kind": "music-videos",
+        "artistId": "1536211246",
+        "artistUrl": "https://music.apple.com/fr/artist/luiza/1536211246",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1e/78/f4/1e78f4fd-4884-f7de-d135-e453355d5869/dj.kggfutgb.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop française"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/soleil-bleu/1817589252"
+      },
+      {
+        "artistName": "OutKast",
+        "id": "326342850",
+        "name": "Hey Ya!",
+        "releaseDate": "2003-09-22",
+        "kind": "music-videos",
+        "artistId": "289550",
+        "artistUrl": "https://music.apple.com/fr/artist/outkast/289550",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/hey-ya/326342850"
+      },
+      {
+        "artistName": "Lady Gaga",
+        "id": "1500824304",
+        "name": "Stupid Love",
+        "releaseDate": "2020-02-28",
+        "kind": "music-videos",
+        "artistId": "277293880",
+        "artistUrl": "https://music.apple.com/fr/artist/lady-gaga/277293880",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e8/13/ae/e813ae53-d2be-0e03-826c-09286fcaab1e/20UMGIM14446.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/stupid-love/1500824304"
+      },
+      {
+        "artistName": "GIMS",
+        "id": "1841935785",
+        "name": "PARISIENNE (feat. La Mano 1.9)",
+        "releaseDate": "2025-09-25",
+        "kind": "music-videos",
+        "artistId": "458659054",
+        "artistUrl": "https://music.apple.com/fr/artist/gims/458659054",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/eb/b0/65/ebb065a9-295e-4877-cc98-13b3ce442345/dj.riapvxkr.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/parisienne-feat-la-mano-1-9/1841935785"
+      },
+      {
+        "artistName": "Tiakola & Theodora",
+        "id": "6848895112",
+        "name": "La Nocturne",
+        "releaseDate": "2026-12-12",
+        "kind": "music-videos",
+        "artistId": "1334731593",
+        "artistUrl": "https://music.apple.com/fr/artist/tiakola/1334731593",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d0/b9/0e/d0b90e33-0bf3-598f-eda9-d4e7453ea9e8/FR1A92604684.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/la-nocturne/6848895112"
+      },
+      {
+        "artistName": "Tones And I",
+        "id": "1486595793",
+        "name": "Dance Monkey",
+        "releaseDate": "2019-11-05",
+        "kind": "music-videos",
+        "artistId": "1488123516",
+        "artistUrl": "https://music.apple.com/fr/artist/tones-and-i/1488123516",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/99/4a/0f/994a0f46-9bd1-d273-4749-51cb34421715/USATV1903631.sca1.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Alternative"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/dance-monkey/1486595793"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849431368",
+        "name": "Someday (feat. Brian Tappert) [Brian Tappert Rework] [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/69/1d/07691dcc-0b15-b468-2674-6f6a68b15635/NYE2027_THUMBMAIL_CH14_011407.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/someday-feat-brian-tappert-brian-tappert-rework-live/6849431368"
+      },
+      {
+        "artistName": "Ronisia",
+        "id": "6818568931",
+        "name": "Cuenta (feat. Meryl & Shay)",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "1465303089",
+        "artistUrl": "https://music.apple.com/fr/artist/ronisia/1465303089",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ce/f8/16/cef81693-f6e9-faad-3334-5a5cf50f64f8/1968748425910101.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Afro pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/cuenta-feat-meryl-shay/6818568931"
+      },
+      {
+        "artistName": "TeddyBear",
+        "id": "6781694439",
+        "name": "Chaussures Roses",
+        "releaseDate": "2026-06-11",
+        "kind": "music-videos",
+        "artistId": "1880631993",
+        "artistUrl": "https://music.apple.com/fr/artist/teddybear/1880631993",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3f/0a/85/3f0a85cf-e971-cf0a-249b-527adcd7ebb3/3618112695389_1_01.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/chaussures-roses/6781694439"
+      },
+      {
+        "artistName": "The Weeknd",
+        "id": "1795692827",
+        "name": "Cry For Me",
+        "releaseDate": "2025-02-11",
+        "kind": "music-videos",
+        "artistId": "479756766",
+        "artistUrl": "https://music.apple.com/fr/artist/the-weeknd/479756766",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/37/a5/ca/37a5ca8c-101e-520c-4bd9-2842642c4267/25UMGIM10670.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/cry-for-me/1795692827"
+      },
+      {
+        "artistName": "Soprano",
+        "id": "1468931296",
+        "name": "Le Coach (feat. Vincenzo)",
+        "releaseDate": "2019-06-07",
+        "kind": "music-videos",
+        "artistId": "62797922",
+        "artistUrl": "https://music.apple.com/fr/artist/soprano/62797922",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/02/83/54/0283542e-bf84-2134-039e-6e47d0abbcc7/FRA041900260.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/le-coach-feat-vincenzo/1468931296"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849431933",
+        "name": "Forget (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/forget-live-from-nye-2027-soulection/6849431933"
+      },
+      {
+        "artistName": "Jok'air & Linema",
+        "id": "6818092530",
+        "name": "Nouméa",
+        "releaseDate": "2026-09-22",
+        "kind": "music-videos",
+        "artistId": "527379198",
+        "artistUrl": "https://music.apple.com/fr/artist/jokair/527379198",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/3d/b3/9b/3db39b26-d682-208e-44e7-811ba5a1fbe1/3618117183270_1_01.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/noum%C3%A9a/6818092530"
+      },
+      {
+        "artistName": "Drake & Yebba",
+        "id": "6818210130",
+        "name": "Cold Shoulder",
+        "releaseDate": "2026-10-02",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/dd/f5/d6/ddf5d6c1-3916-19a4-378e-41bd3058f778/26UM1IM28171.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/cold-shoulder/6818210130"
+      },
+      {
+        "artistName": "Tove Lo",
+        "id": "1444865081",
+        "name": "Stay High (feat. Hippie Sabotage) [Habits Remix]",
+        "releaseDate": "2014-01-01",
+        "kind": "music-videos",
+        "artistId": "570136838",
+        "artistUrl": "https://music.apple.com/fr/artist/tove-lo/570136838",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video3/v4/3d/e9/e4/3de9e449-1d57-63b9-8271-d89d0da56b5a/14UMGIM13141_1_1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/stay-high-feat-hippie-sabotage-habits-remix/1444865081"
+      },
+      {
+        "artistName": "HeyKids Comptine Pour Bébé",
+        "id": "1589933086",
+        "name": "Fais dodo bébé",
+        "releaseDate": "2021-07-20",
+        "kind": "music-videos",
+        "artistId": "1502382056",
+        "artistUrl": "https://music.apple.com/fr/artist/heykids-comptine-pour-b%C3%A9b%C3%A9/1502382056",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/1d/6a/67/1d6a673f-7b3b-2e5e-58c4-5b2ad06d9400/8720205895882_US23A1540449.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musique pour enfants"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/fais-dodo-be-be/1589933086"
+      },
+      {
+        "artistName": "Lagui",
+        "id": "6794377538",
+        "name": "Olivia Valere",
+        "releaseDate": "2026-07-23",
+        "kind": "music-videos",
+        "artistId": "1850450570",
+        "artistUrl": "https://music.apple.com/fr/artist/lagui/1850450570",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/54/90/a9/5490a953-5b09-3034-7415-47125fb0c326/3618114464716_1_01.jpg/100x68mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/olivia-valere/6794377538"
+      },
+      {
+        "artistName": "HeyKids Comptine Pour Bébé",
+        "id": "1589933098",
+        "name": "Le camion de pompier",
+        "releaseDate": "2021-10-29",
+        "kind": "music-videos",
+        "artistId": "1502382056",
+        "artistUrl": "https://music.apple.com/fr/artist/heykids-comptine-pour-b%C3%A9b%C3%A9/1502382056",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/9a/1a/3d/9a1a3da2-c670-0889-90f5-3d0013cad20c/8720205895882_US23A1540454.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Musique pour enfants"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/le-camion-de-pompier/1589933098"
+      },
+      {
+        "artistName": "Drake",
+        "id": "6818210118",
+        "name": "Gen 5",
+        "releaseDate": "2026-05-15",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/04/36/d6/0436d6c7-012a-3dbc-7248-a17e7ca53313/26UMGIM64088.crop.jpg/100x72mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/gen-5/6818210118"
+      },
+      {
+        "artistName": "Joe Kay",
+        "id": "6849409391",
+        "name": "London Summers (Icee Red & Lyric Le'son Remix) [Live from NYE 2027: Soulection]",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1561857659",
+        "artistUrl": "https://music.apple.com/fr/artist/joe-kay/1561857659",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/64/db/07/64db0704-5443-6af7-5107-01c5d3aa59c7/NYE2027_THUMBMAIL_CH18_012217.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Dance"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/london-summers-icee-red-lyric-leson-remix-live-from/6849409391"
+      },
+      {
+        "artistName": "Beyoncé & JAŸ-Z",
+        "id": "980687544",
+        "name": "Crazy in Love",
+        "releaseDate": "2003-05-18",
+        "kind": "music-videos",
+        "artistId": "1419227",
+        "artistUrl": "https://music.apple.com/fr/artist/beyonc%C3%A9/1419227",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/d7/a3/72/d7a37201-5a59-6052-92b7-8c455edba36c/dj.ptuscpkc.jpg/100x54mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/crazy-in-love/980687544"
+      },
+      {
+        "artistName": "Robin Schulz",
+        "id": "1495366633",
+        "name": "In Your Eyes (feat. Alida)",
+        "releaseDate": "2020-01-10",
+        "kind": "music-videos",
+        "artistId": "347433400",
+        "artistUrl": "https://music.apple.com/fr/artist/robin-schulz/347433400",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/d0/fe/13/d0fe13ef-3245-0f89-e502-795715639ca3/DEA621901342.sca1.jpg/100x42mv.jpg",
+        "genres": [
+          {
+            "name": "Dance"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/in-your-eyes-feat-alida/1495366633"
+      },
+      {
+        "artistName": "Angèle",
+        "id": "1459875562",
+        "name": "Balance ton quoi",
+        "releaseDate": "2019-04-15",
+        "kind": "music-videos",
+        "artistId": "1373339414",
+        "artistUrl": "https://music.apple.com/fr/artist/ang%C3%A8le/1373339414",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/1d/1f/1d/1d1f1d4d-8a01-6817-ba75-b208cc16d47d/00602577822766_00001.crop.jpg/100x50mv.jpg",
+        "genres": [
+          {
+            "name": "Pop française"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/balance-ton-quoi/1459875562"
+      },
+      {
+        "artistName": "Drake",
+        "id": "6818210117",
+        "name": "I’m Spent",
+        "releaseDate": "2026-09-19",
+        "kind": "music-videos",
+        "artistId": "271256",
+        "artistUrl": "https://music.apple.com/fr/artist/drake/271256",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f1/0d/69/f10d69a5-57d4-856e-9bfb-88ec624a5b05/26UM1IM20515.crop.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "R&B/Soul"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/im-spent/6818210117"
+      },
+      {
+        "artistName": "Beyoncé",
+        "id": "295784205",
+        "name": "Single Ladies (Put a Ring on It) [Video Version]",
+        "releaseDate": "2008-10-13",
+        "kind": "music-videos",
+        "artistId": "1419227",
+        "artistUrl": "https://music.apple.com/fr/artist/beyonc%C3%A9/1419227",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video4/v4/90/17/a3/9017a36b-57be-c793-7755-715f54b1e019/dj.rhoiycyk.jpg/100x53mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/single-ladies-put-a-ring-on-it-video-version/295784205"
+      },
+      {
+        "artistName": "Pharrell Williams",
+        "id": "793299815",
+        "name": "Happy (From \"Despicable Me 2\")",
+        "releaseDate": "2014-01-08",
+        "kind": "music-videos",
+        "artistId": "1361068",
+        "artistUrl": "https://music.apple.com/fr/artist/pharrell-williams/1361068",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video20/v4/b5/e5/de/b5e5de20-c631-1eca-cda6-308317932185/dj.nrzjmbii.jpg/100x38mv.jpg",
+        "genres": [
+          {
+            "name": "Pop"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/happy-from-despicable-me-2/793299815"
+      },
+      {
+        "artistName": "Tiakola & Jorja Smith",
+        "id": "6816239734",
+        "name": "Jet Lag",
+        "releaseDate": "2026-09-25",
+        "kind": "music-videos",
+        "artistId": "1334731593",
+        "artistUrl": "https://music.apple.com/fr/artist/tiakola/1334731593",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/61/2f/0a/612f0a8f-1247-9aa2-1b1d-8e202544b427/FR1A92603286.sca1.jpg/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Hip-hop/Rap"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/jet-lag/6816239734"
+      },
+      {
+        "artistName": "Tryo",
+        "id": "1538082391",
+        "name": "L'hymne de nos campagnes",
+        "releaseDate": "2006-10-11",
+        "kind": "music-videos",
+        "artistId": "14341479",
+        "artistUrl": "https://music.apple.com/fr/artist/tryo/14341479",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/4a/f4/974af450-17b1-fdf9-fe70-0c1981f3af7c/8888800561150101.jpg/100x75mv.jpg",
+        "genres": [
+          {
+            "name": "Pop française"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/lhymne-de-nos-campagnes/1538082391"
+      },
+      {
+        "artistName": "Anastazja",
+        "id": "6849432514",
+        "name": "Liquid Sunshine (Live from NYE 2027: Soulection)",
+        "releaseDate": "2026-12-31",
+        "kind": "music-videos",
+        "artistId": "1819546134",
+        "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4a/69/fe/4a69fe41-b780-6dfe-42aa-074204f6aa15/NYE2027_THUMBMAIL_CH16_002822.png/100x56mv.jpg",
+        "genres": [
+          {
+            "name": "Afro house"
+          }
+        ],
+        "url": "https://music.apple.com/fr/music-video/liquid-sunshine-live-from-nye-2027-soulection/6849432514"
+      }
+    ]
+  }
+}
