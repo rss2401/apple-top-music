@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202610",
@@ -49,6 +49,27 @@
       "mediaType": "music",
       "feed": "top-music-videos",
       "rank": 1,
+      "artistName": "Mauvais Djo",
+      "id": "6817840336",
+      "name": "4",
+      "releaseDate": "2026-09-18",
+      "kind": "music-videos",
+      "artistId": "1590123413",
+      "artistUrl": "https://music.apple.com/fr/artist/mauvais-djo/1590123413",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/93/83/be/9383bef2-0c5d-001a-d650-3477b6f5735c/26UM1IM20941.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afrobeat"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/4/6817840336"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 3,
       "artistName": "Mauvais Djo",
       "id": "6817840336",
       "name": "4",

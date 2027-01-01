@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 94,
+      "artistName": "Jul",
+      "id": "936726470",
+      "name": "Je trouve pas le sommeil",
+      "releaseDate": "2014-12-08",
+      "kind": "albums",
+      "artistId": "250647018",
+      "artistUrl": "https://music.apple.com/fr/artist/jul/250647018",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/e2/b0/f3/e2b0f3b5-de98-f9fb-367a-51afb94eecd0/3700187658304.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "50000064",
+          "name": "Variété française",
+          "url": "https://itunes.apple.com/fr/genre/id50000064"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/je-trouve-pas-le-sommeil/936726470"
+    }
+  ]
+}

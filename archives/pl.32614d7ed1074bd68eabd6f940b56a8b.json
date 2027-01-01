@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 39,
+      "id": "pl.32614d7ed1074bd68eabd6f940b56a8b",
+      "name": "NYE Party 2027 | 2026 Party Hits | New Years Eve",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/ZH6QrYhhKRpEeauHVYhKBA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/nye-party-2027-2026-party-hits-new-years-eve/pl.32614d7ed1074bd68eabd6f940b56a8b"
+    }
+  ]
+}

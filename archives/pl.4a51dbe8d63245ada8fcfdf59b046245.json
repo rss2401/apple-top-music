@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202610",
@@ -50,6 +50,19 @@
       "name": "Hits français",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/88/8e/94/888e94b0-a66f-1308-2086-51e0d6a08a4c/6af7af7d-b89d-4e1e-91d2-b760ed0875db.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/hits-fran%C3%A7ais/pl.4a51dbe8d63245ada8fcfdf59b046245"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 6,
+      "id": "pl.4a51dbe8d63245ada8fcfdf59b046245",
+      "name": "Hits français",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f1/f7/8c/f1f78c7b-7be0-3056-d164-a6a3dca503ae/95c3bb1e-1d60-4cbf-a600-7a568b223f43.png/100x100SC.DN02.jpg?l=fr-FR",
       "genres": [],
       "url": "https://music.apple.com/fr/playlist/hits-fran%C3%A7ais/pl.4a51dbe8d63245ada8fcfdf59b046245"
     }

@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 49,
+      "artistName": "Anastazja",
+      "id": "6849429646",
+      "name": "Treptow (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/09/82/8709827a-8c05-7aca-0e04-8b1b9d65d565/NYE2027_THUMBMAIL_CH12_004817.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/treptow-live-from-nye-2027-soulection/6849429646"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 66,
+      "artistName": "Anastazja",
+      "id": "6849429646",
+      "name": "Treptow (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/87/09/82/8709827a-8c05-7aca-0e04-8b1b9d65d565/NYE2027_THUMBMAIL_CH12_004817.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/treptow-live-from-nye-2027-soulection/6849429646"
+    }
+  ]
+}

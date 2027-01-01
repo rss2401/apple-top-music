@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 96,
+      "id": "pl.03b31134b0724094b7c0379dd2af3c9e",
+      "name": "Merengue Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d1/39/13/d1391313-f8e6-ef31-3ebe-ed61ee0a5284/86a30e3e-a1d6-4a61-9911-ab4050e02d08.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/merengue-essentials/pl.03b31134b0724094b7c0379dd2af3c9e"
+    }
+  ]
+}

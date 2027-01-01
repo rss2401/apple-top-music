@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 30,
+      "id": "pl.5dc06481226e47caa143a32c8192fb2b",
+      "name": "新年 運気UP！縁かつぎソング 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/IcL2ZXXoD-sUhLGP4f-OKg/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E6%96%B0%E5%B9%B4-%E9%81%8B%E6%B0%97up-%E7%B8%81%E3%81%8B%E3%81%A4%E3%81%8E%E3%82%BD%E3%83%B3%E3%82%B0-2027/pl.5dc06481226e47caa143a32c8192fb2b"
+    }
+  ]
+}

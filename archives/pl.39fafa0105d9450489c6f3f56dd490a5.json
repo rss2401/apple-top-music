@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 11,
+      "id": "pl.39fafa0105d9450489c6f3f56dd490a5",
+      "name": "90er Silvester Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-S3-US-Std-Image-000002/v4/08/5a/78/085a7894-cfc2-c145-9862-ebbf9a7f8151/image/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/90er-silvester-party/pl.39fafa0105d9450489c6f3f56dd490a5"
+    }
+  ]
+}

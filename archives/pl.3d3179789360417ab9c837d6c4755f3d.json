@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 53,
+      "id": "pl.3d3179789360417ab9c837d6c4755f3d",
+      "name": "Vorglühen: Schlager",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b2/76/36/b2763641-d6f6-e429-02db-03cee5951f8a/U0MtTVMtV1ctVm9yZ2x1X2hlbl9TY2hsYWdlci1BREFNX0lEPTk5MTQxMTExMi5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/vorgl%C3%BChen-schlager/pl.3d3179789360417ab9c837d6c4755f3d"
+    }
+  ]
+}

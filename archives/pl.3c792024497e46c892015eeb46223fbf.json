@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 1,
+      "id": "pl.3c792024497e46c892015eeb46223fbf",
+      "name": "Réveillon 2027 : La Playlist Soirée du Nouvel An",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/jWJ6Re4n3lsFVsS9UP_jMQ/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/r%C3%A9veillon-2027-la-playlist-soir%C3%A9e-du-nouvel-an/pl.3c792024497e46c892015eeb46223fbf"
+    }
+  ]
+}

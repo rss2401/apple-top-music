@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 97,
+      "artistName": "Olivia Dean",
+      "id": "6836969320",
+      "name": "Olivia Dean Returns to The BRIT School",
+      "releaseDate": "2026-11-20",
+      "kind": "music-videos",
+      "artistId": "1487253329",
+      "artistUrl": "https://music.apple.com/us/artist/olivia-dean/1487253329",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/d7/cc/4b/d7cc4b01-3631-3909-19e0-d1d3232be995/20261116_OliviaDeanBritSchool_HeroEdit_Thumbnail_1920x1080.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Alternative"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/olivia-dean-returns-to-the-brit-school/6836969320"
+    }
+  ]
+}

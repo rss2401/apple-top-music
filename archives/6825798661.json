@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 16,
+      "artistName": "Tiefschlafgeräusche",
+      "id": "6825798661",
+      "name": "Braunes Rauschen",
+      "releaseDate": "2021-10-19",
+      "kind": "albums",
+      "artistId": "6825798663",
+      "artistUrl": "https://music.apple.com/de/artist/tiefschlafger%C3%A4usche/6825798663",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/5d/de/b05dde67-9496-fea7-90a4-d4164f31785b/1573180.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/de/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/braunes-rauschen/6825798661"
+    }
+  ]
+}

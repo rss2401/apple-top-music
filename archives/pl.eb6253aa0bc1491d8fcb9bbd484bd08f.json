@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 17,
+      "id": "pl.eb6253aa0bc1491d8fcb9bbd484bd08f",
+      "name": "Nouvel An 2027 | Playlist fête, danse, ambiance soirée 🎆",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/2tG3FVxxuQbMtGLuti7tZA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/nouvel-an-2027-playlist-f%C3%AAte-danse-ambiance-soir%C3%A9e/pl.eb6253aa0bc1491d8fcb9bbd484bd08f"
+    }
+  ]
+}

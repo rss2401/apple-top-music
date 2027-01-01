@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 82,
+      "artistName": "ONE OK ROCK",
+      "id": "6848827923",
+      "name": "Fever (Special Live Performance Video)",
+      "releaseDate": "2026-12-01",
+      "kind": "music-videos",
+      "artistId": "252239625",
+      "artistUrl": "https://music.apple.com/jp/artist/one-ok-rock/252239625",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/dc/7c/79/dc7c798f-ea86-fbae-ce4d-4d0a4e454d75/USATV2612894.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "ロック"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/fever-special-live-performance-video/6848827923"
+    }
+  ]
+}

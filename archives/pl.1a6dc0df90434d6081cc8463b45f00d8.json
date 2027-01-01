@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 41,
+      "id": "pl.1a6dc0df90434d6081cc8463b45f00d8",
+      "name": "Brown Noise",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/45/46/62/45466238-1fbb-e858-7f17-6cce70688758/c80eddd6-79dd-43f1-8b29-8064440dee28.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/brown-noise/pl.1a6dc0df90434d6081cc8463b45f00d8"
+    }
+  ]
+}

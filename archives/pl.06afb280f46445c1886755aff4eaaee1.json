@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 48,
+      "id": "pl.06afb280f46445c1886755aff4eaaee1",
+      "name": "マカロニえんぴつ：New Year Starters 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f1/1e/7e/f11e7ec7-d292-10ae-5346-81cf9c079bb8/27a5027e-e9bc-4522-85b2-21ae9149d3bd.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%8B%E3%81%88%E3%82%93%E3%81%B4%E3%81%A4-new-year-starters-2027/pl.06afb280f46445c1886755aff4eaaee1"
+    }
+  ]
+}

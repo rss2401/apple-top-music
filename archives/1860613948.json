@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 62,
+      "artistName": "Wiener Philharmoniker & Yannick Nézet-Séguin",
+      "id": "1860613948",
+      "name": "Neujahrskonzert 2026 / New Year's Concert 2026 / Concert du Nouvel An 2026",
+      "releaseDate": "2026-01-09",
+      "kind": "albums",
+      "artistId": "2355964",
+      "artistUrl": "https://music.apple.com/de/artist/wiener-philharmoniker/2355964",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/55/68/6855680c-2778-59c2-b2da-2f3314cfab87/196873944555.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "5",
+          "name": "Klassik",
+          "url": "https://itunes.apple.com/de/genre/id5"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/neujahrskonzert-2026-new-years-concert-2026-concert/1860613948"
+    }
+  ]
+}

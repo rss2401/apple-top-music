@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 76,
+      "id": "pl.d2307080490841c19f2f4686be4ebee6",
+      "name": "NOW Party Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-S3-US-Std-Image-000002/v4/50/31/a9/5031a9c6-f2f3-e623-df06-62eb8909050d/image/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/now-party-hits/pl.d2307080490841c19f2f4686be4ebee6"
+    }
+  ]
+}

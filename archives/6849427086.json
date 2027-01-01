@@ -1,0 +1,68 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 22,
+      "artistName": "Anastazja",
+      "id": "6849427086",
+      "name": "Hanky Panky (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/9c/d5/279cd56e-3a98-a03c-4f33-e97df1fd475f/NYE2027_THUMBMAIL_CH08_000422.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/hanky-panky-live-from-nye-2027-soulection/6849427086"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 27,
+      "artistName": "Anastazja",
+      "id": "6849427086",
+      "name": "Hanky Panky (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/9c/d5/279cd56e-3a98-a03c-4f33-e97df1fd475f/NYE2027_THUMBMAIL_CH08_000422.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/hanky-panky-live-from-nye-2027-soulection/6849427086"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 79,
+      "artistName": "Anastazja",
+      "id": "6849427086",
+      "name": "Hanky Panky (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/gb/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/27/9c/d5/279cd56e-3a98-a03c-4f33-e97df1fd475f/NYE2027_THUMBMAIL_CH08_000422.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/hanky-panky-live-from-nye-2027-soulection/6849427086"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,27 @@
       "mediaType": "music",
       "feed": "top-music-videos",
       "rank": 52,
+      "artistName": "Helene Fischer",
+      "id": "6850717896",
+      "name": "WAS HAST DU MIT MIR GEMACHT (Live beim The Voice Of Germany Halbfinale 2026)",
+      "releaseDate": "2026-12-22",
+      "kind": "music-videos",
+      "artistId": "120785706",
+      "artistUrl": "https://music.apple.com/de/artist/helene-fischer/120785706",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c7/44/67/c7446705-8360-ab52-5d79-dbaacdffb574/26UM1IM55519.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Schlager"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/was-hast-du-mit-mir-gemacht-live-beim-the-voice/6850717896"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 87,
       "artistName": "Helene Fischer",
       "id": "6850717896",
       "name": "WAS HAST DU MIT MIR GEMACHT (Live beim The Voice Of Germany Halbfinale 2026)",

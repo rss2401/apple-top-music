@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 45,
+      "artistName": "Lost Frequencies & Calum Scott",
+      "id": "1576395046",
+      "name": "Where Are You Now",
+      "releaseDate": "2021-08-18",
+      "kind": "songs",
+      "artistId": "877792512",
+      "artistUrl": "https://music.apple.com/de/artist/lost-frequencies/877792512",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/79/2a/25792aaa-fe16-c718-27fa-c3b1781780fb/886449449668.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/where-are-you-now/1576395044?i=1576395046"
+    }
+  ]
+}

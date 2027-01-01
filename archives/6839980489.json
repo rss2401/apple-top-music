@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,34 @@
       "mediaType": "music",
       "feed": "top-songs",
       "rank": 17,
+      "artistName": "Sampagne",
+      "id": "6839980489",
+      "name": "365",
+      "releaseDate": "2026-11-12",
+      "kind": "songs",
+      "artistId": "1473262421",
+      "artistUrl": "https://music.apple.com/de/artist/sampagne/1473262421",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/62/4b/3b624b16-a225-c1d9-1235-b8ce51acbdc2/26UM1IM42605.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/365/6839980487?i=6839980489"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 20,
       "artistName": "Sampagne",
       "id": "6839980489",
       "name": "365",

@@ -1,0 +1,44 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 63,
+      "id": "pl.88cf86bb7a8f4b5d9feb7e393e5bbc73",
+      "name": "Disco Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7a/a5/f4/7aa5f4ae-ddf2-a327-d148-86ff7dc8fc94/c0c2cab9-931e-466d-9fbb-9e6146505570.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/disco-essentials/pl.88cf86bb7a8f4b5d9feb7e393e5bbc73"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 40,
+      "id": "pl.88cf86bb7a8f4b5d9feb7e393e5bbc73",
+      "name": "Disco : les indispensables",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7a/a5/f4/7aa5f4ae-ddf2-a327-d148-86ff7dc8fc94/c0c2cab9-931e-466d-9fbb-9e6146505570.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/disco-les-indispensables/pl.88cf86bb7a8f4b5d9feb7e393e5bbc73"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 48,
+      "id": "pl.88cf86bb7a8f4b5d9feb7e393e5bbc73",
+      "name": "Disco Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/7a/a5/f4/7aa5f4ae-ddf2-a327-d148-86ff7dc8fc94/c0c2cab9-931e-466d-9fbb-9e6146505570.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/disco-essentials/pl.88cf86bb7a8f4b5d9feb7e393e5bbc73"
+    }
+  ]
+}

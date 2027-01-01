@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 76,
+      "id": "pl.d3a816dac5504f4fa364ccab8ba40061",
+      "name": "Funk : les indispensables",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5e/b9/b6/5eb9b662-24ff-8c88-06ca-d17c14f19ba2/38b92ef1-ced4-4e08-8305-1ecf59ef6e6a.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/funk-les-indispensables/pl.d3a816dac5504f4fa364ccab8ba40061"
+    }
+  ]
+}

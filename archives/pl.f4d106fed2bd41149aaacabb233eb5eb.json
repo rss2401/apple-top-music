@@ -1,5 +1,5 @@
 {
-  "resultCount": 23,
+  "resultCount": 29,
   "results": [
     {
       "month": "202607",
@@ -297,6 +297,84 @@
       "name": "Today’s Hits",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/74/61/29/74612966-ea65-7de3-99ec-4d5f935e0c11/ba54b206-9bcf-4285-bfb7-1eccbd5cf306.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 3,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "今日热门",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/70/96/db/7096dbe9-0a26-9958-6be7-7225c3a0051e/d7dd22c1-5f73-4a88-8cac-414a60a6e6fc.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E4%BB%8A%E6%97%A5%E7%83%AD%E9%97%A8/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 6,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "Today's Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/dd/89/df/dd89dfa0-1c48-f559-ce7c-1a3ef4cc546f/a5951596-7d38-4d67-9206-f3dfac1d9395.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 2,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "Tubes du moment",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/8d/6b/26/8d6b26b4-19da-f150-ed10-6a14a04a3970/f03ca609-af5e-4fb8-abf0-a1fd67ee1d30.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/tubes-du-moment/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 4,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "Today’s Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ec/aa/87/ecaa8748-2525-8d57-7a91-dac4ca61dddf/c6661fa1-275a-4972-930e-1739a357618d.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 33,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "トゥデイズ ヒッツ",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/fd/0e/24/fd0e24c0-6580-a608-921c-bbf76ead1215/0fb88b57-10f5-4754-a02d-09f01e15112c.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%83%88%E3%82%A5%E3%83%87%E3%82%A4%E3%82%BA-%E3%83%92%E3%83%83%E3%83%84/pl.f4d106fed2bd41149aaacabb233eb5eb"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 10,
+      "id": "pl.f4d106fed2bd41149aaacabb233eb5eb",
+      "name": "Today’s Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ea/43/66/ea43660f-e4da-1085-eb55-8d7908120ba8/7db6693c-a704-4661-9455-eb9443fc3997.png/100x100SC.DN02.jpg?l=en-US",
       "genres": [],
       "url": "https://music.apple.com/us/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
     }

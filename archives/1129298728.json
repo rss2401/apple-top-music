@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 52,
+      "artistName": "Ménélik",
+      "id": "1129298728",
+      "name": "Bye Bye",
+      "releaseDate": "2016-06-28",
+      "kind": "music-videos",
+      "artistId": "16738607",
+      "artistUrl": "https://music.apple.com/fr/artist/m%C3%A9n%C3%A9lik/16738607",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/05/8f/23/058f236b-c72e-aeba-d187-2c3c1764e48a/SonyBMG.1129298728.00000000000009666991.CROPPED.8864459838830101VIC.jpg/100x54mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/bye-bye/1129298728"
+    }
+  ]
+}

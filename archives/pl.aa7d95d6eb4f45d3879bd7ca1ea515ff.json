@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 6,
   "results": [
     {
       "month": "202612",
@@ -20,6 +20,58 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 80,
+      "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
+      "name": "New Year’s Eve: Dinner Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ef/aa/78/efaa78b0-13a0-0579-1b7e-ebd0693abe4b/3c2e3c8c-26a8-4123-a202-a499dba1715a.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/new-years-eve-dinner-party/pl.aa7d95d6eb4f45d3879bd7ca1ea515ff"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 5,
+      "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
+      "name": "Silvester-Dinner-Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ef/aa/78/efaa78b0-13a0-0579-1b7e-ebd0693abe4b/3c2e3c8c-26a8-4123-a202-a499dba1715a.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/silvester-dinner-party/pl.aa7d95d6eb4f45d3879bd7ca1ea515ff"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 31,
+      "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
+      "name": "Réveillon du nouvel an",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ef/aa/78/efaa78b0-13a0-0579-1b7e-ebd0693abe4b/3c2e3c8c-26a8-4123-a202-a499dba1715a.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/r%C3%A9veillon-du-nouvel-an/pl.aa7d95d6eb4f45d3879bd7ca1ea515ff"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 11,
+      "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
+      "name": "New Year’s Eve: Dinner Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ef/aa/78/efaa78b0-13a0-0579-1b7e-ebd0693abe4b/3c2e3c8c-26a8-4123-a202-a499dba1715a.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/new-years-eve-dinner-party/pl.aa7d95d6eb4f45d3879bd7ca1ea515ff"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 11,
       "id": "pl.aa7d95d6eb4f45d3879bd7ca1ea515ff",
       "name": "New Year’s Eve: Dinner Party",
       "kind": "playlists",

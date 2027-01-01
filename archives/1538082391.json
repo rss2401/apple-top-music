@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 99,
+      "artistName": "Tryo",
+      "id": "1538082391",
+      "name": "L'hymne de nos campagnes",
+      "releaseDate": "2006-10-11",
+      "kind": "music-videos",
+      "artistId": "14341479",
+      "artistUrl": "https://music.apple.com/fr/artist/tryo/14341479",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/4a/f4/974af450-17b1-fdf9-fe70-0c1981f3af7c/8888800561150101.jpg/100x75mv.jpg",
+      "genres": [
+        {
+          "name": "Pop française"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/lhymne-de-nos-campagnes/1538082391"
+    }
+  ]
+}

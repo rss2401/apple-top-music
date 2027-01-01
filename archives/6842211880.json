@@ -1,0 +1,73 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 80,
+      "artistName": "Alesso",
+      "id": "6842211880",
+      "name": "NYE 2027 (DJ Mix)",
+      "releaseDate": "2026-12-15",
+      "kind": "albums",
+      "artistId": "432464201",
+      "artistUrl": "https://music.apple.com/de/artist/alesso/432464201",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/de/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/nye-2027-dj-mix/6842211880"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 91,
+      "artistName": "Alesso",
+      "id": "6842211880",
+      "name": "NYE 2027 (DJ Mix)",
+      "releaseDate": "2026-12-15",
+      "kind": "albums",
+      "artistId": "432464201",
+      "artistUrl": "https://music.apple.com/us/artist/alesso/432464201",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/us/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/us/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/nye-2027-dj-mix/6842211880"
+    }
+  ]
+}

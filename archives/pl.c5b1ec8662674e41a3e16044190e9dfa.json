@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 100,
+      "id": "pl.c5b1ec8662674e41a3e16044190e9dfa",
+      "name": "African Gospel",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/8f/42/e1/8f42e100-a737-4661-10fd-36f8d9fa0146/U0MtTVMtV1ctQWZyaWNhbl9Hb3NwZWwtQWRhbV9JRD0gMTUwNTM3MzQzMS5wbmc.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/african-gospel/pl.c5b1ec8662674e41a3e16044190e9dfa"
+    }
+  ]
+}

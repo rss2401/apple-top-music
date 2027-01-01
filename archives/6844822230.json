@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202612",
@@ -35,6 +35,34 @@
       "mediaType": "music",
       "feed": "top-albums",
       "rank": 33,
+      "artistName": "RAYE",
+      "id": "6844822230",
+      "name": "THIS SYMPHONY MAY CONTAIN HOPE.",
+      "releaseDate": "2026-12-11",
+      "kind": "albums",
+      "artistId": "261686",
+      "artistUrl": "https://music.apple.com/gb/artist/raye/261686",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/43/f6/a843f641-02cd-dfb5-73c5-186092aff0d4/711641518686.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/this-symphony-may-contain-hope/6844822230"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 39,
       "artistName": "RAYE",
       "id": "6844822230",
       "name": "THIS SYMPHONY MAY CONTAIN HOPE.",

@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 68,
+      "id": "pl.34f1f2b9f52a4fa182b2373a468bcc4e",
+      "name": "はじめての L'Arc-en-Ciel",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages211/v4/33/80/83/338083e9-3ee2-15d1-c70b-2f2ea67c8b40/ami_U003aidentity_U003a702d4ae27e3230979a2404e5de53ad5a-2026-12-27T10-54-11.348Z_cropped.png/100x100SC.FPESS05.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-larc-en-ciel/pl.34f1f2b9f52a4fa182b2373a468bcc4e"
+    }
+  ]
+}

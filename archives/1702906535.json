@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 61,
+      "artistName": "Miley Cyrus",
+      "id": "1702906535",
+      "name": "Flowers",
+      "releaseDate": "2023-01-12",
+      "kind": "songs",
+      "artistId": "137057909",
+      "artistUrl": "https://music.apple.com/de/artist/miley-cyrus/137057909",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/40/d8/c440d88a-2bcd-5d10-e814-e482271134f4/196871387361.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/flowers/1702906527?i=1702906535"
+    }
+  ]
+}

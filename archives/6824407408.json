@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 68,
+      "artistName": "マカロニえんぴつ",
+      "id": "6824407408",
+      "name": "運命さがし",
+      "releaseDate": "2026-09-16",
+      "kind": "music-videos",
+      "artistId": "956011835",
+      "artistUrl": "https://music.apple.com/jp/artist/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%8B%E3%81%88%E3%82%93%E3%81%B4%E3%81%A4/956011835",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/89/2d/39/892d3910-efa1-42d4-06de-f57e569d9f4b/TFCC_89818_T01.jpg/100x67mv.jpg",
+      "genres": [
+        {
+          "name": "J-Pop"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6824407408"
+    }
+  ]
+}

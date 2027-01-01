@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 67,
+      "artistName": "ILLIT",
+      "id": "1741668540",
+      "name": "Lucky Girl Syndrom",
+      "releaseDate": "2024-04-17",
+      "kind": "music-videos",
+      "artistId": "1734551937",
+      "artistUrl": "https://music.apple.com/jp/artist/illit/1734551937",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/ac/4c/d5/ac4cd503-ff0f-6eb1-4132-2f8a3cae8985/24UMGIM43726.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "K-Pop"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/lucky-girl-syndrom/1741668540"
+    }
+  ]
+}

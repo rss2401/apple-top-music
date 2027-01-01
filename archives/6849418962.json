@@ -1,0 +1,89 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 13,
+      "artistName": "Anastazja",
+      "id": "6849418962",
+      "name": "Breakfast Club (Dennis Ferrer Morning Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9d/f7/ea/9df7ea62-145e-75be-ec5d-9b665a11a64d/NYE2027_THUMBMAIL_CH05_000912.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/breakfast-club-dennis-ferrer-morning-mix-live-from/6849418962"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 14,
+      "artistName": "Anastazja",
+      "id": "6849418962",
+      "name": "Breakfast Club (Dennis Ferrer Morning Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9d/f7/ea/9df7ea62-145e-75be-ec5d-9b665a11a64d/NYE2027_THUMBMAIL_CH05_000912.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/breakfast-club-dennis-ferrer-morning-mix-live-from/6849418962"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 50,
+      "artistName": "Anastazja",
+      "id": "6849418962",
+      "name": "Breakfast Club (Dennis Ferrer Morning Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/gb/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9d/f7/ea/9df7ea62-145e-75be-ec5d-9b665a11a64d/NYE2027_THUMBMAIL_CH05_000912.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/breakfast-club-dennis-ferrer-morning-mix-live-from/6849418962"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 82,
+      "artistName": "Anastazja",
+      "id": "6849418962",
+      "name": "Breakfast Club (Dennis Ferrer Morning Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/us/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9d/f7/ea/9df7ea62-145e-75be-ec5d-9b665a11a64d/NYE2027_THUMBMAIL_CH05_000912.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/breakfast-club-dennis-ferrer-morning-mix-live-from/6849418962"
+    }
+  ]
+}

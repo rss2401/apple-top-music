@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 78,
+      "artistName": "Oimara",
+      "id": "1792241771",
+      "name": "Wackelkontakt",
+      "releaseDate": "2024-08-01",
+      "kind": "songs",
+      "artistId": "1386256018",
+      "artistUrl": "https://music.apple.com/de/artist/oimara/1386256018",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/27/62/cb276245-ecff-2d1b-384e-9e4e0af583c9/25UMGIM06426.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/wackelkontakt/1792241770?i=1792241771"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 83,
+      "artistName": "Various Artists",
+      "id": "6851207130",
+      "name": "New Year's Eve Dance Hits 2027",
+      "releaseDate": "2026-12-28",
+      "kind": "albums",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/d4/04/86d4046f-2caa-e3df-585e-2c5452a34c5e/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/us/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/new-years-eve-dance-hits-2027/6851207130"
+    }
+  ]
+}

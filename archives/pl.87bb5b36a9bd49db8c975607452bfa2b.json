@@ -1,5 +1,5 @@
 {
-  "resultCount": 12,
+  "resultCount": 14,
   "results": [
     {
       "month": "202607",
@@ -154,6 +154,32 @@
       "name": "Today’s Country",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ce/a4/5c/cea45ca9-b432-7f3e-5884-12bdf50a02f4/66276bc5-6403-4376-a3d8-1f0d230282da.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 9,
+      "id": "pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "name": "Today’s Country",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/14/e0/e3/14e0e3fa-e710-cd38-dcde-4ed7345bcbf3/98812de4-0436-4018-a36d-54da7d5d0d4b.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 4,
+      "id": "pl.87bb5b36a9bd49db8c975607452bfa2b",
+      "name": "Today’s Country",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/14/e0/e3/14e0e3fa-e710-cd38-dcde-4ed7345bcbf3/98812de4-0436-4018-a36d-54da7d5d0d4b.png/100x100SC.DN02.jpg?l=en-US",
       "genres": [],
       "url": "https://music.apple.com/us/playlist/todays-country/pl.87bb5b36a9bd49db8c975607452bfa2b"
     }

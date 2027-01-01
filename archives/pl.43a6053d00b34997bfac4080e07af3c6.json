@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 75,
+      "id": "pl.43a6053d00b34997bfac4080e07af3c6",
+      "name": "Let's Dance",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/74/94/e1/7494e12e-6aae-b710-4a6c-ed9909489493/U0MtTVMtV1ctTGV0X3NfZGFuY2VfLUFEQU1fSUQ9MTA2MTk3ODA3Ni5wbmc.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/lets-dance/pl.43a6053d00b34997bfac4080e07af3c6"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 12,
       "id": "pl.43a6053d00b34997bfac4080e07af3c6",
       "name": "Let's Dance",
       "kind": "playlists",

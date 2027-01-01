@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 50,
+      "artistName": "Verschiedene Interpret:innen",
+      "id": "943232434",
+      "name": "90s 100 Hits",
+      "releaseDate": "2014-11-28",
+      "kind": "albums",
+      "artistId": "80204262",
+      "artistUrl": null,
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b1/48/e8/b148e844-469c-7357-a765-253eb83ba4a2/886444962599.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/90s-100-hits/943232434"
+    }
+  ]
+}

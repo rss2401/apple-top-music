@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 69,
+      "id": "pl.310497207ff84c569a0a8c5a96fe2ba5",
+      "name": "’90s Club Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/b0/0b/8a/b00b8ac1-8008-4ba6-6610-727808228f4d/2fcc2b84-e54f-493c-ac84-f1a653f50298.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/90s-club-essentials/pl.310497207ff84c569a0a8c5a96fe2ba5"
+    }
+  ]
+}

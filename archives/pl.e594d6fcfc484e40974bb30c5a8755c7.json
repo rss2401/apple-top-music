@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 4,
+      "id": "pl.e594d6fcfc484e40974bb30c5a8755c7",
+      "name": "Silvester Party Hits 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/0zk_G6dNfGGapN0MEmGnAw/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/silvester-party-hits-2026/pl.e594d6fcfc484e40974bb30c5a8755c7"
+    }
+  ]
+}

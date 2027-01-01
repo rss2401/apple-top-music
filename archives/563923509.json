@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 90,
+      "artistName": "Calvin Harris",
+      "id": "563923509",
+      "name": "Feel So Close (Radio Edit)",
+      "releaseDate": "2011-08-19",
+      "kind": "songs",
+      "artistId": "201955086",
+      "artistUrl": "https://music.apple.com/gb/artist/calvin-harris/201955086",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/gb/genre/id7"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/feel-so-close-radio-edit/563923351?i=563923509"
+    }
+  ]
+}

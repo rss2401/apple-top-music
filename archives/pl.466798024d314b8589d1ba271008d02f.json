@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 95,
+      "id": "pl.466798024d314b8589d1ba271008d02f",
+      "name": "Années 90 : Tubes 90s, année 90",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/c2IhMf9Kl6I3mAdTAbsa7g/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/ann%C3%A9es-90-tubes-90s-ann%C3%A9e-90/pl.466798024d314b8589d1ba271008d02f"
+    }
+  ]
+}

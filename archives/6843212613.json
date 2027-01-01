@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 25,
+      "artistName": "Josh Baker",
+      "id": "6843212613",
+      "name": "NYE 2027 (DJ Mix)",
+      "releaseDate": "2026-12-15",
+      "kind": "albums",
+      "artistId": "150294413",
+      "artistUrl": "https://music.apple.com/gb/artist/josh-baker/150294413",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/b0/21/01b021f8-a3d9-8979-0671-26ed95589157/55099659-0813-49f3-ad13-2300b111ca74.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/nye-2027-dj-mix/6843212613"
+    }
+  ]
+}

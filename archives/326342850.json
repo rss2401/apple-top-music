@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 73,
+      "artistName": "OutKast",
+      "id": "326342850",
+      "name": "Hey Ya!",
+      "releaseDate": "2003-09-22",
+      "kind": "music-videos",
+      "artistId": "289550",
+      "artistUrl": "https://music.apple.com/fr/artist/outkast/289550",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/hey-ya/326342850"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 96,
+      "artistName": "Outkast",
+      "id": "326342850",
+      "name": "Hey Ya!",
+      "releaseDate": "2003-09-22",
+      "kind": "music-videos",
+      "artistId": "289550",
+      "artistUrl": "https://music.apple.com/gb/artist/outkast/289550",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-Hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/hey-ya/326342850"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 75,
+      "id": "pl.0ed49fd4d9984c98aff1987896976cd4",
+      "name": "Nouvel An 2027 | Réveillon 2027 | Bonne année ! Fête Réveillon ⭐ Soirée nouvel an 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-MQ-US-032-Image000001/v4/1e/40/1f/1e401fc2-a145-ca6a-2838-dd3abfffdbc3/image/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/nouvel-an-2027-r%C3%A9veillon-2027-bonne-ann%C3%A9e-f%C3%AAte/pl.0ed49fd4d9984c98aff1987896976cd4"
+    }
+  ]
+}

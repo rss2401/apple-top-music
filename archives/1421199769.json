@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 81,
+      "artistName": "Multi-interprètes",
+      "id": "1421199769",
+      "name": "Le disque d'or des années 80",
+      "releaseDate": "2018-08-17",
+      "kind": "albums",
+      "artistId": "151566958",
+      "artistUrl": null,
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/89/6f/03896fe7-c6c8-df68-5ea0-852f7645ef58/3596973599193_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/le-disque-dor-des-ann%C3%A9es-80/1421199769"
+    }
+  ]
+}

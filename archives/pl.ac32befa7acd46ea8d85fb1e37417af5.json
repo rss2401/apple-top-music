@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 3,
   "results": [
     {
       "month": "202610",
@@ -20,6 +20,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 83,
+      "id": "pl.ac32befa7acd46ea8d85fb1e37417af5",
+      "name": "Lounge Mix House 2027 🍸☀️ Musique ambiance apéro",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/U-GsXGYnovJvyrt0v0y_jw/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/lounge-mix-house-2027-musique-ambiance-ap%C3%A9ro/pl.ac32befa7acd46ea8d85fb1e37417af5"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 58,
       "id": "pl.ac32befa7acd46ea8d85fb1e37417af5",
       "name": "Lounge Mix House 2027 🍸☀️ Musique ambiance apéro",
       "kind": "playlists",

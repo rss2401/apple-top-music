@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 3,
+      "artistName": "MADEINBEN10",
+      "id": "6852109159",
+      "name": "MADE 1N",
+      "releaseDate": "2026-12-30",
+      "kind": "albums",
+      "artistId": "1773011300",
+      "artistUrl": "https://music.apple.com/jp/artist/madeinben10/1773011300",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "ヒップホップ／ラップ",
+          "url": "https://itunes.apple.com/jp/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/made-1n/6852109159"
+    }
+  ]
+}

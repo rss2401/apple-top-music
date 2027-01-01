@@ -1,5 +1,5 @@
 {
-  "resultCount": 10,
+  "resultCount": 14,
   "results": [
     {
       "month": "202611",
@@ -124,6 +124,58 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 89,
+      "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 33,
+      "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 47,
+      "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 95,
+      "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
+      "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/K30pg97azRMlbIdgrwXQdA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/grand-theft-auto-vi-the-album-gta-6-soundtrack-playlist-2026/pl.8419bd2fb58a4bcba0b63e9eb3cb209c"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 94,
       "id": "pl.8419bd2fb58a4bcba0b63e9eb3cb209c",
       "name": "Grand Theft Auto VI: The Album | GTA 6 Soundtrack Playlist 2026",
       "kind": "playlists",

@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 12,
+      "id": "pl.50f9a0d861a048ef9880d8aeb57b60ce",
+      "name": "宇多田ヒカル：New Year Starters 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4d/77/7d/4d777d82-90a6-5112-ba52-69823c2457e4/91f2deed-0aef-4820-8b13-af455d2e8319.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB-new-year-starters-2027/pl.50f9a0d861a048ef9880d8aeb57b60ce"
+    }
+  ]
+}

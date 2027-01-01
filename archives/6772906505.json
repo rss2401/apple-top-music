@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 91,
+      "artistName": "Mosimann",
+      "id": "6772906505",
+      "name": "Soon (feat. Gaëtan Roussel)",
+      "releaseDate": "2026-06-12",
+      "kind": "songs",
+      "artistId": "279329546",
+      "artistUrl": "https://music.apple.com/fr/artist/mosimann/279329546",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/b3/9d/aab39d7b-c44e-a5fd-e654-e6dc530b7c79/196874423875.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/fr/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/soon-feat-ga%C3%ABtan-roussel/6772906503?i=6772906505"
+    }
+  ]
+}

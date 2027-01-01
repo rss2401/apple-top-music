@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 55,
+      "artistName": "The Weeknd",
+      "id": "1495409676",
+      "name": "Blinding Lights",
+      "releaseDate": "2020-01-21",
+      "kind": "music-videos",
+      "artistId": "479756766",
+      "artistUrl": "https://music.apple.com/fr/artist/the-weeknd/479756766",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/100x52mv.jpg",
+      "genres": [
+        {
+          "name": "R&B/Soul"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/blinding-lights/1495409676"
+    }
+  ]
+}

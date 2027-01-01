@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 97,
+      "artistName": "Macklemore & Ryan Lewis",
+      "id": "560097651",
+      "name": "The Heist (Deluxe Edition)",
+      "releaseDate": "2012-10-09",
+      "kind": "albums",
+      "artistId": "543948286",
+      "artistUrl": "https://music.apple.com/de/artist/macklemore-ryan-lewis/543948286",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/c1/b5/91c1b5cc-d4f1-da61-d3dc-2dd93e6b0a7d/707541525299.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/the-heist-deluxe-edition/560097651"
+    }
+  ]
+}

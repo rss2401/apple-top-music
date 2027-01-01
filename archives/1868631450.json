@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 32,
+      "artistName": "Tierisch entspannt",
+      "id": "1868631450",
+      "name": "Einschlafmusik & braunes Rauschen für Hunde | Entspannungsmusik für Tiere",
+      "releaseDate": "2026-01-11",
+      "kind": "albums",
+      "artistId": "1788769355",
+      "artistUrl": "https://music.apple.com/de/artist/tierisch-entspannt/1788769355",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/4a/5e/284a5e3a-2255-6899-5195-1d5492111c93/artwork.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "19",
+          "name": "Weltweit",
+          "url": "https://itunes.apple.com/de/genre/id19"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/einschlafmusik-braunes-rauschen-f%C3%BCr-hunde-entspannungsmusik/1868631450"
+    }
+  ]
+}

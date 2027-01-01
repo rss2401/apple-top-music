@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -50,6 +50,19 @@
       "name": "¡Dale Play!",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/d6/10/d6/d610d66b-7cb3-1c16-b825-11f9a586de31/c0db9924-90bc-4d8d-9ba2-ff6b4ab07b70.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/dale-play/pl.4b364b8b182f4115acbf6deb83bd5222"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 33,
+      "id": "pl.4b364b8b182f4115acbf6deb83bd5222",
+      "name": "¡Dale Play!",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/43/f4/f5/43f4f5d3-60c4-8134-0f08-a1e4be6b56b2/55f2c8fb-9724-4f82-8612-76500c588966.png/100x100SC.DN02.jpg?l=en-US",
       "genres": [],
       "url": "https://music.apple.com/us/playlist/dale-play/pl.4b364b8b182f4115acbf6deb83bd5222"
     }

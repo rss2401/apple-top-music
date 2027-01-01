@@ -1,8 +1,29 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 6,
+      "artistName": "ILLIT",
+      "id": "6850619565",
+      "name": "Pop (Holiday Ver. / Special Film)",
+      "releaseDate": "2026-12-22",
+      "kind": "music-videos",
+      "artistId": "1734551937",
+      "artistUrl": "https://music.apple.com/jp/artist/illit/1734551937",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/47/20/34/4720348b-9ede-de55-9681-15c8db9fcc03/26UM1IM60690.crop.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "K-Pop"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/pop-holiday-ver-special-film/6850619565"
+    },
+    {
+      "month": "202701",
       "country": "jp",
       "mediaType": "music",
       "feed": "top-music-videos",

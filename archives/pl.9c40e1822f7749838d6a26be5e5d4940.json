@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 76,
+      "id": "pl.9c40e1822f7749838d6a26be5e5d4940",
+      "name": "NEW YEARS FIESTA 2026 🪩🎉🥂 Latin New Years Eve (NYE) party, fiesta latina año nuevo 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/RN0SqUl5TmfSAIQpu7kxXQ/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/new-years-fiesta-2026-latin-new-years-eve-nye-party/pl.9c40e1822f7749838d6a26be5e5d4940"
+    }
+  ]
+}

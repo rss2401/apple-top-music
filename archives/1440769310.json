@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 5,
+      "artistName": "Black Eyed Peas",
+      "id": "1440769310",
+      "name": "I Gotta Feeling",
+      "releaseDate": "2009-06-03",
+      "kind": "songs",
+      "artistId": "360391",
+      "artistUrl": "https://music.apple.com/de/artist/black-eyed-peas/360391",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/i-gotta-feeling/1440768902?i=1440769310"
+    }
+  ]
+}

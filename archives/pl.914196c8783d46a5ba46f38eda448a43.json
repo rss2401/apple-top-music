@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -50,6 +50,19 @@
       "name": "HYPED",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/82/fb/16/82fb1643-0682-d439-1590-cbfc6298046a/dfd0e205-5fe4-4303-85c6-26b3a7e7f024.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/hyped/pl.914196c8783d46a5ba46f38eda448a43"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 22,
+      "id": "pl.914196c8783d46a5ba46f38eda448a43",
+      "name": "HYPED",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/61/6e/18/616e1867-1950-bed3-8ab2-d7c610b5e791/ae551a19-1079-4922-80dd-93d060f76c50.png/100x100SC.DN02.jpg?l=de-DE",
       "genres": [],
       "url": "https://music.apple.com/de/playlist/hyped/pl.914196c8783d46a5ba46f38eda448a43"
     }

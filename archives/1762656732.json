@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202607",
@@ -28,6 +28,34 @@
         }
       ],
       "url": "https://music.apple.com/gb/album/die-with-a-smile/1762656724?i=1762656732"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 66,
+      "artistName": "Lady Gaga & Bruno Mars",
+      "id": "1762656732",
+      "name": "Die With A Smile",
+      "releaseDate": "2024-08-16",
+      "kind": "songs",
+      "artistId": "277293880",
+      "artistUrl": "https://music.apple.com/de/artist/lady-gaga/277293880",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/ae/f2/11aef294-f57c-bab9-c9fc-529162984e62/24UMGIM85348.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/die-with-a-smile/1762656724?i=1762656732"
     }
   ]
 }

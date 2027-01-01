@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -94,6 +94,35 @@
       "mediaType": "music",
       "feed": "top-albums",
       "rank": 71,
+      "artistName": "Bouss",
+      "id": "1758767005",
+      "name": "Depuis le temps (Pour la miff)",
+      "releaseDate": "2024-05-01",
+      "kind": "albums",
+      "artistId": "347191506",
+      "artistUrl": "https://music.apple.com/fr/artist/bouss/347191506",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/de/68/ebde6859-7fe3-de7d-b29d-77b0b064f7dd/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/depuis-le-temps-pour-la-miff/1758767005"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 74,
       "artistName": "Bouss",
       "id": "1758767005",
       "name": "Depuis le temps (Pour la miff)",

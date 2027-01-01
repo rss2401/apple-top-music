@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 30,
+      "id": "pl.0d4bd76546e942d98bdfeedb5bad207d",
+      "name": "80er Silvester Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/SG-S3-US-Std-Image-000001/v4/60/37/79/603779c1-365a-f87c-e6a9-6ecde31b9391/image/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/80er-silvester-party/pl.0d4bd76546e942d98bdfeedb5bad207d"
+    }
+  ]
+}

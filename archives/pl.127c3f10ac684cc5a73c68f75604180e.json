@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 60,
+      "id": "pl.127c3f10ac684cc5a73c68f75604180e",
+      "name": "APRES SKI PARTY HITS 2027",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/PcAw2NETlxmz6Cr97cSBPQ/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/apres-ski-party-hits-2027/pl.127c3f10ac684cc5a73c68f75604180e"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 68,
       "id": "pl.127c3f10ac684cc5a73c68f75604180e",
       "name": "APRES SKI PARTY HITS 2027",
       "kind": "playlists",

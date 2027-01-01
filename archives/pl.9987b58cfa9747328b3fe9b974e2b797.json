@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 4,
   "results": [
     {
       "month": "202611",
@@ -33,6 +33,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 13,
+      "id": "pl.9987b58cfa9747328b3fe9b974e2b797",
+      "name": "R&B Now: Best of 2026",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/59/98/c9/5998c9a4-61d1-c40a-c790-f525acc95b40/4b4be703-911f-4917-8199-12762b25551d.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/r-b-now-best-of-2026/pl.9987b58cfa9747328b3fe9b974e2b797"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 14,
       "id": "pl.9987b58cfa9747328b3fe9b974e2b797",
       "name": "R&B Now: Best of 2026",
       "kind": "playlists",

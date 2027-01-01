@@ -1,0 +1,141 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 12,
+      "artistName": "Joe Kay",
+      "id": "6845787214",
+      "name": "NYE 2027: Soulection (DJ Mix)",
+      "releaseDate": "2026-12-31",
+      "kind": "albums",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/de/artist/joe-kay/1561857659",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/de/genre/id15"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/nye-2027-soulection-dj-mix/6845787214"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 52,
+      "artistName": "Joe Kay",
+      "id": "6845787214",
+      "name": "NYE 2027: Soulection (DJ Mix)",
+      "releaseDate": "2026-12-31",
+      "kind": "albums",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/fr/artist/joe-kay/1561857659",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/fr/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/fr/genre/id15"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/nye-2027-soulection-dj-mix/6845787214"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 54,
+      "artistName": "Joe Kay",
+      "id": "6845787214",
+      "name": "NYE 2027: Soulection (DJ Mix)",
+      "releaseDate": "2026-12-31",
+      "kind": "albums",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/gb/artist/joe-kay/1561857659",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/gb/genre/id15"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/nye-2027-soulection-dj-mix/6845787214"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 35,
+      "artistName": "Joe Kay",
+      "id": "6845787214",
+      "name": "NYE 2027: Soulection (DJ Mix)",
+      "releaseDate": "2026-12-31",
+      "kind": "albums",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/us/artist/joe-kay/1561857659",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/us/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/us/genre/id15"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/nye-2027-soulection-dj-mix/6845787214"
+    }
+  ]
+}

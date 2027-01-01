@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 56,
+      "artistName": "King Gnu",
+      "id": "1710560735",
+      "name": "SPECIALZ",
+      "releaseDate": "2023-09-21",
+      "kind": "music-videos",
+      "artistId": "1258439196",
+      "artistUrl": "https://music.apple.com/jp/artist/king-gnu/1258439196",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f8/3e/ae/f83eae5d-f39a-ac90-d4cc-cf8f9e811ce7/45473666498400101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "オルタナティブ"
+        }
+      ],
+      "url": "https://music.apple.com/jp/music-video/specialz/1710560735"
+    }
+  ]
+}

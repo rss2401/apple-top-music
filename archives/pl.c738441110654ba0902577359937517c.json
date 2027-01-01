@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 37,
+      "id": "pl.c738441110654ba0902577359937517c",
+      "name": "古典乐晚餐派对",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/07/5b/fa/075bfa4a-171f-4372-9c57-d217b2e27814/8c51d1a1-f215-4556-851f-bc07c1cb62b4.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E5%8F%A4%E5%85%B8%E4%B9%90%E6%99%9A%E9%A4%90%E6%B4%BE%E5%AF%B9/pl.c738441110654ba0902577359937517c"
+    }
+  ]
+}

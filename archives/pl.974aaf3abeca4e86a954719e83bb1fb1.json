@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -50,6 +50,19 @@
       "name": "C-Pop 潮",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/76/0f/b8/760fb8da-4b94-ffde-59c7-5db4da8e086d/c12d4397-2994-4a32-878a-2151086c651c.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE/pl.974aaf3abeca4e86a954719e83bb1fb1"
+    },
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 49,
+      "id": "pl.974aaf3abeca4e86a954719e83bb1fb1",
+      "name": "C-Pop 潮",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f3/77/60/f3776087-cf04-43d7-e71a-c57dd0cb774e/2caaa4f8-3003-4ba0-a355-bbf0d32ac311.png/100x100SC.DN02.jpg?l=zh-Hans",
       "genres": [],
       "url": "https://music.apple.com/cn/playlist/c-pop-%E6%BD%AE/pl.974aaf3abeca4e86a954719e83bb1fb1"
     }

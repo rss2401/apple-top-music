@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 27,
+      "artistName": "DJ Snake & Major Lazer",
+      "id": "981598397",
+      "name": "Lean On (feat. MØ)",
+      "releaseDate": "2015-03-02",
+      "kind": "songs",
+      "artistId": "125742557",
+      "artistUrl": "https://music.apple.com/de/artist/dj-snake/125742557",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/9b/1b/3b9b1b91-2936-f79e-210b-4d01f4fed3b2/5060421561226_cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/de/genre/id7"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "24",
+          "name": "Reggae",
+          "url": "https://itunes.apple.com/de/genre/id24"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/lean-on-feat-m%C3%B8/981597734?i=981598397"
+    }
+  ]
+}

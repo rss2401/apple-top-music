@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 91,
+      "artistName": "Anastazja",
+      "id": "6849432514",
+      "name": "Liquid Sunshine (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4a/69/fe/4a69fe41-b780-6dfe-42aa-074204f6aa15/NYE2027_THUMBMAIL_CH16_002822.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/liquid-sunshine-live-from-nye-2027-soulection/6849432514"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 100,
+      "artistName": "Anastazja",
+      "id": "6849432514",
+      "name": "Liquid Sunshine (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4a/69/fe/4a69fe41-b780-6dfe-42aa-074204f6aa15/NYE2027_THUMBMAIL_CH16_002822.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/liquid-sunshine-live-from-nye-2027-soulection/6849432514"
+    }
+  ]
+}

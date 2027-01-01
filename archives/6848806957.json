@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 49,
+      "artistName": "Joel Corry",
+      "id": "6848806957",
+      "name": "Joel Corry's Workout 2027 (DJ Mix)",
+      "releaseDate": "2026-12-28",
+      "kind": "albums",
+      "artistId": "1001696240",
+      "artistUrl": "https://music.apple.com/gb/artist/joel-corry/1001696240",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/89/c8/9c89c8b8-6239-80a7-13bb-63adc12845cc/481fb37f-e8fb-44bf-9248-276bc519b18b.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        },
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/gb/genre/id17"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/joel-corrys-workout-2027-dj-mix/6848806957"
+    }
+  ]
+}

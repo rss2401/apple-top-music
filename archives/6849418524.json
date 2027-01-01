@@ -1,0 +1,89 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 8,
+      "artistName": "Anastazja",
+      "id": "6849418524",
+      "name": "Deep Inside (Mr. V SOLE Channel Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/47/d9/6f47d9c2-d054-032e-b92c-b93ea86f66d6/NYE2027_THUMBMAIL_CH04_003412.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/deep-inside-mr-v-sole-channel-remix-live-from-nye-2027/6849418524"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 12,
+      "artistName": "Anastazja",
+      "id": "6849418524",
+      "name": "Deep Inside (Mr. V SOLE Channel Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/47/d9/6f47d9c2-d054-032e-b92c-b93ea86f66d6/NYE2027_THUMBMAIL_CH04_003412.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/deep-inside-mr-v-sole-channel-remix-live-from-nye-2027/6849418524"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 33,
+      "artistName": "Anastazja",
+      "id": "6849418524",
+      "name": "Deep Inside (Mr. V SOLE Channel Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/gb/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/47/d9/6f47d9c2-d054-032e-b92c-b93ea86f66d6/NYE2027_THUMBMAIL_CH04_003412.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/deep-inside-mr-v-sole-channel-remix-live-from-nye-2027/6849418524"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 57,
+      "artistName": "Anastazja",
+      "id": "6849418524",
+      "name": "Deep Inside (Mr. V SOLE Channel Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/us/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/47/d9/6f47d9c2-d054-032e-b92c-b93ea86f66d6/NYE2027_THUMBMAIL_CH04_003412.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/deep-inside-mr-v-sole-channel-remix-live-from-nye-2027/6849418524"
+    }
+  ]
+}

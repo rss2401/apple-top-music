@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 98,
+      "artistName": "Mark Ronson",
+      "id": "943946671",
+      "name": "Uptown Funk (feat. Bruno Mars)",
+      "releaseDate": "2014-11-10",
+      "kind": "songs",
+      "artistId": "14400049",
+      "artistUrl": "https://music.apple.com/gb/artist/mark-ronson/14400049",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/30/c5/7e30c572-aa47-5f7b-c6fd-42d50cd2c56d/886444959797.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/uptown-funk-feat-bruno-mars/943946661?i=943946671"
+    }
+  ]
+}

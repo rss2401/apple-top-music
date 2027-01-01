@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 97,
+      "artistName": "Harry Styles",
+      "id": "1896315824",
+      "name": "Dance No More",
+      "releaseDate": "2026-05-07",
+      "kind": "music-videos",
+      "artistId": "471260289",
+      "artistUrl": "https://music.apple.com/gb/artist/harry-styles/471260289",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/fc/85/46/fc8546b0-2d30-71bf-8c15-5bf136385aff/1968742100170101.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/dance-no-more/1896315824"
+    }
+  ]
+}

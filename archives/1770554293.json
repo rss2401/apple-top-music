@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 17,
+      "artistName": "Gala",
+      "id": "1770554293",
+      "name": "Freed from Desire",
+      "releaseDate": "1996-08-09",
+      "kind": "music-videos",
+      "artistId": "1082893764",
+      "artistUrl": "https://music.apple.com/fr/artist/gala/1082893764",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/30/16/ae/3016aea9-b39f-f7e7-9ad7-cd040f20ee00/8056284755954_1_01.jpg/100x59mv.jpg",
+      "genres": [
+        {
+          "name": "Dance"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/freed-from-desire/1770554293"
+    }
+  ]
+}

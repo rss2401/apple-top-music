@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 57,
+      "artistName": "Joe Kay",
+      "id": "6849409391",
+      "name": "London Summers (Icee Red & Lyric Le'son Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/de/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/64/db/07/64db0704-5443-6af7-5107-01c5d3aa59c7/NYE2027_THUMBMAIL_CH18_012217.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Dance"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/london-summers-icee-red-lyric-leson-remix-live-from/6849409391"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 91,
+      "artistName": "Joe Kay",
+      "id": "6849409391",
+      "name": "London Summers (Icee Red & Lyric Le'son Remix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1561857659",
+      "artistUrl": "https://music.apple.com/fr/artist/joe-kay/1561857659",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/64/db/07/64db0704-5443-6af7-5107-01c5d3aa59c7/NYE2027_THUMBMAIL_CH18_012217.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Dance"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/london-summers-icee-red-lyric-leson-remix-live-from/6849409391"
+    }
+  ]
+}

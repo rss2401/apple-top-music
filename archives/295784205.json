@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 96,
+      "artistName": "Beyoncé",
+      "id": "295784205",
+      "name": "Single Ladies (Put a Ring on It) [Video Version]",
+      "releaseDate": "2008-10-13",
+      "kind": "music-videos",
+      "artistId": "1419227",
+      "artistUrl": "https://music.apple.com/fr/artist/beyonc%C3%A9/1419227",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video4/v4/90/17/a3/9017a36b-57be-c793-7755-715f54b1e019/dj.rhoiycyk.jpg/100x53mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/single-ladies-put-a-ring-on-it-video-version/295784205"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 88,
+      "artistName": "Beyoncé",
+      "id": "295784205",
+      "name": "Single Ladies (Put a Ring on It) [Video Version]",
+      "releaseDate": "2008-10-13",
+      "kind": "music-videos",
+      "artistId": "1419227",
+      "artistUrl": "https://music.apple.com/gb/artist/beyonc%C3%A9/1419227",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video4/v4/90/17/a3/9017a36b-57be-c793-7755-715f54b1e019/dj.rhoiycyk.jpg/100x53mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/single-ladies-put-a-ring-on-it-video-version/295784205"
+    }
+  ]
+}

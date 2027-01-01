@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 62,
+      "artistName": "Erasure",
+      "id": "1676086265",
+      "name": "A Little Respect (2009 Remaster)",
+      "releaseDate": "1988-04-10",
+      "kind": "songs",
+      "artistId": "153089",
+      "artistUrl": "https://music.apple.com/gb/artist/erasure/153089",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/f1/b5/eff1b59b-8ef9-429b-f969-80afd9d02065/4050538288308.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/a-little-respect-2009-remaster/1676086264?i=1676086265"
+    }
+  ]
+}

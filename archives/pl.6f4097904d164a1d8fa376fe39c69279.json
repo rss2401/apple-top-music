@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 90,
+      "id": "pl.6f4097904d164a1d8fa376fe39c69279",
+      "name": "Célébrer le jour de l’an I fêter la nouvelle année",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/YWi0L6XPg3RRgKMKSb2WZA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/c%C3%A9l%C3%A9brer-le-jour-de-lan-i-f%C3%AAter-la-nouvelle-ann%C3%A9e/pl.6f4097904d164a1d8fa376fe39c69279"
+    }
+  ]
+}

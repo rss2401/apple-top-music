@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 72,
+      "artistName": "Pitbull",
+      "id": "440733032",
+      "name": "Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)",
+      "releaseDate": "2011-03-18",
+      "kind": "songs",
+      "artistId": "27044968",
+      "artistUrl": "https://music.apple.com/gb/artist/pitbull/27044968",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/90/dd/f1/90ddf169-715d-ecd2-660f-bfc9d058c813/886443007154.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/gb/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/gb/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/gb/album/give-me-everything-feat-ne-yo-afrojack-nayer/440733026?i=440733032"
+    }
+  ]
+}

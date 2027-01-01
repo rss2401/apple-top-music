@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 69,
+      "id": "pl.9e77a60789ce44e4bcd1ddfacb6df700",
+      "name": "Classic Salsa Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/47/ad/f8/47adf8a1-9673-c5c0-6c0c-2a98c3fddbc4/ad3c84ef-4b25-4fce-8aaf-04817e1bc43d.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/classic-salsa-essentials/pl.9e77a60789ce44e4bcd1ddfacb6df700"
+    }
+  ]
+}

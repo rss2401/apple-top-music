@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 83,
+      "artistName": "Miley Cyrus",
+      "id": "1445007713",
+      "name": "Party In the U.S.A.",
+      "releaseDate": "2009-08-11",
+      "kind": "songs",
+      "artistId": "137057909",
+      "artistUrl": "https://music.apple.com/de/artist/miley-cyrus/137057909",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/29/3e/1f293e38-987a-9a77-d004-c866acebdac1/09BVMIM00838.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/party-in-the-u-s-a/1445007710?i=1445007713"
+    }
+  ]
+}

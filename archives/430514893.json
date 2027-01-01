@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 24,
+      "artistName": "Natasha Bedingfield",
+      "id": "430514893",
+      "name": "Unwritten",
+      "releaseDate": "2004-09-06",
+      "kind": "songs",
+      "artistId": "17768486",
+      "artistUrl": "https://music.apple.com/de/artist/natasha-bedingfield/17768486",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/dd/1c/1bdd1cf6-c75e-e174-1fda-65d320a4e178/ticket.ejbavdpq.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/de/genre/id15"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/unwritten/430514888?i=430514893"
+    }
+  ]
+}

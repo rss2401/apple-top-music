@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 57,
+      "id": "pl.48f4cba7a9c84ced926086bb28b61024",
+      "name": "Soirée hits | Playlist danse, fête",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/kFOuuTWL_O5NO4zullK81w/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/soir%C3%A9e-hits-playlist-danse-f%C3%AAte/pl.48f4cba7a9c84ced926086bb28b61024"
+    }
+  ]
+}

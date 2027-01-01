@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 95,
+      "id": "pl.19aa8fd2a3414362909876efd1079a16",
+      "name": "刘德华代表作",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dc/37/6b/dc376b73-a2a3-47ab-2ff4-a84cd292ee6d/mzl.svbfyknj.jpg/100x100SC.FPESS05.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E5%88%98%E5%BE%B7%E5%8D%8E%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.19aa8fd2a3414362909876efd1079a16"
+    }
+  ]
+}

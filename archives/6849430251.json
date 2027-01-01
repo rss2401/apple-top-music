@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 50,
+      "artistName": "Anastazja",
+      "id": "6849430251",
+      "name": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/havent-you-heard-fitzys-fully-charged-mix-live-from/6849430251"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 64,
+      "artistName": "Anastazja",
+      "id": "6849430251",
+      "name": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/havent-you-heard-fitzys-fully-charged-mix-live-from/6849430251"
+    }
+  ]
+}

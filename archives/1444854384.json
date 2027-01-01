@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 64,
+      "artistName": "Carly Rae Jepsen",
+      "id": "1444854384",
+      "name": "Run Away With Me",
+      "releaseDate": "2015-07-21",
+      "kind": "music-videos",
+      "artistId": "284363062",
+      "artistUrl": "https://music.apple.com/de/artist/carly-rae-jepsen/284363062",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video7/v4/91/cb/8c/91cb8cc8-2b72-3bf1-666e-b45ed797d1db/15UMGIM38468_1_1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/run-away-with-me/1444854384"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 64,
+      "artistName": "Carly Rae Jepsen",
+      "id": "1444854384",
+      "name": "Run Away With Me",
+      "releaseDate": "2015-07-21",
+      "kind": "music-videos",
+      "artistId": "284363062",
+      "artistUrl": "https://music.apple.com/gb/artist/carly-rae-jepsen/284363062",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video7/v4/91/cb/8c/91cb8cc8-2b72-3bf1-666e-b45ed797d1db/15UMGIM38468_1_1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/run-away-with-me/1444854384"
+    }
+  ]
+}

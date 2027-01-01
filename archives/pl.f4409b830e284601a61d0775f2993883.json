@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 77,
+      "id": "pl.f4409b830e284601a61d0775f2993883",
+      "name": "Silvester 2026: Soulection",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9d/3f/d5/9d3fd5d4-95ab-9e60-ae49-a715ffd38712/5934faea-2690-4802-be55-e276654fbc0f.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/silvester-2026-soulection/pl.f4409b830e284601a61d0775f2993883"
+    }
+  ]
+}

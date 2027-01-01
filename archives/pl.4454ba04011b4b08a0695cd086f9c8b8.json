@@ -1,5 +1,5 @@
 {
-  "resultCount": 6,
+  "resultCount": 7,
   "results": [
     {
       "month": "202607",
@@ -78,6 +78,19 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/e3/98/8f/e3988f16-a4cb-959b-ac2c-673a3e4bb64e/af9e664e-2dbd-47d4-99f4-72e19e0873f8.png/100x100SC.DN02.jpg?l=en-GB",
       "genres": [],
       "url": "https://music.apple.com/gb/playlist/pure-running/pl.4454ba04011b4b08a0695cd086f9c8b8"
+    },
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 84,
+      "id": "pl.4454ba04011b4b08a0695cd086f9c8b8",
+      "name": "纯粹・跑步",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/e3/98/8f/e3988f16-a4cb-959b-ac2c-673a3e4bb64e/af9e664e-2dbd-47d4-99f4-72e19e0873f8.png/100x100SC.DN02.jpg?l=zh-Hans",
+      "genres": [],
+      "url": "https://music.apple.com/cn/playlist/%E7%BA%AF%E7%B2%B9-%E8%B7%91%E6%AD%A5/pl.4454ba04011b4b08a0695cd086f9c8b8"
     }
   ]
 }

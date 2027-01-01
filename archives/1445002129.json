@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 68,
+      "artistName": "Silentó",
+      "id": "1445002129",
+      "name": "Watch Me (Whip / Nae Nae)",
+      "releaseDate": "2015-06-25",
+      "kind": "music-videos",
+      "artistId": "950550278",
+      "artistUrl": "https://music.apple.com/fr/artist/silent%C3%B3/950550278",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video7/v4/5a/c6/f3/5ac6f3c9-efcc-c6fb-4d8f-74e37a685150/15UMGIM32302_1_1.jpg/100x47mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/watch-me-whip-nae-nae/1445002129"
+    }
+  ]
+}

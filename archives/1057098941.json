@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 73,
+      "artistName": "Various Artists",
+      "id": "1057098941",
+      "name": "聴く!日本のお正月~春の海・越天楽~",
+      "releaseDate": "2015-11-25",
+      "kind": "albums",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/11/f2/8c/11f28c42-58cd-d31f-4c57-5931f107463e/mzm.zqeqzqcy.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "ミュージック",
+          "url": "https://itunes.apple.com/jp/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/jp/album/%E8%81%B4%E3%81%8F-%E6%97%A5%E6%9C%AC%E3%81%AE%E3%81%8A%E6%AD%A3%E6%9C%88-%E6%98%A5%E3%81%AE%E6%B5%B7-%E8%B6%8A%E5%A4%A9%E6%A5%BD/1057098941"
+    }
+  ]
+}

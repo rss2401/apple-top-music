@@ -1,0 +1,44 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 42,
+      "id": "pl.f7bb7285a0ee443ba3608082d5d57d3f",
+      "name": "Wohnzimmerparty",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/74/dc/a7/74dca7d2-9ba9-cf64-629b-af8a09aaa094/U0MtTVMtREVVLUxpdmluZ19Sb29tX0RhbmNlX1BhcnR5LUFEQU1fSUQ9MTUwMzU3MDUzNC5wbmc.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/wohnzimmerparty/pl.f7bb7285a0ee443ba3608082d5d57d3f"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 88,
+      "id": "pl.f7bb7285a0ee443ba3608082d5d57d3f",
+      "name": "Living Room Dance Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/c6/19/e3/c619e3df-4561-27b3-d4ab-29c5bcb47ab0/U0MtTVMtV1ctTGl2aW5nX1Jvb21fRGFuY2VfUGFydHktQURBTV9JRD0xNTAzNTcwNTM0LnBuZw.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/living-room-dance-party/pl.f7bb7285a0ee443ba3608082d5d57d3f"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 83,
+      "id": "pl.f7bb7285a0ee443ba3608082d5d57d3f",
+      "name": "Living Room Dance Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/c6/19/e3/c619e3df-4561-27b3-d4ab-29c5bcb47ab0/U0MtTVMtV1ctTGl2aW5nX1Jvb21fRGFuY2VfUGFydHktQURBTV9JRD0xNTAzNTcwNTM0LnBuZw.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/living-room-dance-party/pl.f7bb7285a0ee443ba3608082d5d57d3f"
+    }
+  ]
+}

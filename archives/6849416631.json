@@ -1,0 +1,89 @@
+{
+  "resultCount": 4,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 1,
+      "artistName": "Anastazja",
+      "id": "6849416631",
+      "name": "Makes Me Wanna (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/e1/a2/f3e1a236-ccd4-4be1-5f08-470e73fa7a74/NYE2027_THUMBMAIL_CH01_040022.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/makes-me-wanna-live-from-nye-2027-soulection/6849416631"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 2,
+      "artistName": "Anastazja",
+      "id": "6849416631",
+      "name": "Makes Me Wanna (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/e1/a2/f3e1a236-ccd4-4be1-5f08-470e73fa7a74/NYE2027_THUMBMAIL_CH01_040022.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/makes-me-wanna-live-from-nye-2027-soulection/6849416631"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 3,
+      "artistName": "Anastazja",
+      "id": "6849416631",
+      "name": "Makes Me Wanna (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/gb/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/e1/a2/f3e1a236-ccd4-4be1-5f08-470e73fa7a74/NYE2027_THUMBMAIL_CH01_040022.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/makes-me-wanna-live-from-nye-2027-soulection/6849416631"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 14,
+      "artistName": "Anastazja",
+      "id": "6849416631",
+      "name": "Makes Me Wanna (Live from NYE 2027: Soulection)",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/us/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/f3/e1/a2/f3e1a236-ccd4-4be1-5f08-470e73fa7a74/NYE2027_THUMBMAIL_CH01_040022.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/makes-me-wanna-live-from-nye-2027-soulection/6849416631"
+    }
+  ]
+}

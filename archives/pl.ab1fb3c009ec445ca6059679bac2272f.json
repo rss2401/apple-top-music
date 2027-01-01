@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 3,
+      "id": "pl.ab1fb3c009ec445ca6059679bac2272f",
+      "name": "New Year Starters",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/00/0d/46/000d4608-2148-7afb-d9e3-122f3e12309f/e9290ec6-c906-43e7-9c86-e098e1046212.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/new-year-starters/pl.ab1fb3c009ec445ca6059679bac2272f"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 24,
+      "artistName": "Samy Deluxe & DJ Desue",
+      "id": "6835552950",
+      "name": "D&D",
+      "releaseDate": "2027-01-01",
+      "kind": "albums",
+      "artistId": "14812598",
+      "artistUrl": "https://music.apple.com/de/artist/samy-deluxe/14812598",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/4d/c8/054dc825-765a-08de-1e35-ae5fc021d69e/26UM1IM32821.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "18",
+          "name": "Hip-Hop/Rap",
+          "url": "https://itunes.apple.com/de/genre/id18"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/d-d/6835552950"
+    }
+  ]
+}

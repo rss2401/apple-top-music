@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 89,
+      "artistName": "Ofenbach & Quarterhead",
+      "id": "1509338235",
+      "name": "Head Shoulders Knees & Toes (feat. Norma Jean Martine)",
+      "releaseDate": "2020-05-08",
+      "kind": "songs",
+      "artistId": "451785386",
+      "artistUrl": "https://music.apple.com/de/artist/ofenbach/451785386",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/d5/36/dad536e0-4851-fb69-1079-56516826fc34/190295222116.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "7",
+          "name": "Electronic",
+          "url": "https://itunes.apple.com/de/genre/id7"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/head-shoulders-knees-toes-feat-norma-jean-martine/1509338234?i=1509338235"
+    }
+  ]
+}

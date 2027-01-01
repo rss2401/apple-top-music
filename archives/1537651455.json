@@ -1,0 +1,44 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 77,
+      "artistName": "Dua Lipa",
+      "id": "1537651455",
+      "name": "Future Nostalgia (Deluxe)",
+      "releaseDate": "2020-03-27",
+      "kind": "albums",
+      "artistId": "1031397873",
+      "artistUrl": "https://music.apple.com/de/artist/dua-lipa/1031397873",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/66/f9/9966f925-4722-a08c-c7f0-64f2f92a43c8/20UMGIM01607.rgb.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        },
+        {
+          "genreId": "21",
+          "name": "Rock",
+          "url": "https://itunes.apple.com/de/genre/id21"
+        },
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/future-nostalgia-deluxe/1537651455"
+    }
+  ]
+}

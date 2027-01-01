@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 82,
+      "id": "pl.ccaa62620fe9487094ab84dee86cf150",
+      "name": "80er Schlager Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5b/24/6f/5b246f5c-8ed1-7157-cd8e-e1ee6c391120/ed0b6967-ce0f-44ac-8981-19c3693cf68f.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/80er-schlager-essentials/pl.ccaa62620fe9487094ab84dee86cf150"
+    }
+  ]
+}

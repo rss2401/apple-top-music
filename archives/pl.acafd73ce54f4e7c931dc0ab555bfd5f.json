@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -50,6 +50,19 @@
       "name": "Deutschpop (Deluxe)",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/cb/cd/c9/cbcdc929-9e2d-b4c1-17a5-d87e82f46949/3616946b-7a3e-42c0-9eb0-41becc457631.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/deutschpop-deluxe/pl.acafd73ce54f4e7c931dc0ab555bfd5f"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 49,
+      "id": "pl.acafd73ce54f4e7c931dc0ab555bfd5f",
+      "name": "Deutschpop (Deluxe)",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/9b/95/c6/9b95c6e5-527c-e0d8-8a77-937ddcf2469b/c81264d5-f7c3-48dc-ae98-8004c340f463.png/100x100SC.DN02.jpg?l=de-DE",
       "genres": [],
       "url": "https://music.apple.com/de/playlist/deutschpop-deluxe/pl.acafd73ce54f4e7c931dc0ab555bfd5f"
     }

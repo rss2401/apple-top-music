@@ -1,0 +1,31 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 3,
+      "id": "pl.1bcaf727cdbf40cab7f7ba254a43fd24",
+      "name": "New Year's Eve Party 2026 🥂",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/n_6AD4Sd8gr3YsxSgahesA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/new-years-eve-party-2026/pl.1bcaf727cdbf40cab7f7ba254a43fd24"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 5,
+      "id": "pl.1bcaf727cdbf40cab7f7ba254a43fd24",
+      "name": "New Year's Eve Party 2026 🥂",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/n_6AD4Sd8gr3YsxSgahesA/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/new-years-eve-party-2026/pl.1bcaf727cdbf40cab7f7ba254a43fd24"
+    }
+  ]
+}

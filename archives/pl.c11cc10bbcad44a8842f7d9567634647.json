@@ -1,5 +1,5 @@
 {
-  "resultCount": 3,
+  "resultCount": 6,
   "results": [
     {
       "month": "202610",
@@ -39,6 +39,45 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/100x100SC.FPESS05.jpg?l=fr-FR",
       "genres": [],
       "url": "https://music.apple.com/fr/playlist/abba-les-indispensables/pl.c11cc10bbcad44a8842f7d9567634647"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 64,
+      "id": "pl.c11cc10bbcad44a8842f7d9567634647",
+      "name": "ABBA Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/100x100SC.FPESS05.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 29,
+      "id": "pl.c11cc10bbcad44a8842f7d9567634647",
+      "name": "ABBA : les indispensables",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/100x100SC.FPESS05.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/abba-les-indispensables/pl.c11cc10bbcad44a8842f7d9567634647"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 77,
+      "id": "pl.c11cc10bbcad44a8842f7d9567634647",
+      "name": "ABBA Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/77/b2/e3/77b2e3f8-3af4-1928-f411-901705218d2d/mza_402627401905230864.png/100x100SC.FPESS05.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/abba-essentials/pl.c11cc10bbcad44a8842f7d9567634647"
     }
   ]
 }

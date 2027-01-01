@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 67,
+      "id": "pl.c93d38df8b724b64a0d1029624805160",
+      "name": "シティポップ ベスト",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c1/16/17/c116173b-4592-4ef8-3145-7819de7c5301/c0d27e77-1c32-4a46-a6d2-0e41f9efd144.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%82%B7%E3%83%86%E3%82%A3%E3%83%9D%E3%83%83%E3%83%97-%E3%83%99%E3%82%B9%E3%83%88/pl.c93d38df8b724b64a0d1029624805160"
+    }
+  ]
+}

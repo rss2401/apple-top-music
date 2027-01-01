@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,35 @@
       "mediaType": "music",
       "feed": "top-songs",
       "rank": 33,
+      "artistName": "RK & Leto",
+      "id": "6841200398",
+      "name": "BAD WOMAN",
+      "releaseDate": "2026-12-11",
+      "kind": "songs",
+      "artistId": "1373310295",
+      "artistUrl": "https://music.apple.com/fr/artist/rk/1373310295",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/71/41/61714121-92da-260d-ba20-1c72d3a124c9/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "18",
+          "name": "Hip-hop/Rap",
+          "url": "https://itunes.apple.com/fr/genre/id18"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/bad-woman/6841199519?i=6841200398"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 64,
       "artistName": "RK & Leto",
       "id": "6841200398",
       "name": "BAD WOMAN",

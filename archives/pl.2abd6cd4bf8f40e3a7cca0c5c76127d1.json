@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -50,6 +50,19 @@
       "name": "Deutschrap 100",
       "kind": "playlists",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b1/a4/a9/b1a4a9b7-15ad-f668-d172-40db04e83643/c0d4744f-f311-4b22-8a65-2495e748d341.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/deutschrap-100/pl.2abd6cd4bf8f40e3a7cca0c5c76127d1"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 29,
+      "id": "pl.2abd6cd4bf8f40e3a7cca0c5c76127d1",
+      "name": "Deutschrap 100",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/76/4f/f0/764ff069-5b5e-7af9-776a-599d176ed5f9/ecbb3fe0-5592-4c6b-9543-5914ded2f70a.png/100x100SC.DN02.jpg?l=de-DE",
       "genres": [],
       "url": "https://music.apple.com/de/playlist/deutschrap-100/pl.2abd6cd4bf8f40e3a7cca0c5c76127d1"
     }

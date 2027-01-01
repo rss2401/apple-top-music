@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 93,
+      "id": "pl.f1a5bdfbb8344cb48898039532749a10",
+      "name": "はじめての 玉置浩二",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a6/39/3e/a6393eea-e695-d1e6-ea8b-07c6d8fa9cc5/mzl.gwiwkdwg.jpg/100x100SC.FPESS05.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE-%E7%8E%89%E7%BD%AE%E6%B5%A9%E4%BA%8C/pl.f1a5bdfbb8344cb48898039532749a10"
+    }
+  ]
+}

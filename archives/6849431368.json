@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 66,
+      "artistName": "Anastazja",
+      "id": "6849431368",
+      "name": "Someday (feat. Brian Tappert) [Brian Tappert Rework] [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/69/1d/07691dcc-0b15-b468-2674-6f6a68b15635/NYE2027_THUMBMAIL_CH14_011407.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro House"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/someday-feat-brian-tappert-brian-tappert-rework-live/6849431368"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 78,
+      "artistName": "Anastazja",
+      "id": "6849431368",
+      "name": "Someday (feat. Brian Tappert) [Brian Tappert Rework] [Live from NYE 2027: Soulection]",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/fr/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/07/69/1d/07691dcc-0b15-b468-2674-6f6a68b15635/NYE2027_THUMBMAIL_CH14_011407.png/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Afro house"
+        }
+      ],
+      "url": "https://music.apple.com/fr/music-video/someday-feat-brian-tappert-brian-tappert-rework-live/6849431368"
+    }
+  ]
+}

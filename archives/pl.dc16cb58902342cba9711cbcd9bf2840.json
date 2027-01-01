@@ -1,5 +1,5 @@
 {
-  "resultCount": 4,
+  "resultCount": 5,
   "results": [
     {
       "month": "202607",
@@ -46,6 +46,19 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 4,
+      "id": "pl.dc16cb58902342cba9711cbcd9bf2840",
+      "name": "J-Pop Now",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/83/62/5e/83625e21-20ec-fd9f-c769-8c61519dd46a/829b4289-f247-4fd6-98e9-d0fae8ee8c35.png/100x100SC.DN02.jpg?l=ja-JP",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/j-pop-now/pl.dc16cb58902342cba9711cbcd9bf2840"
+    },
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 9,
       "id": "pl.dc16cb58902342cba9711cbcd9bf2840",
       "name": "J-Pop Now",
       "kind": "playlists",

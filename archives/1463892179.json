@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 19,
+      "artistName": "Torsten Abrolat",
+      "id": "1463892179",
+      "name": "Musik für Katzen: Beruhigende Musik & Klänge für die Katze zum Entspannen und Schlafen (spezielle Katzenwohlfühl-Frequenzen)",
+      "releaseDate": "2019-05-17",
+      "kind": "albums",
+      "artistId": "254258781",
+      "artistUrl": "https://music.apple.com/de/artist/torsten-abrolat/254258781",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/c4/6b/fdc46b3d-b28a-a003-2ee3-77cad7d31c68/4251625902163_3000.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/musik-f%C3%BCr-katzen-beruhigende-musik-kl%C3%A4nge-f%C3%BCr-die-katze/1463892179"
+    }
+  ]
+}

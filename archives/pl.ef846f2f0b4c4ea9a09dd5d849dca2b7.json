@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 31,
+      "id": "pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+      "name": "Eurodance Essentials",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a4/03/4b/a4034b33-f415-a085-601c-7f1e1a7f5ba4/b657fe9b-f9aa-4719-bc2b-9fb6a43cecb0.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7"
+    }
+  ]
+}

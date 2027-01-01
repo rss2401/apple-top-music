@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,34 @@
       "mediaType": "music",
       "feed": "top-songs",
       "rank": 78,
+      "artistName": "TeddyBear",
+      "id": "1890501765",
+      "name": "Chaussures Roses",
+      "releaseDate": "2026-04-24",
+      "kind": "songs",
+      "artistId": "1880631993",
+      "artistUrl": "https://music.apple.com/fr/artist/teddybear/1880631993",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/36/83/853683cc-0a8c-599c-cb6e-863feda0abc4/cover.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/fr/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musique",
+          "url": "https://itunes.apple.com/fr/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/fr/album/chaussures-roses/1890501759?i=1890501765"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 98,
       "artistName": "TeddyBear",
       "id": "1890501765",
       "name": "Chaussures Roses",

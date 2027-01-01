@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 66,
+      "id": "pl.2e69eda9c8af461e8924dfebbcdf9794",
+      "name": "Jazz House",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/54/38/04/543804ee-a0d4-fa98-ff0b-1d2ca79daa4c/86c52429-5bfb-437f-9c86-e5df59fba985.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/jazz-house/pl.2e69eda9c8af461e8924dfebbcdf9794"
+    }
+  ]
+}

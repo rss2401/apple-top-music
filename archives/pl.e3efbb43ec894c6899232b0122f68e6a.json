@@ -1,0 +1,31 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 67,
+      "id": "pl.e3efbb43ec894c6899232b0122f68e6a",
+      "name": "Silvesterfeier",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e6/71/a7e6719f-7d66-aa78-8ee0-5fc363a39a19/e53c8dcf-8411-4b77-a49a-f22053def164.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/silvesterfeier/pl.e3efbb43ec894c6899232b0122f68e6a"
+    },
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 53,
+      "id": "pl.e3efbb43ec894c6899232b0122f68e6a",
+      "name": "Fête du nouvel an",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/a7/e6/71/a7e6719f-7d66-aa78-8ee0-5fc363a39a19/e53c8dcf-8411-4b77-a49a-f22053def164.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/f%C3%AAte-du-nouvel-an/pl.e3efbb43ec894c6899232b0122f68e6a"
+    }
+  ]
+}

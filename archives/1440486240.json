@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 69,
+      "artistName": "ABBA",
+      "id": "1440486240",
+      "name": "Happy New Year",
+      "releaseDate": "1980-01-01",
+      "kind": "music-videos",
+      "artistId": "372976",
+      "artistUrl": "https://music.apple.com/de/artist/abba/372976",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f0/13/cf/f013cff3-a5fd-9a9d-2b65-8681a76d8993/dj.hvhbbghk.jpg/100x69mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/happy-new-year/1440486240"
+    }
+  ]
+}

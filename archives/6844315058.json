@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 4,
   "results": [
     {
       "month": "202612",
@@ -22,6 +22,72 @@
         }
       ],
       "url": "https://music.apple.com/gb/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 23,
+      "artistName": "Don Toliver",
+      "id": "6844315058",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "releaseDate": "2026-12-07",
+      "kind": "music-videos",
+      "artistId": "1237012992",
+      "artistUrl": "https://music.apple.com/de/artist/don-toliver/1237012992",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-Hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/de/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 25,
+      "artistName": "Don Toliver",
+      "id": "6844315058",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "releaseDate": "2026-12-07",
+      "kind": "music-videos",
+      "artistId": "1237012992",
+      "artistUrl": "https://music.apple.com/gb/artist/don-toliver/1237012992",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-Hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 80,
+      "artistName": "Don Toliver",
+      "id": "6844315058",
+      "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "releaseDate": "2026-12-07",
+      "kind": "music-videos",
+      "artistId": "1237012992",
+      "artistUrl": "https://music.apple.com/us/artist/don-toliver/1237012992",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/91/52/969152ff-ac29-39d9-5d10-1cc4b4f3e491/USATV2613177.sca1.jpg/100x56mv.jpg",
+      "genres": [
+        {
+          "name": "Hip-Hop/Rap"
+        }
+      ],
+      "url": "https://music.apple.com/us/music-video/vogue-feat-tame-impala-fka-twigs/6844315058"
     }
   ]
 }

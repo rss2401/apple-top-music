@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "jp",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 98,
+      "id": "pl.626f622540894f8f98499ba4aab9a44d",
+      "name": "家族で楽しむお正月J-Pop",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features71/v4/29/8c/a7/298ca752-f17c-7fb7-7735-df6814112d3f/pr_source.png/100x25cc.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/jp/playlist/%E5%AE%B6%E6%97%8F%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E3%81%8A%E6%AD%A3%E6%9C%88j-pop/pl.626f622540894f8f98499ba4aab9a44d"
+    }
+  ]
+}

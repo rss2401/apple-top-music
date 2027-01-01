@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 61,
+      "id": "pl.e9fff9484be84b3c87b90108223d0dab",
+      "name": "Blind Test : Tubes 70 80 90 2000 2010 2020 🕺 | Blindtest Quizz Musical en Soirée",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/NhjZwabkk04atC5e_hsnkw/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/blind-test-tubes-70-80-90-2000-2010-2020-blindtest/pl.e9fff9484be84b3c87b90108223d0dab"
+    }
+  ]
+}

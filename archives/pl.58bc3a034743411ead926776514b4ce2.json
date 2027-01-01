@@ -1,0 +1,44 @@
+{
+  "resultCount": 3,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 97,
+      "id": "pl.58bc3a034743411ead926776514b4ce2",
+      "name": "Danser en famille",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d5/8f/ce/d58fce3c-d4fd-0a02-8993-e3cb6615efda/U0MtTVMtV1ctRmFtaWx5X0RhbmNlX1BhcnR5LUFEQU1fSUQ9MTQ1NzM3NTYyNy5wbmc.png/100x100SC.DN02.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/danser-en-famille/pl.58bc3a034743411ead926776514b4ce2"
+    },
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 78,
+      "id": "pl.58bc3a034743411ead926776514b4ce2",
+      "name": "Family Dance Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d5/8f/ce/d58fce3c-d4fd-0a02-8993-e3cb6615efda/U0MtTVMtV1ctRmFtaWx5X0RhbmNlX1BhcnR5LUFEQU1fSUQ9MTQ1NzM3NTYyNy5wbmc.png/100x100SC.DN02.jpg?l=en-GB",
+      "genres": [],
+      "url": "https://music.apple.com/gb/playlist/family-dance-party/pl.58bc3a034743411ead926776514b4ce2"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 73,
+      "id": "pl.58bc3a034743411ead926776514b4ce2",
+      "name": "Family Dance Party",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d5/8f/ce/d58fce3c-d4fd-0a02-8993-e3cb6615efda/U0MtTVMtV1ctRmFtaWx5X0RhbmNlX1BhcnR5LUFEQU1fSUQ9MTQ1NzM3NTYyNy5wbmc.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/family-dance-party/pl.58bc3a034743411ead926776514b4ce2"
+    }
+  ]
+}

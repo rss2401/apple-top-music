@@ -1,5 +1,5 @@
 {
-  "resultCount": 13,
+  "resultCount": 15,
   "results": [
     {
       "month": "202610",
@@ -163,6 +163,32 @@
       "mediaType": "music",
       "feed": "top-playlists",
       "rank": 5,
+      "id": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "name": "Holiday Hits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/100x100SC.DN02.jpg?l=en-US",
+      "genres": [],
+      "url": "https://music.apple.com/us/playlist/holiday-hits/pl.6ea68024aeae49ca9e81eaac6ef929cf"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 8,
+      "id": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
+      "name": "Weihnachtshits",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/ad/b1/f0adb14f-d581-6d95-62e6-0fd84a0c96b8/57a96970-255e-4ff3-be97-702d0a64dd05.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/weihnachtshits/pl.6ea68024aeae49ca9e81eaac6ef929cf"
+    },
+    {
+      "month": "202701",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 49,
       "id": "pl.6ea68024aeae49ca9e81eaac6ef929cf",
       "name": "Holiday Hits",
       "kind": "playlists",

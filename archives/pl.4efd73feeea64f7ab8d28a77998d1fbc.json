@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 56,
+      "id": "pl.4efd73feeea64f7ab8d28a77998d1fbc",
+      "name": "Vorglühen: Rock",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/32/c3/19/32c3198d-a778-5986-48fe-f23702bcc93a/U0MtTVMtV1ctVm9yZ2x1X2hlbl9Sb2NrLUFEQU1fSUQ9OTg2MTUyMjE4LnBuZw.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/vorgl%C3%BChen-rock/pl.4efd73feeea64f7ab8d28a77998d1fbc"
+    }
+  ]
+}

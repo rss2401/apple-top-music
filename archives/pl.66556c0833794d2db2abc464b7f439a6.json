@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 30,
+      "id": "pl.66556c0833794d2db2abc464b7f439a6",
+      "name": "Soirée Tubes 🕺 Playlist fête hits années 80 90 2000 2010 2020",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/rfqgvi7gx-yki12Q6_QBXg/100x100bb.jpg",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/soir%C3%A9e-tubes-playlist-f%C3%AAte-hits-ann%C3%A9es-80-90-2000-2010-2020/pl.66556c0833794d2db2abc464b7f439a6"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "resultCount": 12,
+  "resultCount": 13,
   "results": [
     {
       "month": "202607",
@@ -156,6 +156,19 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c5/51/38/c5513893-6092-3ab0-9a1d-e8e8001feeef/119b050f-feb9-472f-81ee-96fd6643fe9e.png/100x100SC.DN02.jpg?l=fr-FR",
       "genres": [],
       "url": "https://music.apple.com/fr/playlist/d%C3%A9tente-acoustique/pl.b5e8dbe8a706496496e1292466839207"
+    },
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 70,
+      "id": "pl.b5e8dbe8a706496496e1292466839207",
+      "name": "Acoustic Chill",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features126/v4/c5/51/38/c5513893-6092-3ab0-9a1d-e8e8001feeef/119b050f-feb9-472f-81ee-96fd6643fe9e.png/100x100SC.DN02.jpg?l=de-DE",
+      "genres": [],
+      "url": "https://music.apple.com/de/playlist/acoustic-chill/pl.b5e8dbe8a706496496e1292466839207"
     }
   ]
 }

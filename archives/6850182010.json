@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202612",
@@ -7,6 +7,34 @@
       "mediaType": "music",
       "feed": "top-albums",
       "rank": 9,
+      "artistName": "单依纯",
+      "id": "6850182010",
+      "name": "独白 - EP",
+      "releaseDate": "2026-12-20",
+      "kind": "albums",
+      "artistId": "1546181214",
+      "artistUrl": "https://music.apple.com/cn/artist/%E5%8D%95%E4%BE%9D%E7%BA%AF/1546181214",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/53/08a453a8-ffd6-266e-2531-0414b22e853c/196875121268.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "34",
+          "name": "音乐",
+          "url": "https://itunes.apple.com/cn/genre/id34"
+        },
+        {
+          "genreId": "14",
+          "name": "国际流行",
+          "url": "https://itunes.apple.com/cn/genre/id14"
+        }
+      ],
+      "url": "https://music.apple.com/cn/album/%E7%8B%AC%E7%99%BD-ep/6850182010"
+    },
+    {
+      "month": "202701",
+      "country": "cn",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 30,
       "artistName": "单依纯",
       "id": "6850182010",
       "name": "独白 - EP",

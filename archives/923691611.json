@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 48,
+      "artistName": "USHER",
+      "id": "923691611",
+      "name": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+      "releaseDate": "2010-07-12",
+      "kind": "songs",
+      "artistId": "15885",
+      "artistUrl": "https://music.apple.com/de/artist/usher/15885",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/2d/20742d10-aae0-7a0c-0509-e8f611be5787/884977705362.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "15",
+          "name": "R&B/Soul",
+          "url": "https://itunes.apple.com/de/genre/id15"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/dj-got-us-fallin-in-love-feat-pitbull/923691585?i=923691611"
+    }
+  ]
+}

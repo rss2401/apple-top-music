@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-albums",
+      "rank": 76,
+      "artistName": "Anastazja",
+      "id": "6845188108",
+      "name": "NYE 2027: Soulection (DJ Mix)",
+      "releaseDate": "2026-12-31",
+      "kind": "albums",
+      "artistId": "1819546134",
+      "artistUrl": "https://music.apple.com/de/artist/anastazja/1819546134",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/d4/62/13d46215-6661-204b-f995-b5bc4f0221b3/9f732ae6-88b0-48af-8d70-8c3c94b78783.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/de/genre/id17"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/nye-2027-soulection-dj-mix/6845188108"
+    }
+  ]
+}

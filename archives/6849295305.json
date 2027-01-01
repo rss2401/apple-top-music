@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "gb",
+      "mediaType": "music",
+      "feed": "top-music-videos",
+      "rank": 67,
+      "artistName": "ADÉLA",
+      "id": "6849295305",
+      "name": "Nasty Dirty Gross",
+      "releaseDate": "2026-12-31",
+      "kind": "music-videos",
+      "artistId": "1765924916",
+      "artistUrl": "https://music.apple.com/gb/artist/ad%C3%A9la/1765924916",
+      "contentAdvisoryRating": "Explict",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ec/b7/3f/ecb73fb8-9b1d-b6c6-38e4-0377ab89ca8b/26UM1IM57524.crop.jpg/100x75mv.jpg",
+      "genres": [
+        {
+          "name": "Pop"
+        }
+      ],
+      "url": "https://music.apple.com/gb/music-video/nasty-dirty-gross/6849295305"
+    }
+  ]
+}

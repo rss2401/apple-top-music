@@ -1,0 +1,18 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "fr",
+      "mediaType": "music",
+      "feed": "top-playlists",
+      "rank": 98,
+      "id": "pl.99a23c90f38c4a26a6c8b9d40997549d",
+      "name": "La Compagnie créole : les indispensables",
+      "kind": "playlists",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a4/5e/91/a45e910b-dceb-9d10-3b3c-d062f383ae32/mzl.aqabfsgy.jpg/100x100SC.FPESS05.jpg?l=fr-FR",
+      "genres": [],
+      "url": "https://music.apple.com/fr/playlist/la-compagnie-cr%C3%A9ole-les-indispensables/pl.99a23c90f38c4a26a6c8b9d40997549d"
+    }
+  ]
+}

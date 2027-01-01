@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202701",
+      "country": "de",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 64,
+      "artistName": "Timbaland",
+      "id": "1440748894",
+      "name": "The Way I Are (feat. Keri Hilson & D.O.E.)",
+      "releaseDate": "2007-04-02",
+      "kind": "songs",
+      "artistId": "3342627",
+      "artistUrl": "https://music.apple.com/de/artist/timbaland/3342627",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/100x99bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/de/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Musik",
+          "url": "https://itunes.apple.com/de/genre/id34"
+        }
+      ],
+      "url": "https://music.apple.com/de/album/the-way-i-are-feat-keri-hilson-d-o-e/1440748593?i=1440748894"
+    }
+  ]
+}
