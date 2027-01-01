@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 331122,
+      "collectionId": 1659975673,
+      "artistName": "Various Artists",
+      "collectionName": "Japanese New Year Healing Music Collection",
+      "collectionCensoredName": "Japanese New Year Healing Music Collection",
+      "collectionViewUrl": "https://music.apple.com/jp/album/japanese-new-year-healing-music-collection/1659975673?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/71/dc/b671dcad-a6d1-7d72-05d5-b8d6700a13da/4580010-31952.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/71/dc/b671dcad-a6d1-7d72-05d5-b8d6700a13da/4580010-31952.jpg/100x100bb.jpg",
+      "collectionPrice": 1528,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 20,
+      "copyright": "℗ 2022 Sugar Candy",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2022-12-31T08:00:00Z",
+      "primaryGenreName": "ワールド"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1082893764,
+      "trackId": 1770554293,
+      "artistName": "Gala",
+      "trackName": "Freed from Desire",
+      "trackCensoredName": "Freed from Desire",
+      "artistViewUrl": "https://music.apple.com/fr/artist/gala/1082893764?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/freed-from-desire/1770554293?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video221/v4/01/f7/76/01f776b2-f6ae-8a49-c356-a9e0cf8da2ee/mzvf_16726743621410349740.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/30/16/ae/3016aea9-b39f-f7e7-9ad7-cd040f20ee00/8056284755954_1_01.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/30/16/ae/3016aea9-b39f-f7e7-9ad7-cd040f20ee00/8056284755954_1_01.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/30/16/ae/3016aea9-b39f-f7e7-9ad7-cd040f20ee00/8056284755954_1_01.jpg/100x100bb.jpg",
+      "collectionPrice": 1.19,
+      "trackPrice": 1.19,
+      "releaseDate": "1996-08-09T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 214059,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Dance"
+    }
+  ]
+}

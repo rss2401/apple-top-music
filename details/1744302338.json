@@ -1,0 +1,24 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 151566958,
+      "collectionId": 1744302338,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Die Besten 80er Hits",
+      "collectionCensoredName": "Die Besten 80er Hits",
+      "collectionViewUrl": "https://music.apple.com/de/album/die-besten-80er-hits/1744302338?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/87/a0/8b87a09d-2bc7-e409-34da-2c772b895200/5059460289437.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/87/a0/8b87a09d-2bc7-e409-34da-2c772b895200/5059460289437.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 50,
+      "copyright": "℗ 2024 Warner Music Group - X5 Music Group",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2024-05-04T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

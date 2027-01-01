@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 201955086,
+      "collectionId": 563923351,
+      "trackId": 563923509,
+      "artistName": "Calvin Harris",
+      "collectionName": "18 Months (Deluxe Edition)",
+      "trackName": "Feel So Close (Radio Edit)",
+      "collectionCensoredName": "18 Months (Deluxe Edition)",
+      "trackCensoredName": "Feel So Close (Radio Edit)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/calvin-harris/201955086?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/feel-so-close-radio-edit/563923351?i=563923509&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/feel-so-close-radio-edit/563923351?i=563923509&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/ab/a0/7eaba0bb-1c08-abcd-e685-571f20639e08/mzaf_11839448058287270683.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "trackPrice": 0.99,
+      "releaseDate": "2011-08-19T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 23,
+      "trackNumber": 3,
+      "trackTimeMillis": 206413,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Dance",
+      "isStreamable": true
+    }
+  ]
+}

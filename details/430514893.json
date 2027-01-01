@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 17768486,
+      "collectionId": 430514888,
+      "trackId": 430514893,
+      "artistName": "Natasha Bedingfield",
+      "collectionName": "Unwritten",
+      "trackName": "Unwritten",
+      "collectionCensoredName": "Unwritten",
+      "trackCensoredName": "Unwritten",
+      "artistViewUrl": "https://music.apple.com/de/artist/natasha-bedingfield/17768486?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/unwritten/430514888?i=430514893&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/unwritten/430514888?i=430514893&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/9f/d1/c19fd1a0-81c2-e342-0b05-709a07b1c320/mzaf_6968857392182098040.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/dd/1c/1bdd1cf6-c75e-e174-1fda-65d320a4e178/ticket.ejbavdpq.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/dd/1c/1bdd1cf6-c75e-e174-1fda-65d320a4e178/ticket.ejbavdpq.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/dd/1c/1bdd1cf6-c75e-e174-1fda-65d320a4e178/ticket.ejbavdpq.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2004-09-06T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 14,
+      "trackNumber": 4,
+      "trackTimeMillis": 259333,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

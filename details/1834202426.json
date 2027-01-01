@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 979195661,
+      "collectionId": 1834202426,
+      "amgArtistId": 1195130,
+      "artistName": "阿密特",
+      "collectionName": "阿密特意識專輯 (感官升級版)",
+      "collectionCensoredName": "阿密特意識專輯 (感官升級版)",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E9%98%BF%E5%AF%86%E7%89%B9/979195661?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E9%98%BF%E5%AF%86%E7%89%B9%E6%84%8F%E8%AD%98%E5%B0%88%E8%BC%AF-%E6%84%9F%E5%AE%98%E5%8D%87%E7%B4%9A%E7%89%88/1834202426?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/7c/27/f37c270b-aeb2-e2ad-a2ff-2c8e19d301f8/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/7c/27/f37c270b-aeb2-e2ad-a2ff-2c8e19d301f8/cover.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 12,
+      "copyright": "℗ 2009 Mei Entertainment Ltd",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2009-08-21T07:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

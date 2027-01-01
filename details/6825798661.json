@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 6825798663,
+      "collectionId": 6825798661,
+      "artistName": "Tiefschlafgeräusche",
+      "collectionName": "Braunes Rauschen",
+      "collectionCensoredName": "Braunes Rauschen",
+      "artistViewUrl": "https://music.apple.com/de/artist/tiefschlafger%C3%A4usche/6825798663?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/braunes-rauschen/6825798661?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/5d/de/b05dde67-9496-fea7-90a4-d4164f31785b/1573180.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/5d/de/b05dde67-9496-fea7-90a4-d4164f31785b/1573180.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 20,
+      "copyright": "℗ 2021 Tiefschlafgeräusche",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2021-10-19T07:00:00Z",
+      "primaryGenreName": "Ambient"
+    }
+  ]
+}

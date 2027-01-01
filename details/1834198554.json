@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 422255649,
+      "collectionId": 1834198554,
+      "amgArtistId": 320442,
+      "artistName": "张惠妹",
+      "collectionName": "偷故事的人",
+      "collectionCensoredName": "偷故事的人",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E5%BC%A0%E6%83%A0%E5%A6%B9/422255649?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E5%81%B7%E6%95%85%E4%BA%8B%E7%9A%84%E4%BA%BA/1834198554?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/ea/32/4aea3283-2bcf-c075-ad2d-c48bf6e19dcd/cover.jpg/100x100bb.jpg",
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 10,
+      "copyright": "℗ 2017 Mei Entertainment Ltd",
+      "country": "CHN",
+      "currency": "CNY",
+      "releaseDate": "2017-12-12T08:00:00Z",
+      "primaryGenreName": "国语流行"
+    }
+  ]
+}

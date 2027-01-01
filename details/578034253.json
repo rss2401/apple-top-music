@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 4035426,
+      "collectionId": 578034253,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Party Hits",
+      "collectionCensoredName": "Party Hits",
+      "collectionViewUrl": "https://music.apple.com/de/album/party-hits/578034253?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/10/64/731064d2-e48c-e862-bf3c-c6d1bbf709e6/886443746329.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/10/64/731064d2-e48c-e862-bf3c-c6d1bbf709e6/886443746329.jpg/100x100bb.jpg",
+      "collectionPrice": -1,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 50,
+      "copyright": "℗ 2012 Sony Music Entertainment",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2012-11-16T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

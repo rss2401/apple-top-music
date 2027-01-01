@@ -1,0 +1,30 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1419227,
+      "trackId": 980687544,
+      "artistName": "Beyoncé & JAŸ-Z",
+      "trackName": "Crazy in Love",
+      "trackCensoredName": "Crazy in Love",
+      "artistViewUrl": "https://music.apple.com/fr/artist/beyonc%C3%A9/1419227?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/crazy-in-love/980687544?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/8a/3c/14/8a3c1492-4744-2013-bddb-971157ca7b73/mzvf_13519084107486538390.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/d7/a3/72/d7a37201-5a59-6052-92b7-8c455edba36c/dj.ptuscpkc.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/d7/a3/72/d7a37201-5a59-6052-92b7-8c455edba36c/dj.ptuscpkc.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/d7/a3/72/d7a37201-5a59-6052-92b7-8c455edba36c/dj.ptuscpkc.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2003-05-18T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "cleaned",
+      "trackTimeMillis": 236800,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "contentAdvisoryRating": "Clean"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 217005,
+      "trackId": 276269931,
+      "artistName": "Britney Spears",
+      "trackName": "Toxic",
+      "trackCensoredName": "Toxic",
+      "artistViewUrl": "https://music.apple.com/fr/artist/britney-spears/217005?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/toxic/276269931?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/70/1c/a5/701ca52e-d85d-e261-2494-98375200b150/mzvf_14927341468462381615.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2004-01-13T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 211838,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Pop"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 217005,
+      "trackId": 276269931,
+      "artistName": "Britney Spears",
+      "trackName": "Toxic",
+      "trackCensoredName": "Toxic",
+      "artistViewUrl": "https://music.apple.com/gb/artist/britney-spears/217005?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/toxic/276269931?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/70/1c/a5/701ca52e-d85d-e261-2494-98375200b150/mzvf_14927341468462381615.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video123/v4/6e/12/56/6e125608-32d4-37dd-02da-d024979427f6/dj.mntnhunz.jpg/100x100bb.jpg",
+      "collectionPrice": 1.89,
+      "trackPrice": 1.89,
+      "releaseDate": "2004-01-13T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 211838,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

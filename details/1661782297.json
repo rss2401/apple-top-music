@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 882054,
+      "collectionId": 1661782297,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Silvester Party Mix",
+      "collectionCensoredName": "Silvester Party Mix",
+      "collectionViewUrl": "https://music.apple.com/de/album/silvester-party-mix/1661782297?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/24/a1/ae/24a1ae38-b067-336f-a96c-523784e4ac09/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/24/a1/ae/24a1ae38-b067-336f-a96c-523784e4ac09/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 15,
+      "copyright": "℗ 2022 Future House Cloud",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2022-12-29T08:00:00Z",
+      "primaryGenreName": "Dance"
+    }
+  ]
+}

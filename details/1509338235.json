@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 451785386,
+      "collectionId": 1509338234,
+      "trackId": 1509338235,
+      "artistName": "Ofenbach & Quarterhead",
+      "collectionName": "Head Shoulders Knees & Toes (feat. Norma Jean Martine) - Single",
+      "trackName": "Head Shoulders Knees & Toes (feat. Norma Jean Martine)",
+      "collectionCensoredName": "Head Shoulders Knees & Toes (feat. Norma Jean Martine) - Single",
+      "trackCensoredName": "Head Shoulders Knees & Toes (feat. Norma Jean Martine)",
+      "artistViewUrl": "https://music.apple.com/de/artist/ofenbach/451785386?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/head-shoulders-knees-toes-feat-norma-jean-martine/1509338234?i=1509338235&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/head-shoulders-knees-toes-feat-norma-jean-martine/1509338234?i=1509338235&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/44/25/654425ef-344a-a61e-fecd-59b471e78001/mzaf_12861468754257711940.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/d5/36/dad536e0-4851-fb69-1079-56516826fc34/190295222116.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/d5/36/dad536e0-4851-fb69-1079-56516826fc34/190295222116.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/d5/36/dad536e0-4851-fb69-1079-56516826fc34/190295222116.jpg/100x100bb.jpg",
+      "collectionPrice": 1.29,
+      "trackPrice": 1.29,
+      "releaseDate": "2020-05-08T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 156960,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Electronic",
+      "isStreamable": true
+    }
+  ]
+}

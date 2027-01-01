@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 151566958,
+      "collectionId": 1421199769,
+      "artistName": "Multi-interprètes",
+      "collectionName": "Le disque d'or des années 80",
+      "collectionCensoredName": "Le disque d'or des années 80",
+      "collectionViewUrl": "https://music.apple.com/fr/album/le-disque-dor-des-ann%C3%A9es-80/1421199769?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/89/6f/03896fe7-c6c8-df68-5ea0-852f7645ef58/3596973599193_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/89/6f/03896fe7-c6c8-df68-5ea0-852f7645ef58/3596973599193_cover.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 47,
+      "copyright": "℗ 2018 Wagram Music",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2018-08-17T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

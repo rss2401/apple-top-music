@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1788769355,
+      "collectionId": 1790071028,
+      "artistName": "Tierisch entspannt",
+      "collectionName": "Einschlafmusik für Hunde mit braunem Rauschen  Entspannende Musik zum Einschlafen  Schlafmusik (Brown Noise)",
+      "collectionCensoredName": "Einschlafmusik für Hunde mit braunem Rauschen  Entspannende Musik zum Einschlafen  Schlafmusik (Brown Noise)",
+      "artistViewUrl": "https://music.apple.com/de/artist/tierisch-entspannt/1788769355?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/einschlafmusik-f%C3%BCr-hunde-mit-braunem-rauschen-entspannende/1790071028?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/04/dc/ca04dc84-070b-ddb8-6bac-1ddb9390b40b/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/04/dc/ca04dc84-070b-ddb8-6bac-1ddb9390b40b/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 21,
+      "copyright": "℗ 2025 Tierisch entspannt",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2025-01-09T08:00:00Z",
+      "primaryGenreName": "Alternative"
+    }
+  ]
+}

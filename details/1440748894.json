@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 3342627,
+      "collectionId": 1440748593,
+      "trackId": 1440748894,
+      "artistName": "Timbaland",
+      "collectionName": "Shock Value",
+      "trackName": "The Way I Are (feat. Keri Hilson & D.O.E.)",
+      "collectionCensoredName": "Shock Value",
+      "trackCensoredName": "The Way I Are (feat. Keri Hilson & D.O.E.)",
+      "artistViewUrl": "https://music.apple.com/de/artist/timbaland/3342627?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/the-way-i-are-feat-keri-hilson-d-o-e/1440748593?i=1440748894&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/the-way-i-are-feat-keri-hilson-d-o-e/1440748593?i=1440748894&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/97/c2/c797c207-28c7-1683-598e-9925e0712755/mzaf_2544465365523764275.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2007-04-02T07:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 17,
+      "trackNumber": 4,
+      "trackTimeMillis": 179147,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

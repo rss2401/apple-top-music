@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 254258781,
+      "collectionId": 1463892179,
+      "amgArtistId": 1057260,
+      "artistName": "Torsten Abrolat",
+      "collectionName": "Musik für Katzen: Beruhigende Musik & Klänge für die Katze zum Entspannen und Schlafen (spezielle Katzenwohlfühl-Frequenzen)",
+      "collectionCensoredName": "Musik für Katzen: Beruhigende Musik & Klänge für die Katze zum Entspannen und Schlafen (spezielle Katzenwohlfühl-Frequenzen)",
+      "artistViewUrl": "https://books.apple.com/de/author/torsten-abrolat/id254258781?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/musik-f%C3%BCr-katzen-beruhigende-musik-kl%C3%A4nge-f%C3%BCr-die-katze/1463892179?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/c4/6b/fdc46b3d-b28a-a003-2ee3-77cad7d31c68/4251625902163_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/c4/6b/fdc46b3d-b28a-a003-2ee3-77cad7d31c68/4251625902163_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 24,
+      "copyright": "℗ 2019 SyncSouls",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2019-05-17T07:00:00Z",
+      "primaryGenreName": "New Age"
+    }
+  ]
+}

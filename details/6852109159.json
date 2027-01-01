@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1773011300,
+      "collectionId": 6852109159,
+      "artistName": "MADEINBEN10",
+      "collectionName": "Made 1n",
+      "collectionCensoredName": "Made 1n",
+      "artistViewUrl": "https://music.apple.com/jp/artist/madeinben10/1773011300?uo=4",
+      "collectionViewUrl": "https://music.apple.com/jp/album/made-1n/6852109159?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/100x100bb.jpg",
+      "collectionPrice": 2037,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 11,
+      "copyright": "℗ 2026 MADEINBEN10",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "primaryGenreName": "ヒップホップ／ラップ"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1788769355,
+      "collectionId": 1793970195,
+      "artistName": "Tierisch entspannt",
+      "collectionName": "Entspannungsmusik für Hunde",
+      "collectionCensoredName": "Entspannungsmusik für Hunde",
+      "artistViewUrl": "https://music.apple.com/de/artist/tierisch-entspannt/1788769355?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/entspannungsmusik-f%C3%BCr-hunde/1793970195?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/67/e5/ff67e596-3dde-1e15-1e82-78e9a33a9884/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/67/e5/ff67e596-3dde-1e15-1e82-78e9a33a9884/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 21,
+      "copyright": "℗ 2025 Tierisch entspannt",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2025-01-30T08:00:00Z",
+      "primaryGenreName": "Alternative"
+    }
+  ]
+}

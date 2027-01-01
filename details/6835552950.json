@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 14812598,
+      "collectionId": 6835552950,
+      "amgArtistId": 70251,
+      "artistName": "Samy Deluxe & DJ Desue",
+      "collectionName": "D&D",
+      "collectionCensoredName": "D&D",
+      "artistViewUrl": "https://music.apple.com/de/artist/samy-deluxe/14812598?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/d-d/6835552950?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/4d/c8/054dc825-765a-08de-1e35-ae5fc021d69e/26UM1IM32821.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/4d/c8/054dc825-765a-08de-1e35-ae5fc021d69e/26UM1IM32821.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 18,
+      "copyright": "A Vertigo Berlin release; ℗ 2027 Samy Deluxe, under exclusive license to Universal Music GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2027-01-01T08:00:00Z",
+      "primaryGenreName": "Hip-Hop"
+    }
+  ]
+}

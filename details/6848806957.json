@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1001696240,
+      "collectionId": 6848806957,
+      "amgArtistId": 3120681,
+      "artistName": "Joel Corry",
+      "collectionName": "Joel Corry's Workout 2027 (DJ Mix)",
+      "collectionCensoredName": "Joel Corry's Workout 2027 (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/joel-corry/1001696240?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/joel-corrys-workout-2027-dj-mix/6848806957?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/89/c8/9c89c8b8-6239-80a7-13bb-63adc12845cc/481fb37f-e8fb-44bf-9248-276bc519b18b.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/89/c8/9c89c8b8-6239-80a7-13bb-63adc12845cc/481fb37f-e8fb-44bf-9248-276bc519b18b.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 21,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-12-28T08:00:00Z",
+      "primaryGenreName": "House"
+    }
+  ]
+}

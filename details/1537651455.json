@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1031397873,
+      "collectionId": 1537651455,
+      "amgArtistId": 3128482,
+      "artistName": "Dua Lipa",
+      "collectionName": "Future Nostalgia (Deluxe)",
+      "collectionCensoredName": "Future Nostalgia (Deluxe)",
+      "artistViewUrl": "https://music.apple.com/de/artist/dua-lipa/1031397873?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/future-nostalgia-deluxe/1537651455?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/66/f9/9966f925-4722-a08c-c7f0-64f2f92a43c8/20UMGIM01607.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/99/66/f9/9966f925-4722-a08c-c7f0-64f2f92a43c8/20UMGIM01607.rgb.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 13,
+      "copyright": "An URBAN release; ℗ 2020 Dua Lipa Limited, under exclusive license to Universal Music GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2020-03-27T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 80204262,
+      "collectionId": 943232434,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "90s 100 Hits",
+      "collectionCensoredName": "90s 100 Hits",
+      "collectionViewUrl": "https://music.apple.com/de/album/90s-100-hits/943232434?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b1/48/e8/b148e844-469c-7357-a765-253eb83ba4a2/886444962599.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b1/48/e8/b148e844-469c-7357-a765-253eb83ba4a2/886444962599.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 100,
+      "copyright": "℗ This compilation (P) 2014 Sony Music Entertainment",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2014-11-28T08:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1419227,
+      "collectionId": 1630005298,
+      "artistName": "Beyoncé",
+      "collectionName": "RENAISSANCE",
+      "collectionCensoredName": "RENAISSANCE",
+      "artistViewUrl": "https://music.apple.com/us/artist/beyonc%C3%A9/1419227?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/renaissance/1630005298?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/05/f3/0505f338-9873-feb4-af7f-27a470405e5f/196589246974.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/05/f3/0505f338-9873-feb4-af7f-27a470405e5f/196589246974.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 16,
+      "copyright": "℗ 2022 Parkwood Entertainment LLC, under exclusive license to Columbia Records, a Division of Sony Music Entertainment",
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2022-07-29T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

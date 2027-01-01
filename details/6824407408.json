@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 956011835,
+      "trackId": 6824407408,
+      "artistName": "マカロニえんぴつ",
+      "trackName": "運命さがし",
+      "trackCensoredName": "運命さがし",
+      "artistViewUrl": "https://music.apple.com/jp/artist/%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%8B%E3%81%88%E3%82%93%E3%81%B4%E3%81%A4/956011835?uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/music-video/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6824407408?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/3e/8f/c1/3e8fc14a-54a3-da04-44e5-f3244064cc76/mzvf_7636701286317937995.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/89/2d/39/892d3910-efa1-42d4-06de-f57e569d9f4b/TFCC_89818_T01.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/89/2d/39/892d3910-efa1-42d4-06de-f57e569d9f4b/TFCC_89818_T01.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/89/2d/39/892d3910-efa1-42d4-06de-f57e569d9f4b/TFCC_89818_T01.jpg/100x100bb.jpg",
+      "collectionPrice": 407,
+      "trackPrice": 407,
+      "releaseDate": "2026-09-16T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 244502,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "J-Pop"
+    }
+  ]
+}

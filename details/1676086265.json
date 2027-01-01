@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 153089,
+      "collectionId": 1676086264,
+      "trackId": 1676086265,
+      "artistName": "Erasure",
+      "collectionName": "The Innocents (2009 Remaster)",
+      "trackName": "A Little Respect (2009 Remaster)",
+      "collectionCensoredName": "The Innocents (2009 Remaster)",
+      "trackCensoredName": "A Little Respect (2009 Remaster)",
+      "artistViewUrl": "https://music.apple.com/gb/artist/erasure/153089?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/a-little-respect-2009-remaster/1676086264?i=1676086265&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/a-little-respect-2009-remaster/1676086264?i=1676086265&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/d3/7e/d1d37eab-d231-76f0-6fe2-9448bf6566ad/mzaf_17602610552372913787.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/f1/b5/eff1b59b-8ef9-429b-f969-80afd9d02065/4050538288308.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/f1/b5/eff1b59b-8ef9-429b-f969-80afd9d02065/4050538288308.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/f1/b5/eff1b59b-8ef9-429b-f969-80afd9d02065/4050538288308.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1988-04-10T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 11,
+      "trackNumber": 1,
+      "trackTimeMillis": 213087,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

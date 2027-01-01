@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 5869117,
+      "collectionId": 1440737099,
+      "trackId": 1440737349,
+      "artistName": "Lil Wayne",
+      "collectionName": "Tha Carter III",
+      "trackName": "Lollipop (feat. Static Major)",
+      "collectionCensoredName": "Tha Carter III",
+      "trackCensoredName": "Lollipop (feat. Static Major)",
+      "artistViewUrl": "https://music.apple.com/us/artist/lil-wayne/5869117?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/lollipop-feat-static-major/1440737099?i=1440737349&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/lollipop-feat-static-major/1440737099?i=1440737349&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/0d/fe/fd0dfe54-c072-ab69-69de-69f925c30297/mzaf_9325826586491547348.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/f8/21/6cf8210e-4c82-2b9a-8213-0d3ce0df5bdb/08UMGIM10308.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/f8/21/6cf8210e-4c82-2b9a-8213-0d3ce0df5bdb/08UMGIM10308.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/f8/21/6cf8210e-4c82-2b9a-8213-0d3ce0df5bdb/08UMGIM10308.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2008-03-13T07:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 18,
+      "trackNumber": 12,
+      "trackTimeMillis": 299333,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Hip-Hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

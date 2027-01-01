@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 372976,
+      "trackId": 1440486240,
+      "artistName": "ABBA",
+      "trackName": "Happy New Year",
+      "trackCensoredName": "Happy New Year",
+      "artistViewUrl": "https://music.apple.com/de/artist/abba/372976?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/happy-new-year/1440486240?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video126/v4/08/b4/5c/08b45c21-7109-5270-f1e6-cb8688c0a1bc/mzvf_11993741868958764632.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f0/13/cf/f013cff3-a5fd-9a9d-2b65-8681a76d8993/dj.hvhbbghk.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f0/13/cf/f013cff3-a5fd-9a9d-2b65-8681a76d8993/dj.hvhbbghk.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f0/13/cf/f013cff3-a5fd-9a9d-2b65-8681a76d8993/dj.hvhbbghk.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "1980-01-01T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 266750,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

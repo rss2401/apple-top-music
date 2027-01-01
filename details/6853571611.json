@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 36270,
+      "collectionId": 6853571611,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Silvester Party Hits 2026/2027",
+      "collectionCensoredName": "Silvester Party Hits 2026/2027",
+      "collectionViewUrl": "https://music.apple.com/de/album/silvester-party-hits-2026-2027/6853571611?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/e2/e6/6be2e6e3-7bfe-19e0-8afc-34af6ffa51eb/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/e2/e6/6be2e6e3-7bfe-19e0-8afc-34af6ffa51eb/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 50,
+      "copyright": "℗ 2026 Cloud Music / Future House Cloud",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "primaryGenreName": "Dance"
+    }
+  ]
+}

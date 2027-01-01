@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1244580928,
+      "collectionId": 1647585339,
+      "artistName": "Weißes Rauschen HD",
+      "collectionName": "Zeit für braunes Rauschen",
+      "collectionCensoredName": "Zeit für braunes Rauschen",
+      "artistViewUrl": "https://music.apple.com/de/artist/wei%C3%9Fes-rauschen-hd/1244580928?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/zeit-f%C3%BCr-braunes-rauschen/1647585339?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/ae/0d/f1ae0d9b-c2a2-2276-7317-ccacb2ac16df/cover_10244233.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/ae/0d/f1ae0d9b-c2a2-2276-7317-ccacb2ac16df/cover_10244233.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 20,
+      "copyright": "℗ 2022 Entspannungsetikett",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2022-10-08T07:00:00Z",
+      "primaryGenreName": "Ambient"
+    }
+  ]
+}

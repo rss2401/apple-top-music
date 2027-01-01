@@ -1,0 +1,45 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849430251,
+      "artistName": "Anastazja",
+      "trackName": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "trackCensoredName": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "artistViewUrl": "https://music.apple.com/de/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/havent-you-heard-fitzys-fully-charged-mix-live-from/6849430251?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Afro House"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849430251,
+      "artistName": "Anastazja",
+      "trackName": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "trackCensoredName": "Haven't You Heard (Fitzy's Fully Charged Mix) [Live from NYE 2027: Soulection]",
+      "artistViewUrl": "https://music.apple.com/fr/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/havent-you-heard-fitzys-fully-charged-mix-live-from/6849430251?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/a8/75/bea87588-0f7f-6b72-efb0-e5bc7f8cdffd/NYE2027_THUMBMAIL_CH13_022422.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Afro house"
+    }
+  ]
+}

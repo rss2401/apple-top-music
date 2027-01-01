@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 15885,
+      "collectionId": 923691585,
+      "trackId": 923691611,
+      "artistName": "USHER",
+      "collectionName": "Raymond v Raymond (Expanded Edition)",
+      "trackName": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+      "collectionCensoredName": "Raymond v Raymond (Expanded Edition)",
+      "trackCensoredName": "DJ Got Us Fallin' in Love (feat. Pitbull)",
+      "artistViewUrl": "https://music.apple.com/de/artist/usher/15885?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/dj-got-us-fallin-in-love-feat-pitbull/923691585?i=923691611&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/dj-got-us-fallin-in-love-feat-pitbull/923691585?i=923691611&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/b4/f0/3ab4f0c4-8c32-d4ee-249e-3d8667b9d123/mzaf_3758309532058682733.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/2d/20742d10-aae0-7a0c-0509-e8f611be5787/884977705362.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/2d/20742d10-aae0-7a0c-0509-e8f611be5787/884977705362.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/2d/20742d10-aae0-7a0c-0509-e8f611be5787/884977705362.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2010-07-12T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 22,
+      "trackNumber": 16,
+      "trackTimeMillis": 220800,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "R&B/Soul",
+      "isStreamable": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 289550,
+      "trackId": 326342850,
+      "artistName": "OutKast",
+      "trackName": "Hey Ya!",
+      "trackCensoredName": "Hey Ya!",
+      "artistViewUrl": "https://music.apple.com/fr/artist/outkast/289550?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/hey-ya/326342850?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/100x100bb.jpg",
+      "releaseDate": "2003-09-22T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-hop/Rap"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 289550,
+      "trackId": 326342850,
+      "artistName": "Outkast",
+      "trackName": "Hey Ya!",
+      "trackCensoredName": "Hey Ya!",
+      "artistViewUrl": "https://music.apple.com/gb/artist/outkast/289550?uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/music-video/hey-ya/326342850?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/72/d2/15/72d21542-7471-fdbf-aa92-4c70a22a0c25/dj.nqxebprr.jpg/100x100bb.jpg",
+      "releaseDate": "2003-09-22T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Hip-Hop/Rap"
+    }
+  ]
+}

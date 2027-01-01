@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 271256,
+      "collectionId": 1418213110,
+      "trackId": 1418213402,
+      "artistName": "Drake",
+      "collectionName": "Scorpion",
+      "trackName": "In My Feelings",
+      "collectionCensoredName": "Scorpion",
+      "trackCensoredName": "In My Feelings",
+      "artistViewUrl": "https://music.apple.com/us/artist/drake/271256?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/in-my-feelings/1418213110?i=1418213402&uo=4",
+      "trackViewUrl": "https://music.apple.com/us/album/in-my-feelings/1418213110?i=1418213402&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/59/2f/6c592f9b-99af-485a-461f-f379a98fd110/mzaf_4057620018861205477.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2018-06-29T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 2,
+      "discNumber": 2,
+      "trackCount": 13,
+      "trackNumber": 9,
+      "trackTimeMillis": 217933,
+      "country": "USA",
+      "currency": "USD",
+      "primaryGenreName": "Hip-Hop/Rap",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

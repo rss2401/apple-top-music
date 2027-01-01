@@ -1,0 +1,36 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 300117743,
+      "collectionId": 6853170039,
+      "trackId": 6853170040,
+      "artistName": "周杰伦, Hosea, 柯有伦 & 杨瑞代",
+      "collectionName": "摇滚圣徒 - Single",
+      "trackName": "摇滚圣徒",
+      "collectionCensoredName": "摇滚圣徒 - Single",
+      "trackCensoredName": "摇滚圣徒",
+      "artistViewUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743?uo=4",
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92/6853170039?i=6853170040&uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/album/%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92/6853170039?i=6853170040&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/85/62/e9856293-c9ec-cf1b-557b-a3f0192675c7/mzaf_10240388413784791267.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/8a/62/dd8a6209-ac30-4ca3-89e5-52449543867e/4000x4000_1.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/8a/62/dd8a6209-ac30-4ca3-89e5-52449543867e/4000x4000_1.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/8a/62/dd8a6209-ac30-4ca3-89e5-52449543867e/4000x4000_1.jpg/100x100bb.jpg",
+      "releaseDate": "2026-12-30T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 228949,
+      "country": "CHN",
+      "currency": "CNY",
+      "primaryGenreName": "国语流行",
+      "isStreamable": true
+    }
+  ]
+}

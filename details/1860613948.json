@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 2355964,
+      "collectionId": 1860613948,
+      "artistName": "Wiener Philharmoniker & Yannick Nézet-Séguin",
+      "collectionName": "Neujahrskonzert 2026 / New Year's Concert 2026 / Concert du Nouvel An 2026",
+      "collectionCensoredName": "Neujahrskonzert 2026 / New Year's Concert 2026 / Concert du Nouvel An 2026",
+      "artistViewUrl": "https://music.apple.com/de/artist/wiener-philharmoniker/2355964?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/neujahrskonzert-2026-new-years-concert-2026-concert/1860613948?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/55/68/6855680c-2778-59c2-b2da-2f3314cfab87/196873944555.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/55/68/6855680c-2778-59c2-b2da-2f3314cfab87/196873944555.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 21,
+      "copyright": "℗ 2026 Sony Classical, a label of Sony Music Entertainment, under exclusive license from Wiener Philharmoniker",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-01-09T08:00:00Z",
+      "primaryGenreName": "Klassik"
+    }
+  ]
+}

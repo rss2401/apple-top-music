@@ -1,0 +1,47 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 432464201,
+      "collectionId": 6842211880,
+      "amgArtistId": 2284301,
+      "artistName": "Alesso",
+      "collectionName": "NYE 2027 (DJ Mix)",
+      "collectionCensoredName": "NYE 2027 (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/us/artist/alesso/432464201?uo=4",
+      "collectionViewUrl": "https://music.apple.com/us/album/nye-2027-dj-mix/6842211880?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 18,
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "primaryGenreName": "Dance"
+    },
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 432464201,
+      "collectionId": 6842211880,
+      "amgArtistId": 2284301,
+      "artistName": "Alesso",
+      "collectionName": "NYE 2027 (DJ Mix)",
+      "collectionCensoredName": "NYE 2027 (DJ Mix)",
+      "artistViewUrl": "https://music.apple.com/de/artist/alesso/432464201?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/nye-2027-dj-mix/6842211880?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 18,
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-12-15T08:00:00Z",
+      "primaryGenreName": "Dance"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 277293880,
+      "trackId": 1500824304,
+      "artistName": "Lady Gaga",
+      "trackName": "Stupid Love",
+      "trackCensoredName": "Stupid Love",
+      "artistViewUrl": "https://music.apple.com/fr/artist/lady-gaga/277293880?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/stupid-love/1500824304?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video114/v4/cd/83/32/cd8332ad-c8c0-f654-0f33-7be6457039c1/mzvf_13773737383334554539.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e8/13/ae/e813ae53-d2be-0e03-826c-09286fcaab1e/20UMGIM14446.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e8/13/ae/e813ae53-d2be-0e03-826c-09286fcaab1e/20UMGIM14446.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video114/v4/e8/13/ae/e813ae53-d2be-0e03-826c-09286fcaab1e/20UMGIM14446.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2020-02-28T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 217342,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

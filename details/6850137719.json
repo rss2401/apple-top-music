@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1455932742,
+      "collectionId": 6850137355,
+      "trackId": 6850137719,
+      "artistName": "Pashanim",
+      "collectionName": "Betterdayz - Single",
+      "trackName": "liegen bleiben freestyle",
+      "collectionCensoredName": "Betterdayz - Single",
+      "trackCensoredName": "liegen bleiben freestyle",
+      "artistViewUrl": "https://music.apple.com/de/artist/pashanim/1455932742?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/liegen-bleiben-freestyle/6850137355?i=6850137719&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/liegen-bleiben-freestyle/6850137355?i=6850137719&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/38/fe/1438febb-5be6-292e-1fe1-9a106e74f539/mzaf_2434493886152241459.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 1.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-28T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 2,
+      "trackNumber": 1,
+      "trackTimeMillis": 122354,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop",
+      "isStreamable": true
+    }
+  ]
+}

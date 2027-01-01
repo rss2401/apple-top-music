@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 543948286,
+      "collectionId": 560097651,
+      "amgArtistId": 2759656,
+      "artistName": "Macklemore & Ryan Lewis",
+      "collectionName": "The Heist (Deluxe Edition)",
+      "collectionCensoredName": "The Heist (Deluxe Edition)",
+      "artistViewUrl": "https://music.apple.com/de/artist/macklemore-ryan-lewis/543948286?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/the-heist-deluxe-edition/560097651?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/c1/b5/91c1b5cc-d4f1-da61-d3dc-2dd93e6b0a7d/707541525299.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/c1/b5/91c1b5cc-d4f1-da61-d3dc-2dd93e6b0a7d/707541525299.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 20,
+      "copyright": "℗ 2012 Macklemore, LLC.",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2012-10-09T07:00:00Z",
+      "primaryGenreName": "Hip-Hop/Rap"
+    }
+  ]
+}

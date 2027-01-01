@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 479756766,
+      "trackId": 1495409676,
+      "artistName": "The Weeknd",
+      "trackName": "Blinding Lights",
+      "trackCensoredName": "Blinding Lights",
+      "artistViewUrl": "https://music.apple.com/fr/artist/the-weeknd/479756766?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/blinding-lights/1495409676?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video113/v4/6a/e8/e0/6ae8e039-4855-c1ec-ab87-1a349010859a/mzvf_5162835731448030244.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/d3/57/56/d35756ff-663a-909b-7dfc-05f0025bb19c/19UM1IM06103.crop.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2020-01-21T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 262527,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "R&B/Soul"
+    }
+  ]
+}

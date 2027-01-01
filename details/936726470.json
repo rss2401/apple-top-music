@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 250647018,
+      "collectionId": 936726470,
+      "amgArtistId": 984784,
+      "artistName": "Jul",
+      "collectionName": "Je trouve pas le sommeil",
+      "collectionCensoredName": "Je trouve pas le sommeil",
+      "artistViewUrl": "https://music.apple.com/fr/artist/jul/250647018?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/je-trouve-pas-le-sommeil/936726470?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/e2/b0/f3/e2b0f3b5-de98-f9fb-367a-51afb94eecd0/3700187658304.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/e2/b0/f3/e2b0f3b5-de98-f9fb-367a-51afb94eecd0/3700187658304.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 20,
+      "copyright": "℗ 2014 LIGA ONE INDUSTRY / MUSICAST",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2014-12-08T08:00:00Z",
+      "primaryGenreName": "Hip-hop/Rap"
+    }
+  ]
+}

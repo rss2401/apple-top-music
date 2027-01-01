@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 277293880,
+      "collectionId": 1440818588,
+      "trackId": 1440818663,
+      "artistName": "Lady Gaga",
+      "collectionName": "The Fame",
+      "trackName": "Paparazzi",
+      "collectionCensoredName": "The Fame",
+      "trackCensoredName": "Paparazzi",
+      "artistViewUrl": "https://music.apple.com/de/artist/lady-gaga/277293880?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/paparazzi/1440818588?i=1440818663&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/paparazzi/1440818588?i=1440818663&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/b8/ea/89b8eaed-a707-3e22-f785-a3599859850f/mzaf_16996987309273507974.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/68/28/a66828c0-3fe3-5419-374d-ad98739f3166/08UMGIM13954.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/68/28/a66828c0-3fe3-5419-374d-ad98739f3166/08UMGIM13954.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/68/28/a66828c0-3fe3-5419-374d-ad98739f3166/08UMGIM13954.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2008-08-19T07:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 15,
+      "trackNumber": 3,
+      "trackTimeMillis": 208198,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

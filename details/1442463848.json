@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1260160,
+      "collectionId": 1442463545,
+      "trackId": 1442463848,
+      "artistName": "Nelly Furtado",
+      "collectionName": "Loose",
+      "trackName": "Promiscuous (feat. Timbaland)",
+      "collectionCensoredName": "Loose",
+      "trackCensoredName": "Promiscuous (feat. Timbaland)",
+      "artistViewUrl": "https://music.apple.com/de/artist/nelly-furtado/1260160?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/promiscuous-feat-timbaland/1442463545?i=1442463848&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/promiscuous-feat-timbaland/1442463545?i=1442463848&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/a9/0c/eca90caa-eafb-ecd2-e81f-474ef65b827b/mzaf_17866378336261677147.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2006-04-25T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 17,
+      "trackNumber": 4,
+      "trackTimeMillis": 242293,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849431933,
+      "artistName": "Anastazja",
+      "trackName": "Forget (Live from NYE 2027: Soulection)",
+      "trackCensoredName": "Forget (Live from NYE 2027: Soulection)",
+      "artistViewUrl": "https://music.apple.com/de/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/forget-live-from-nye-2027-soulection/6849431933?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Afro House"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849431933,
+      "artistName": "Anastazja",
+      "trackName": "Forget (Live from NYE 2027: Soulection)",
+      "trackCensoredName": "Forget (Live from NYE 2027: Soulection)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/forget-live-from-nye-2027-soulection/6849431933?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0e/a6/03/0ea6037c-a2c4-fbaa-69ef-3e407ab56c09/NYE2027_THUMBMAIL_CH15_015821.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Afro house"
+    }
+  ]
+}

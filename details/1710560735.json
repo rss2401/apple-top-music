@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1258439196,
+      "trackId": 1710560735,
+      "artistName": "King Gnu",
+      "trackName": "SPECIALZ",
+      "trackCensoredName": "SPECIALZ",
+      "artistViewUrl": "https://music.apple.com/jp/artist/king-gnu/1258439196?uo=4",
+      "trackViewUrl": "https://music.apple.com/jp/music-video/specialz/1710560735?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video116/v4/5d/22/be/5d22beec-87ab-10ee-9bac-0d0c1af0d27a/mzvf_7878496999472710011.1920w.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f8/3e/ae/f83eae5d-f39a-ac90-d4cc-cf8f9e811ce7/45473666498400101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f8/3e/ae/f83eae5d-f39a-ac90-d4cc-cf8f9e811ce7/45473666498400101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/f8/3e/ae/f83eae5d-f39a-ac90-d4cc-cf8f9e811ce7/45473666498400101.jpg/100x100bb.jpg",
+      "collectionPrice": 407,
+      "trackPrice": 407,
+      "releaseDate": "2023-09-21T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 241173,
+      "country": "JPN",
+      "currency": "JPY",
+      "primaryGenreName": "オルタナティブ"
+    }
+  ]
+}

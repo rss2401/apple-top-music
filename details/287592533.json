@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1082893764,
+      "collectionId": 287591338,
+      "trackId": 287592533,
+      "artistName": "Gala",
+      "collectionName": "Come Into My Life (10th Anniversary)",
+      "trackName": "Freed from Desire",
+      "collectionCensoredName": "Come Into My Life (10th Anniversary)",
+      "trackCensoredName": "Freed from Desire",
+      "artistViewUrl": "https://music.apple.com/fr/artist/gala/1082893764?uo=4",
+      "collectionViewUrl": "https://music.apple.com/fr/album/freed-from-desire/287591338?i=287592533&uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/album/freed-from-desire/287591338?i=287592533&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "trackPrice": 0.99,
+      "releaseDate": "1996-01-01T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 10,
+      "trackNumber": 10,
+      "trackTimeMillis": 213368,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Dance",
+      "isStreamable": true
+    }
+  ]
+}

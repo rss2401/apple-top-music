@@ -1,0 +1,29 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 14341479,
+      "trackId": 1538082391,
+      "artistName": "Tryo",
+      "trackName": "L'hymne de nos campagnes",
+      "trackCensoredName": "L'hymne de nos campagnes",
+      "artistViewUrl": "https://music.apple.com/fr/artist/tryo/14341479?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/lhymne-de-nos-campagnes/1538082391?uo=4",
+      "previewUrl": "https://video-ssl.itunes.apple.com/itunes-assets/Video211/v4/15/d0/02/15d0020e-223d-3532-06be-f587d4c8402e/mzvf_7570769029507888066.640x480.h264lc.U.p.m4v",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/4a/f4/974af450-17b1-fdf9-fe70-0c1981f3af7c/8888800561150101.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/4a/f4/974af450-17b1-fdf9-fe70-0c1981f3af7c/8888800561150101.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/4a/f4/974af450-17b1-fdf9-fe70-0c1981f3af7c/8888800561150101.jpg/100x100bb.jpg",
+      "collectionPrice": 1.79,
+      "trackPrice": 1.79,
+      "releaseDate": "2006-10-11T07:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "trackTimeMillis": 192064,
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Pop française"
+    }
+  ]
+}

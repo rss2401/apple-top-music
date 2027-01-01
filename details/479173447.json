@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 331122,
+      "collectionId": 479173447,
+      "artistName": "Various Artists",
+      "collectionName": "日本の新春・正月の音楽~春の海~",
+      "collectionCensoredName": "日本の新春・正月の音楽~春の海~",
+      "collectionViewUrl": "https://music.apple.com/jp/album/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%96%B0%E6%98%A5-%E6%AD%A3%E6%9C%88%E3%81%AE%E9%9F%B3%E6%A5%BD-%E6%98%A5%E3%81%AE%E6%B5%B7/479173447?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music/c1/62/4b/mzi.cgpnllmq.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/c1/62/4b/mzi.cgpnllmq.jpg/100x100bb.jpg",
+      "collectionPrice": -1,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 15,
+      "copyright": "℗ 2011 Nippon Columbia Co., Ltd.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2011-11-30T08:00:00Z",
+      "primaryGenreName": "ワールド"
+    }
+  ]
+}

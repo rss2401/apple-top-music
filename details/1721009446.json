@@ -1,0 +1,25 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 36270,
+      "collectionId": 1721009446,
+      "artistName": "Verschiedene Interpret:innen",
+      "collectionName": "Silvester Party Schlager Hitmix",
+      "collectionCensoredName": "Silvester Party Schlager Hitmix",
+      "collectionViewUrl": "https://music.apple.com/de/album/silvester-party-schlager-hitmix/1721009446?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/0f/48/590f48d2-6722-8f97-222d-d1a9a3faa6f8/23UM1IM61957.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/0f/48/590f48d2-6722-8f97-222d-d1a9a3faa6f8/23UM1IM61957.rgb.jpg/100x100bb.jpg",
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 40,
+      "copyright": "A uDiscover Music Release; ℗ 2026 UMG Recordings, Inc.",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2023-12-16T08:00:00Z",
+      "primaryGenreName": "Dance"
+    }
+  ]
+}

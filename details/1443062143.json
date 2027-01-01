@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 63346553,
+      "collectionId": 1443061797,
+      "trackId": 1443062143,
+      "artistName": "Rihanna",
+      "collectionName": "Talk That Talk (Deluxe)",
+      "trackName": "We Found Love (feat. Calvin Harris)",
+      "collectionCensoredName": "Talk That Talk (Deluxe)",
+      "trackCensoredName": "We Found Love (feat. Calvin Harris)",
+      "artistViewUrl": "https://music.apple.com/de/artist/rihanna/63346553?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/we-found-love-feat-calvin-harris/1443061797?i=1443062143&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/we-found-love-feat-calvin-harris/1443061797?i=1443062143&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/14/93/0b14932c-9909-fea3-fff5-8ba34cd473a3/mzaf_3562371518282448348.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2011-09-11T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 15,
+      "trackNumber": 3,
+      "trackTimeMillis": 215227,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

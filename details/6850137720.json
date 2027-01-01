@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1455932742,
+      "collectionId": 6850137355,
+      "trackId": 6850137720,
+      "artistName": "Pashanim",
+      "collectionName": "Betterdayz - Single",
+      "trackName": "chanel charmant",
+      "collectionCensoredName": "Betterdayz - Single",
+      "trackCensoredName": "chanel charmant",
+      "artistViewUrl": "https://music.apple.com/de/artist/pashanim/1455932742?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/chanel-charmant/6850137355?i=6850137720&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/chanel-charmant/6850137355?i=6850137720&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/4c/5d/6f4c5db7-248c-acbd-99c2-408966d9652d/mzaf_10449641371468273136.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/41/d5/1241d51e-cfba-11fe-0632-2a798d12bfa5/26UM1IM60864.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 1.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2026-12-28T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "explicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 2,
+      "trackNumber": 2,
+      "trackTimeMillis": 130000,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Hip-Hop",
+      "contentAdvisoryRating": "Explicit",
+      "isStreamable": true
+    }
+  ]
+}

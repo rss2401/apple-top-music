@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 125742557,
+      "collectionId": 1440867448,
+      "trackId": 1440867817,
+      "artistName": "DJ Snake",
+      "collectionName": "Encore",
+      "trackName": "Let Me Love You (feat. Justin Bieber)",
+      "collectionCensoredName": "Encore",
+      "trackCensoredName": "Let Me Love You (feat. Justin Bieber)",
+      "artistViewUrl": "https://music.apple.com/de/artist/dj-snake/125742557?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/let-me-love-you-feat-justin-bieber/1440867448?i=1440867817&uo=4",
+      "trackViewUrl": "https://music.apple.com/de/album/let-me-love-you-feat-justin-bieber/1440867448?i=1440867817&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/e8/d0/9ee8d0c6-99db-58f7-fb62-2e3d6330aa02/mzaf_15580175854218069432.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/6d/64/386d64d2-c311-4ea5-0841-99658f6f7253/16UMGIM39232.rgb.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/6d/64/386d64d2-c311-4ea5-0841-99658f6f7253/16UMGIM39232.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/6d/64/386d64d2-c311-4ea5-0841-99658f6f7253/16UMGIM39232.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "trackPrice": 1.29,
+      "releaseDate": "2016-08-05T12:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 14,
+      "trackNumber": 13,
+      "trackTimeMillis": 205950,
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Dance",
+      "isStreamable": true
+    }
+  ]
+}

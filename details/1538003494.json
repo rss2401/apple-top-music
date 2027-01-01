@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1031397873,
+      "collectionId": 1538003494,
+      "amgArtistId": 3128482,
+      "artistName": "Dua Lipa",
+      "collectionName": "Future Nostalgia",
+      "collectionCensoredName": "Future Nostalgia",
+      "artistViewUrl": "https://music.apple.com/gb/artist/dua-lipa/1031397873?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/future-nostalgia/1538003494?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/100x100bb.jpg",
+      "collectionPrice": 10.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 13,
+      "copyright": "℗ 2020  Dua Lipa Limited under exclusive license to Warner Records UK, a division of Warner Music UK Limited, with the exception of track 1 & 2 2019  Dua Lipa Limited under exclusive license to Warner Records UK, a division of Warner Music UK Limited",
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2020-03-27T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

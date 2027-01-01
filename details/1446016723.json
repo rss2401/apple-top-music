@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 360391,
+      "collectionId": 1446016723,
+      "amgArtistId": 302855,
+      "artistName": "Black Eyed Peas",
+      "collectionName": "The E.N.D. (The Energy Never Dies) [Deluxe]",
+      "collectionCensoredName": "The E.N.D. (The Energy Never Dies) [Deluxe]",
+      "artistViewUrl": "https://music.apple.com/de/artist/black-eyed-peas/360391?uo=4",
+      "collectionViewUrl": "https://music.apple.com/de/album/the-e-n-d-the-energy-never-dies-deluxe/1446016723?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/b9/6c/41b96c5e-b03c-0b5d-1ad2-599f4eb50fec/09UMGIM13834.rgb.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/b9/6c/41b96c5e-b03c-0b5d-1ad2-599f4eb50fec/09UMGIM13834.rgb.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "explicit",
+      "contentAdvisoryRating": "Explicit",
+      "trackCount": 27,
+      "copyright": "℗ 2009 Interscope",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2009-06-03T07:00:00Z",
+      "primaryGenreName": "Pop"
+    }
+  ]
+}

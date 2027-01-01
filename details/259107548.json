@@ -1,0 +1,39 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 14400049,
+      "collectionId": 259107346,
+      "trackId": 259107548,
+      "artistName": "Mark Ronson featuring Amy Winehouse",
+      "collectionName": "Version",
+      "trackName": "Valerie (feat. Amy Winehouse)",
+      "collectionCensoredName": "Version",
+      "trackCensoredName": "Valerie (feat. Amy Winehouse)",
+      "collectionArtistName": "Mark Ronson",
+      "artistViewUrl": "https://music.apple.com/gb/artist/mark-ronson/14400049?uo=4",
+      "collectionViewUrl": "https://music.apple.com/gb/album/valerie-feat-amy-winehouse/259107346?i=259107548&uo=4",
+      "trackViewUrl": "https://music.apple.com/gb/album/valerie-feat-amy-winehouse/259107346?i=259107548&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/20/da/d320dacd-80b6-4cac-debc-27fe38d0e459/mzaf_15935523575833611990.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/c3/36/9bc3369b-250a-5efb-af02-eb29b5a17d0c/mzi.hcitlgrl.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/c3/36/9bc3369b-250a-5efb-af02-eb29b5a17d0c/mzi.hcitlgrl.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/c3/36/9bc3369b-250a-5efb-af02-eb29b5a17d0c/mzi.hcitlgrl.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "trackPrice": 0.99,
+      "releaseDate": "2007-04-16T07:00:00Z",
+      "collectionExplicitness": "explicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 14,
+      "trackNumber": 5,
+      "trackTimeMillis": 219413,
+      "country": "GBR",
+      "currency": "GBP",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ]
+}

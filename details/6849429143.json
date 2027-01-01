@@ -1,0 +1,45 @@
+{
+  "resultCount": 2,
+  "results": [
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849429143,
+      "artistName": "Anastazja",
+      "trackName": "Three Bags Full (Live from NYE 2027: Soulection)",
+      "trackCensoredName": "Three Bags Full (Live from NYE 2027: Soulection)",
+      "artistViewUrl": "https://music.apple.com/de/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/de/music-video/three-bags-full-live-from-nye-2027-soulection/6849429143?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "DEU",
+      "currency": "EUR",
+      "primaryGenreName": "Afro House"
+    },
+    {
+      "wrapperType": "track",
+      "kind": "music-video",
+      "artistId": 1819546134,
+      "trackId": 6849429143,
+      "artistName": "Anastazja",
+      "trackName": "Three Bags Full (Live from NYE 2027: Soulection)",
+      "trackCensoredName": "Three Bags Full (Live from NYE 2027: Soulection)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/anastazja/1819546134?uo=4",
+      "trackViewUrl": "https://music.apple.com/fr/music-video/three-bags-full-live-from-nye-2027-soulection/6849429143?uo=4",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/70/d0/5d/70d05d22-b2ab-7785-3633-233fda941f35/NYE2027_THUMBMAIL_CH11_003102.png/100x100bb.jpg",
+      "releaseDate": "2026-12-31T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "country": "FRA",
+      "currency": "EUR",
+      "primaryGenreName": "Afro house"
+    }
+  ]
+}
